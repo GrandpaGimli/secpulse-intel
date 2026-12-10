@@ -1,0 +1,107 @@
+name: Build SecPulse Android APK
+
+on:
+  push:
+    branches: [ main ]
+    tags:
+      - 'v*'
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v6.4.1
+
+      # The wrapper jar is stored as base64 because binary uploads get corrupted.
+      # Checksum is the official Gradle 9.3.1 wrapper jar.
+      - name: Restore Gradle wrapper jar
+        run: |
+          set -euo pipefail
+          base64 -d gradle/wrapper/gradle-wrapper.jar.b64 > gradle/wrapper/gradle-wrapper.jar
+          echo "b3a875ddc1f044746e1b1a55f645584505f4a10438c1afea9f15e92a7c42ec13  gradle/wrapper/gradle-wrapper.jar" | sha256sum -c -
+
+      # Hosted images install API 37 as platforms/android-37.0 only.
+      # There is no platforms;android-37 package. Install 37.0 if this runner lacks it.
+      - name: Ensure Android SDK platform 37.0
+        run: |
+          set -euo pipefail
+          SDKM=""
+          for c in \
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
+            "$ANDROID_HOME/cmdline-tools/20.0/bin/sdkmanager" \
+            "$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
+          do
+            if [ -x "$c" ]; then SDKM="$c"; break; fi
+          done
+          if [ -z "$SDKM" ]; then
+            echo "sdkmanager not found under ANDROID_HOME=$ANDROID_HOME" >&2
+            find "$ANDROID_HOME" -name sdkmanager -type f | head
+            exit 1
+          fi
+          yes | "$SDKM" --licenses >/dev/null || true
+          if [ ! -d "$ANDROID_HOME/platforms/android-37.0" ]; then
+            "$SDKM" "platforms;android-37.0"
+          fi
+          if [ ! -d "$ANDROID_HOME/build-tools/36.0.0" ]; then
+            "$SDKM" "build-tools;36.0.0"
+          fi
+
+      # Optional stable signing key (needed so Obtainium can update in place).
+      # Secrets: KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS, KEY_PASSWORD
+      - name: Decode signing keystore (if configured)
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/secpulse.jks"
+            echo "SECPULSE_KEYSTORE_PATH=$RUNNER_TEMP/secpulse.jks" >> "$GITHUB_ENV"
+            echo "SECPULSE_KEYSTORE_PASSWORD=$KEYSTORE_PASSWORD" >> "$GITHUB_ENV"
+            echo "SECPULSE_KEY_ALIAS=$KEY_ALIAS" >> "$GITHUB_ENV"
+            echo "SECPULSE_KEY_PASSWORD=$KEY_PASSWORD" >> "$GITHUB_ENV"
+            echo "Using configured signing key"
+          else
+            echo "No signing secrets set: APK will use a throwaway debug key (updates will not install over each other)"
+          fi
+
+      - name: Run Unit Tests
+        run: bash ./gradlew testDebugUnitTest --stacktrace
+
+      - name: Build Debug APK
+        run: bash ./gradlew assembleDebug --stacktrace
+
+      - name: Rename APK Artifact
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/debug/app-debug.apk dist/SecPulse-debug.apk
+
+      - name: Upload Build Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SecPulse-Android-APK
+          path: dist/SecPulse-debug.apk
+
+      - name: Publish GitHub Release on Tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/SecPulse-debug.apk
+          generate_release_notes: true

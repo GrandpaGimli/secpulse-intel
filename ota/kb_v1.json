@@ -1,0 +1,926 @@
+{
+ "version": 1,
+ "playbooks": [
+  {
+   "id": "PB-MS-IIS-ASPNET-RCE",
+   "title": "IIS / .NET Framework Unauthenticated RCE & Web Shell Drop",
+   "description": "Hunt for w3wp.exe spawning shells, new ASPX/ASHX web shells and suspicious ViewState or machineKey activity on IIS servers.",
+   "category": "Windows / IIS",
+   "mitigation": "Restrict inbound access to the affected IIS site to trusted IPs or a WAF, disable unused handlers, rotate machineKey if ViewState abuse is suspected, and isolate hosts showing w3wp child shells.",
+   "remediation": [
+    "Confirm the vendor patch/KB is installed on every IIS and .NET host",
+    "Review web roots for ASPX/ASHX/ASMX files created or modified in the last 14 days",
+    "Rotate machineKey and application secrets on exposed servers",
+    "Reset service-account credentials used by the app pool",
+    "Re-image hosts with confirmed web shells; do not clean in place"
+   ],
+   "powershell": "# Read-only verification: recent web-root files + w3wp children\n$roots = @(\"C:\\inetpub\\wwwroot\") + (Get-WebSite -ErrorAction SilentlyContinue | ForEach-Object { [Environment]::ExpandEnvironmentVariables($_.physicalPath) })\n$roots | Sort-Object -Unique | ForEach-Object {\n  Get-ChildItem $_ -Recurse -Include *.aspx,*.ashx,*.asmx,*.config -ErrorAction SilentlyContinue |\n    Where-Object { $_.LastWriteTime -gt (Get-Date).AddDays(-14) } |\n    Select-Object FullName, LastWriteTime, Length\n}\nGet-CimInstance Win32_Process -Filter \"Name='cmd.exe' OR Name='powershell.exe'\" |\n  ForEach-Object { $p = Get-CimInstance Win32_Process -Filter \"ProcessId=$($_.ParentProcessId)\" -ErrorAction SilentlyContinue; if ($p.Name -eq 'w3wp.exe') { $_ | Select-Object ProcessId, CommandLine } }\nGet-HotFix | Sort-Object InstalledOn -Descending | Select-Object -First 10",
+   "queries": [
+    {
+     "platform": "CS_CQL",
+     "title": "w3wp / iisexpress spawning shells",
+     "query": "#event_simpleName=ProcessRollup2 ParentBaseFileName=/^(w3wp|iisexpress)\\.exe$/i FileName=/^(cmd|powershell|pwsh|certutil|bitsadmin|mshta|wscript|cscript|curl|whoami|net1?)\\.exe$/i\n| table([@timestamp, ComputerName, UserName, ParentBaseFileName, FileName, CommandLine], limit=200)",
+     "fpNotes": "Allow-list known deployment scripts that run from IIS app pools."
+    },
+    {
+     "platform": "CS_RTR",
+     "title": "Recent web-root files on host",
+     "query": "runscript -Raw=```Get-ChildItem C:\\inetpub\\wwwroot -Recurse -Include *.aspx,*.ashx,*.asmx -ErrorAction SilentlyContinue | Where-Object {$_.LastWriteTime -gt (Get-Date).AddDays(-14)} | Select FullName,LastWriteTime,Length``` -Timeout=60",
+     "fpNotes": "Review file hashes with filehash before deleting anything."
+    },
+    {
+     "platform": "S1QL",
+     "title": "IIS worker process child shells",
+     "query": "EndpointOS = \"windows\" AND SrcProcName = \"w3wp.exe\" AND TgtProcName In Contains Anycase (\"cmd.exe\",\"powershell.exe\",\"pwsh.exe\",\"certutil.exe\",\"bitsadmin.exe\",\"mshta.exe\",\"wscript.exe\",\"cscript.exe\",\"curl.exe\",\"whoami.exe\")",
+     "fpNotes": "Dev/test servers may legitimately run build scripts."
+    },
+    {
+     "platform": "KQL",
+     "title": "w3wp.exe spawning suspicious children",
+     "query": "DeviceProcessEvents\n| where Timestamp > ago(14d)\n| where InitiatingProcessFileName =~ \"w3wp.exe\"\n| where FileName in~ (\"cmd.exe\",\"powershell.exe\",\"pwsh.exe\",\"certutil.exe\",\"bitsadmin.exe\",\"mshta.exe\",\"wscript.exe\",\"cscript.exe\",\"curl.exe\",\"whoami.exe\",\"net.exe\",\"net1.exe\")\n| project Timestamp, DeviceName, AccountName, InitiatingProcessCommandLine, FileName, ProcessCommandLine\n| order by Timestamp desc",
+     "fpNotes": "Exclude monitored health-check scripts by command line."
+    }
+   ],
+   "iocs": [
+    {
+     "type": "path",
+     "value": "C:\\inetpub\\wwwroot\\*.aspx (new/modified)"
+    },
+    {
+     "type": "process",
+     "value": "w3wp.exe -> cmd.exe / powershell.exe"
+    },
+    {
+     "type": "path",
+     "value": "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\Temporary ASP.NET Files"
+    }
+   ],
+   "triggers": [
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "iis"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": ".net"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "asp.net"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "web shell"
+    }
+   ]
+  },
+  {
+   "id": "PB-MS-ENTRA-SYNCJACK",
+   "title": "Entra Connect Syncjacking & Hard-Match Privilege Escalation",
+   "description": "Detect abuse of Entra Connect / Azure AD Connect to hard-match on-prem objects to cloud identities (ImmutableId / ms-DS-ConsistencyGuid manipulation) and takeover of privileged cloud accounts.",
+   "category": "Identity",
+   "mitigation": "Block interactive logon to the Entra Connect server for non-admins, review accounts with recently changed ImmutableId/sourceAnchor, and temporarily disable hard-match if feasible.",
+   "remediation": [
+    "Inventory who can write ms-DS-ConsistencyGuid and mS-DS-ConsistencyGuid on AD objects",
+    "Audit cloud-only privileged accounts for ImmutableId values",
+    "Treat the Entra Connect server as Tier 0 and restrict admin paths",
+    "Review recent sync errors and new sync rules",
+    "Rotate the ADSync service account and connector credentials"
+   ],
+   "powershell": "# Read-only: sync rules, scheduler state, ConsistencyGuid writers\nImport-Module ADSync -ErrorAction SilentlyContinue\nGet-ADSyncScheduler | Format-List\nGet-ADSyncRule | Where-Object { $_.Name -match 'In from AD|Out to' } | Select-Object Name, Direction, Precedence, Disabled\nGet-ADUser -Filter * -Properties 'mS-DS-ConsistencyGuid',whenChanged -ResultSetSize 2000 |\n  Where-Object { $_.whenChanged -gt (Get-Date).AddDays(-7) -and $_.'mS-DS-ConsistencyGuid' } |\n  Select-Object SamAccountName, whenChanged",
+   "queries": [
+    {
+     "platform": "CS_CQL",
+     "title": "ADSync tooling / ImmutableId changes",
+     "query": "#event_simpleName=ProcessRollup2 CommandLine=/(Set-ADSyncUser|Set-MsolUser.*ImmutableId|ConsistencyGuid|Start-ADSyncSyncCycle|AADInternals)/i\n| table([@timestamp, ComputerName, UserName, FileName, CommandLine], limit=200)",
+     "fpNotes": "Expected on the Entra Connect server during planned syncs."
+    },
+    {
+     "platform": "CS_RTR",
+     "title": "Entra Connect scheduler & connector state",
+     "query": "runscript -Raw=```Import-Module ADSync; Get-ADSyncScheduler | fl; Get-ADSyncConnector | Select Name,Type``` -Timeout=60",
+     "fpNotes": "Run only against the Entra Connect server."
+    },
+    {
+     "platform": "S1QL",
+     "title": "ADSync abuse command lines",
+     "query": "EndpointOS = \"windows\" AND CmdLine In Contains Anycase (\"Set-ADSyncUser\",\"ImmutableId\",\"ConsistencyGuid\",\"AADInternals\",\"Start-ADSyncSyncCycle\")",
+     "fpNotes": "Scope to non-sync hosts for the highest-signal results."
+    },
+    {
+     "platform": "KQL",
+     "title": "ImmutableId / source anchor changes",
+     "query": "CloudAppEvents\n| where Timestamp > ago(14d)\n| where ActionType has_any (\"Update user.\", \"Set-MsolUser\", \"Change user license.\")\n| where RawEventData has_any (\"ImmutableId\", \"SourceAnchor\")\n| project Timestamp, AccountDisplayName, ActionType, IPAddress, RawEventData",
+     "fpNotes": "Planned domain migrations change ImmutableId legitimately."
+    }
+   ],
+   "iocs": [
+    {
+     "type": "process",
+     "value": "AADInternals PowerShell module"
+    },
+    {
+     "type": "attribute",
+     "value": "mS-DS-ConsistencyGuid"
+    },
+    {
+     "type": "process",
+     "value": "miiserver.exe"
+    }
+   ],
+   "triggers": [
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "entra"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "entra connect"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "azure ad connect"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "syncjack"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "hard-match"
+    }
+   ]
+  },
+  {
+   "id": "PB-MS-EXCHANGE-OWA-XSS",
+   "title": "Exchange Server OWA XSS & Mailbox Rule Hijack",
+   "description": "Hunt for OWA exploitation, malicious inbox rules, forwarding and ASPX drops on Exchange front-end servers.",
+   "category": "Messaging",
+   "mitigation": "Apply the Exchange Emergency Mitigation Service rules, restrict OWA to VPN/trusted networks, and force sign-out of sessions for affected mailboxes.",
+   "remediation": [
+    "Install the latest Exchange SU/CU on all servers",
+    "Audit inbox rules and forwarding for targeted mailboxes",
+    "Check FrontEnd/HttpProxy/owa/auth for unexpected ASPX files",
+    "Reset passwords and revoke sessions for impacted users",
+    "Run the Microsoft Exchange health checker script and review findings"
+   ],
+   "powershell": "# Read-only: inbox rules with forwarding/redirect + OWA auth dir changes\nGet-Mailbox -ResultSize Unlimited | ForEach-Object {\n  Get-InboxRule -Mailbox $_.PrimarySmtpAddress -ErrorAction SilentlyContinue |\n    Where-Object { $_.ForwardTo -or $_.ForwardAsAttachmentTo -or $_.RedirectTo -or $_.DeleteMessage } |\n    Select-Object @{n='Mailbox';e={$_.MailboxOwnerId}}, Name, ForwardTo, RedirectTo, DeleteMessage\n}\n$owa = Join-Path $env:ExchangeInstallPath 'FrontEnd\\HttpProxy\\owa\\auth'\nGet-ChildItem $owa -Recurse -Include *.aspx -ErrorAction SilentlyContinue | Where-Object { $_.LastWriteTime -gt (Get-Date).AddDays(-14) }",
+   "queries": [
+    {
+     "platform": "CS_CQL",
+     "title": "OWA app pool spawning children",
+     "query": "#event_simpleName=ProcessRollup2 ParentBaseFileName=w3wp.exe ParentCommandLine=/MSExchange(OWA|ECP)AppPool/i FileName=/^(cmd|powershell|rundll32|certutil|whoami)\\.exe$/i\n| table([@timestamp, ComputerName, FileName, CommandLine], limit=200)",
+     "fpNotes": "Exchange health scripts occasionally spawn PowerShell."
+    },
+    {
+     "platform": "CS_RTR",
+     "title": "Recently written OWA auth files",
+     "query": "runscript -Raw=```Get-ChildItem \"$env:ExchangeInstallPath\\FrontEnd\\HttpProxy\\owa\\auth\" -Recurse -ErrorAction SilentlyContinue | Where-Object {$_.LastWriteTime -gt (Get-Date).AddDays(-14)} | Select FullName,LastWriteTime``` -Timeout=60",
+     "fpNotes": "Cumulative updates rewrite many files; compare against install date."
+    },
+    {
+     "platform": "S1QL",
+     "title": "Exchange w3wp child processes",
+     "query": "EndpointOS = \"windows\" AND SrcProcName = \"w3wp.exe\" AND SrcProcCmdLine Contains Anycase \"MSExchange\" AND TgtProcName In Contains Anycase (\"cmd.exe\",\"powershell.exe\",\"rundll32.exe\",\"certutil.exe\")",
+     "fpNotes": "Baseline per environment."
+    },
+    {
+     "platform": "KQL",
+     "title": "Suspicious inbox rules created",
+     "query": "CloudAppEvents\n| where Timestamp > ago(14d)\n| where ActionType in (\"New-InboxRule\",\"Set-InboxRule\",\"UpdateInboxRules\")\n| where RawEventData has_any (\"ForwardTo\",\"RedirectTo\",\"DeleteMessage\",\"MarkAsRead\")\n| project Timestamp, AccountDisplayName, IPAddress, ActionType, RawEventData",
+     "fpNotes": "Users create legitimate rules; focus on external forwarding and rules created from unusual IPs."
+    }
+   ],
+   "iocs": [
+    {
+     "type": "path",
+     "value": "FrontEnd\\HttpProxy\\owa\\auth\\*.aspx"
+    },
+    {
+     "type": "behavior",
+     "value": "New-InboxRule with ForwardTo external domain"
+    }
+   ],
+   "triggers": [
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "exchange"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "owa"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "outlook web access"
+    }
+   ]
+  },
+  {
+   "id": "PB-MS-AZURE-APIM-EOPE",
+   "title": "Azure API Management Privilege Escalation & Key Vault Secret Rotation",
+   "description": "Triage for APIM elevation-of-privilege issues: review management-plane role assignments, subscription keys and Key Vault secret access.",
+   "category": "Cloud",
+   "mitigation": "Regenerate APIM subscription keys and the management API token, restrict the management endpoint with private networking, and review who holds Contributor or APIM service roles.",
+   "remediation": [
+    "Review role assignments on the APIM instance and resource group",
+    "Rotate subscription keys, certificates and named values",
+    "Rotate Key Vault secrets referenced by APIM named values",
+    "Enable diagnostic logs to Log Analytics and alert on management writes",
+    "Verify the service SKU/version received the vendor fix"
+   ],
+   "powershell": "# Requires Az modules and Reader rights\nConnect-AzAccount\n$apim = Get-AzApiManagement\n$apim | ForEach-Object {\n  Get-AzRoleAssignment -Scope $_.Id | Select-Object DisplayName, RoleDefinitionName, ObjectType\n  Get-AzApiManagementNamedValue -Context (New-AzApiManagementContext -ResourceGroupName $_.ResourceGroupName -ServiceName $_.Name) | Select-Object Name, Secret, KeyVault\n}\n# Remediation (manual review first): Regenerate subscription keys\n# Get-AzApiManagementSubscription -Context $ctx | ForEach-Object { New-AzApiManagementSubscriptionKey -Context $ctx -SubscriptionId $_.SubscriptionId -KeyType Primary }",
+   "queries": [
+    {
+     "platform": "CS_CQL",
+     "title": "az / Az PowerShell secret reads",
+     "query": "#event_simpleName=ProcessRollup2 CommandLine=/(az\\s+keyvault\\s+secret\\s+(show|list|download)|Get-AzKeyVaultSecret|az\\s+apim)/i\n| table([@timestamp, ComputerName, UserName, CommandLine], limit=200)",
+     "fpNotes": "Cloud admins and pipelines run these routinely; baseline by user."
+    },
+    {
+     "platform": "CS_RTR",
+     "title": "Local Azure CLI/PowerShell token caches",
+     "query": "ls C:\\Users\\*\\.azure\\",
+     "fpNotes": "Token cache presence is normal for cloud admins; look for unexpected users."
+    },
+    {
+     "platform": "S1QL",
+     "title": "Key Vault CLI usage",
+     "query": "EndpointOS = \"windows\" AND CmdLine In Contains Anycase (\"keyvault secret show\",\"keyvault secret list\",\"Get-AzKeyVaultSecret\",\"az apim\")",
+     "fpNotes": "Exclude CI runners."
+    },
+    {
+     "platform": "KQL",
+     "title": "APIM / Key Vault management activity",
+     "query": "AzureActivity\n| where TimeGenerated > ago(14d)\n| where ResourceProviderValue in~ (\"MICROSOFT.APIMANAGEMENT\",\"MICROSOFT.KEYVAULT\")\n| where OperationNameValue has_any (\"write\",\"delete\",\"listKeys\",\"action\")\n| project TimeGenerated, Caller, CallerIpAddress, OperationNameValue, ResourceGroup, Resource",
+     "fpNotes": "Requires AzureActivity logs in Sentinel/Log Analytics."
+    }
+   ],
+   "iocs": [
+    {
+     "type": "resource",
+     "value": "Microsoft.ApiManagement/service"
+    },
+    {
+     "type": "behavior",
+     "value": "listKeys / subscription key regeneration outside change window"
+    }
+   ],
+   "triggers": [
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "api management"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "apim"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "key vault"
+    }
+   ]
+  },
+  {
+   "id": "PB-MS-WIN-LOCKSCREEN-BYPASS",
+   "title": "Windows Lock Screen / Accessibility / Narrator Local Privilege Escalation",
+   "description": "Hunt for accessibility-binary replacement and IFEO debugger persistence that yield a SYSTEM shell from the lock screen.",
+   "category": "Windows / LPE",
+   "mitigation": "Enable BitLocker with pre-boot authentication, restrict physical access, and block write access to System32 accessibility binaries via WDAC.",
+   "remediation": [
+    "Install the monthly cumulative update on all endpoints",
+    "Verify hashes of utilman.exe, sethc.exe, osk.exe, narrator.exe, magnify.exe",
+    "Remove unexpected Image File Execution Options debugger values",
+    "Require pre-boot PIN for BitLocker on laptops",
+    "Review local admin membership"
+   ],
+   "powershell": "# Read-only integrity + IFEO check\n'utilman.exe','sethc.exe','osk.exe','narrator.exe','magnify.exe','displayswitch.exe' | ForEach-Object {\n  $f = Join-Path $env:SystemRoot \"System32\\$_\"\n  if (Test-Path $f) { Get-AuthenticodeSignature $f | Select-Object @{n='File';e={$f}}, Status, @{n='Signer';e={$_.SignerCertificate.Subject}} }\n}\nGet-ChildItem 'HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Image File Execution Options' |\n  Where-Object { (Get-ItemProperty $_.PSPath).Debugger } | Select-Object PSChildName, @{n='Debugger';e={(Get-ItemProperty $_.PSPath).Debugger}}",
+   "queries": [
+    {
+     "platform": "CS_CQL",
+     "title": "Shells spawned from winlogon / accessibility tools",
+     "query": "#event_simpleName=ProcessRollup2 (ParentBaseFileName=winlogon.exe OR ParentBaseFileName=/^(utilman|sethc|osk|narrator|magnify)\\.exe$/i) FileName=/^(cmd|powershell|pwsh)\\.exe$/i\n| table([@timestamp, ComputerName, UserName, ParentBaseFileName, FileName, CommandLine], limit=200)",
+     "fpNotes": "Rare in normal operation; investigate every hit."
+    },
+    {
+     "platform": "CS_RTR",
+     "title": "Hash accessibility binaries",
+     "query": "filehash C:\\Windows\\System32\\utilman.exe\nfilehash C:\\Windows\\System32\\sethc.exe\nreg query \"HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Image File Execution Options\" -Subkey",
+     "fpNotes": "Compare against known-good hashes from a clean build."
+    },
+    {
+     "platform": "S1QL",
+     "title": "Accessibility tools launching shells",
+     "query": "EndpointOS = \"windows\" AND SrcProcName In Contains Anycase (\"utilman.exe\",\"sethc.exe\",\"osk.exe\",\"narrator.exe\",\"magnify.exe\",\"winlogon.exe\") AND TgtProcName In Contains Anycase (\"cmd.exe\",\"powershell.exe\",\"pwsh.exe\")",
+     "fpNotes": "Kiosk images may differ."
+    },
+    {
+     "platform": "KQL",
+     "title": "IFEO debugger set on accessibility binaries",
+     "query": "DeviceRegistryEvents\n| where Timestamp > ago(30d)\n| where RegistryKey has \"Image File Execution Options\"\n| where RegistryValueName =~ \"Debugger\"\n| where RegistryKey has_any (\"utilman\",\"sethc\",\"osk\",\"narrator\",\"magnify\")\n| project Timestamp, DeviceName, InitiatingProcessFileName, RegistryKey, RegistryValueData",
+     "fpNotes": "Debuggers are also used by developers; scope to the listed binaries."
+    }
+   ],
+   "iocs": [
+    {
+     "type": "registry",
+     "value": "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Image File Execution Options\\utilman.exe"
+    },
+    {
+     "type": "path",
+     "value": "C:\\Windows\\System32\\utilman.exe (modified)"
+    }
+   ],
+   "triggers": [
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "lock screen"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "narrator"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "accessibility"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "utilman"
+    }
+   ]
+  },
+  {
+   "id": "PB-MS-AD-KERBEROS-LSASS",
+   "title": "Active Directory Kerberos RCE & LSASS Credential Dumping",
+   "description": "Detect LSASS dumping, Kerberos ticket abuse tooling and domain-controller targeting following AD / Kerberos vulnerabilities.",
+   "category": "Identity / AD",
+   "mitigation": "Patch domain controllers first, enforce Credential Guard and LSA protection (RunAsPPL), and restrict Domain Admin logon to Tier 0 hosts.",
+   "remediation": [
+    "Patch all domain controllers, then member servers",
+    "Enable LSA protection and Credential Guard",
+    "Rotate krbtgt twice (10+ hours apart) if compromise is suspected",
+    "Reset passwords for accounts seen on affected hosts",
+    "Hunt for DCSync and Kerberoasting activity in the last 30 days"
+   ],
+   "powershell": "# Read-only: LSA protection, Credential Guard, DC patch level\nGet-ItemProperty 'HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Lsa' | Select-Object RunAsPPL, LsaCfgFlags\n(Get-CimInstance -ClassName Win32_DeviceGuard -Namespace root\\Microsoft\\Windows\\DeviceGuard).SecurityServicesRunning\nGet-HotFix | Sort-Object InstalledOn -Descending | Select-Object -First 5\nGet-ADDomainController -Filter * | Select-Object Name, OperatingSystem, OperatingSystemVersion",
+   "queries": [
+    {
+     "platform": "CS_CQL",
+     "title": "LSASS dump tooling",
+     "query": "#event_simpleName=ProcessRollup2 CommandLine=/(comsvcs\\.dll.*MiniDump|procdump.*lsass|sekurlsa|mimikatz|lsass.*\\.dmp|ntdsutil.*ifm)/i\n| table([@timestamp, ComputerName, UserName, FileName, CommandLine], limit=200)",
+     "fpNotes": "Backup agents may run ntdsutil; allow-list by account."
+    },
+    {
+     "platform": "CS_RTR",
+     "title": "LSA protection state",
+     "query": "reg query \"HKLM\\SYSTEM\\CurrentControlSet\\Control\\Lsa\" -Value RunAsPPL\nps",
+     "fpNotes": "RunAsPPL=1 or 2 indicates protection is on."
+    },
+    {
+     "platform": "S1QL",
+     "title": "Credential dumping command lines",
+     "query": "EndpointOS = \"windows\" AND CmdLine In Contains Anycase (\"comsvcs.dll\",\"MiniDump\",\"sekurlsa\",\"procdump\",\"lsass.dmp\",\"ntdsutil\")",
+     "fpNotes": "Security tooling may touch LSASS; allow-list signed EDR binaries."
+    },
+    {
+     "platform": "KQL",
+     "title": "LSASS dump tooling & DC-targeted commands",
+     "query": "DeviceProcessEvents\n| where Timestamp > ago(14d)\n| where ProcessCommandLine has_any (\"comsvcs.dll\",\"MiniDump\",\"sekurlsa\",\"procdump\",\"lsass.dmp\",\"ntdsutil\",\"Invoke-Mimikatz\")\n| project Timestamp, DeviceName, AccountName, InitiatingProcessFileName, ProcessCommandLine",
+     "fpNotes": "Exclude approved IR tooling by device group."
+    }
+   ],
+   "iocs": [
+    {
+     "type": "file",
+     "value": "lsass.dmp"
+    },
+    {
+     "type": "process",
+     "value": "comsvcs.dll MiniDump"
+    },
+    {
+     "type": "tool",
+     "value": "mimikatz"
+    }
+   ],
+   "triggers": [
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "active directory"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "kerberos"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "lsass"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "domain controller"
+    }
+   ]
+  },
+  {
+   "id": "PB-MS-HYPERV-ESCAPE",
+   "title": "Hyper-V Guest-to-Host RCE / EoP Triage",
+   "description": "Triage guest-to-host escape reports: unusual vmwp.exe children, new VMs and host-level persistence from virtualization processes.",
+   "category": "Virtualization",
+   "mitigation": "Patch Hyper-V hosts first, restrict who can create or import VMs, and isolate untrusted guests onto dedicated hosts.",
+   "remediation": [
+    "Patch all Hyper-V hosts and verify with Get-HotFix",
+    "Review VMs created or imported in the last 30 days",
+    "Restrict Hyper-V Administrators group membership",
+    "Check hosts for unexpected children of vmwp.exe or vmms.exe",
+    "Snapshot and isolate suspicious guests before analysis"
+   ],
+   "powershell": "# Read-only: VM inventory + vmwp children\nGet-VM | Select-Object Name, State, CreationTime, Path | Sort-Object CreationTime -Descending\nGet-LocalGroupMember -Group 'Hyper-V Administrators'\nGet-CimInstance Win32_Process | Where-Object { $_.Name -in 'cmd.exe','powershell.exe' } | ForEach-Object {\n  $p = Get-CimInstance Win32_Process -Filter \"ProcessId=$($_.ParentProcessId)\" -ErrorAction SilentlyContinue\n  if ($p.Name -in 'vmwp.exe','vmms.exe') { [pscustomobject]@{Child=$_.Name; Parent=$p.Name; Cmd=$_.CommandLine} }\n}",
+   "queries": [
+    {
+     "platform": "CS_CQL",
+     "title": "vmwp / vmms spawning children",
+     "query": "#event_simpleName=ProcessRollup2 ParentBaseFileName=/^(vmwp|vmms)\\.exe$/i\n| table([@timestamp, ComputerName, ParentBaseFileName, FileName, CommandLine], limit=200)",
+     "fpNotes": "vmwp normally spawns no interactive tools."
+    },
+    {
+     "platform": "CS_RTR",
+     "title": "List Hyper-V guests",
+     "query": "runscript -Raw=```Get-VM | Select Name,State,CreationTime``` -Timeout=60",
+     "fpNotes": "Host-only command."
+    },
+    {
+     "platform": "S1QL",
+     "title": "Hyper-V worker child processes",
+     "query": "EndpointOS = \"windows\" AND SrcProcName In Contains Anycase (\"vmwp.exe\",\"vmms.exe\") AND EventType = \"Process Creation\"",
+     "fpNotes": "Expect a small baseline of vmwp helper processes."
+    },
+    {
+     "platform": "KQL",
+     "title": "Hyper-V host process anomalies",
+     "query": "DeviceProcessEvents\n| where Timestamp > ago(30d)\n| where InitiatingProcessFileName in~ (\"vmwp.exe\",\"vmms.exe\")\n| where FileName !in~ (\"vmwp.exe\",\"conhost.exe\")\n| project Timestamp, DeviceName, InitiatingProcessFileName, FileName, ProcessCommandLine",
+     "fpNotes": "Tune per host role."
+    }
+   ],
+   "iocs": [
+    {
+     "type": "process",
+     "value": "vmwp.exe -> cmd.exe"
+    },
+    {
+     "type": "behavior",
+     "value": "New VM imported from unknown path"
+    }
+   ],
+   "triggers": [
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "hyper-v"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "vmwp"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "virtual machine"
+    }
+   ]
+  },
+  {
+   "id": "PB-EDGE-VPN-FIREWALL-0DAY",
+   "title": "Perimeter VPN / Firewall Appliance Auth Bypass & Config Exfiltration",
+   "description": "Triage for edge-device zero-days: appliance config export, new admin accounts, and internal hosts touching management ports.",
+   "category": "Network Edge",
+   "mitigation": "Restrict appliance management to a dedicated admin network, disable internet-facing admin portals, apply vendor mitigations and capture a forensic image before patching.",
+   "remediation": [
+    "Apply vendor patch or published mitigation immediately",
+    "Rotate all credentials, certificates and VPN secrets stored on the device",
+    "Review admin accounts and config changes in the last 90 days",
+    "Hunt for lateral movement from the appliance's internal address",
+    "Compare running config to a trusted baseline"
+   ],
+   "powershell": "# Run from an admin workstation: verify reachability of management ports from inside the network\n$mgmt = @('443','8443','4443','10443')\n$target = Read-Host 'Appliance IP'\n$mgmt | ForEach-Object { Test-NetConnection -ComputerName $target -Port $_ -WarningAction SilentlyContinue | Select-Object ComputerName, RemotePort, TcpTestSucceeded }\n# Review recent connections to the appliance from this host\nGet-NetTCPConnection -RemoteAddress $target -ErrorAction SilentlyContinue | Select-Object LocalAddress, RemotePort, State, OwningProcess",
+   "queries": [
+    {
+     "platform": "CS_CQL",
+     "title": "Scripting tools reaching appliance mgmt ports",
+     "query": "#event_simpleName=NetworkConnectIP4 RPort=/^(443|4443|8443|10443)$/ ImageFileName=/\\\\(curl|python|powershell|pwsh|wget|plink|ssh)\\.exe$/i\n| groupBy([ComputerName, ImageFileName, RemoteAddressIP4], function=count())",
+     "fpNotes": "Allow-list admin jump hosts and monitoring probes."
+    },
+    {
+     "platform": "CS_RTR",
+     "title": "Current outbound connections on host",
+     "query": "netstat\nps",
+     "fpNotes": "Compare remote IPs against appliance inventory."
+    },
+    {
+     "platform": "S1QL",
+     "title": "Network connections from scripting tools to mgmt ports",
+     "query": "EndpointOS = \"windows\" AND EventType = \"IP Connect\" AND DstPort In (443,4443,8443,10443) AND SrcProcName In Contains Anycase (\"curl.exe\",\"python.exe\",\"powershell.exe\",\"plink.exe\",\"ssh.exe\")",
+     "fpNotes": "Filter by known appliance IPs for precision."
+    },
+    {
+     "platform": "KQL",
+     "title": "Scripted access to firewall/VPN management ports",
+     "query": "DeviceNetworkEvents\n| where Timestamp > ago(14d)\n| where RemotePort in (443, 4443, 8443, 10443)\n| where InitiatingProcessFileName in~ (\"curl.exe\",\"python.exe\",\"powershell.exe\",\"pwsh.exe\",\"plink.exe\",\"ssh.exe\")\n| summarize Connections=count(), Hosts=dcount(DeviceName) by RemoteIP, InitiatingProcessFileName\n| order by Connections desc",
+     "fpNotes": "Join with your appliance IP list to remove noise."
+    }
+   ],
+   "iocs": [
+    {
+     "type": "behavior",
+     "value": "Unexpected config backup/export in appliance audit log"
+    },
+    {
+     "type": "behavior",
+     "value": "New local admin on appliance"
+    }
+   ],
+   "triggers": [
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "vpn"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "firewall"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "fortigate"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "fortinet"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "palo alto"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "globalprotect"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "ivanti"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "citrix"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "netscaler"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "sonicwall"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "edge device"
+    }
+   ]
+  },
+  {
+   "id": "PB-RMM-ABUSE-PERSISTENCE",
+   "title": "Unauthorized RMM / Remote Support Binary Drop & Scheduled Task Persistence",
+   "description": "Find unapproved remote-monitoring tools (ScreenConnect, AnyDesk, Atera, etc.) and the scheduled tasks or services that persist them.",
+   "category": "Persistence",
+   "mitigation": "Block unapproved RMM domains and binaries at the proxy and EDR, remove unmanaged agents, and enforce application control for remote-access software.",
+   "remediation": [
+    "Inventory sanctioned RMM tools and publish an allow-list",
+    "Remove unsanctioned agents and delete their services and tasks",
+    "Block RMM vendor domains not in the allow-list",
+    "Reset credentials used on hosts with rogue RMM",
+    "Review scheduled tasks created in the last 30 days"
+   ],
+   "powershell": "# Read-only: known RMM services and scheduled tasks\n$names = 'ScreenConnect','ConnectWise','AnyDesk','TeamViewer','Atera','Splashtop','RustDesk','MeshAgent','NinjaRMM','Syncro','Level'\nGet-Service | Where-Object { $n = $_.Name + $_.DisplayName; $names | Where-Object { $n -match $_ } } | Select-Object Name, Status, StartType\nGet-ScheduledTask | Where-Object { $_.Date -gt (Get-Date).AddDays(-30) } | Select-Object TaskName, TaskPath, Date, @{n='Action';e={$_.Actions.Execute}}\nGet-ChildItem 'C:\\ProgramData','C:\\Program Files','C:\\Program Files (x86)' -Directory -ErrorAction SilentlyContinue |\n  Where-Object { $_.Name -match ($names -join '|') } | Select-Object FullName, CreationTime",
+   "queries": [
+    {
+     "platform": "CS_CQL",
+     "title": "RMM binaries executing",
+     "query": "#event_simpleName=ProcessRollup2 FileName=/^(screenconnect\\.clientservice|screenconnect\\.windowsclient|anydesk|teamviewer|rustdesk|meshagent|atera.*agent|splashtop.*|ltsvc|ninjarmm.*|syncro.*)\\.exe$/i\n| groupBy([ComputerName, FileName], function=count())",
+     "fpNotes": "Exclude your sanctioned RMM by file path or certificate."
+    },
+    {
+     "platform": "CS_RTR",
+     "title": "List services and scheduled tasks",
+     "query": "runscript -Raw=```Get-Service | Where-Object {$_.DisplayName -match \"ScreenConnect|AnyDesk|TeamViewer|Atera|Splashtop|RustDesk|Mesh\"} | Select Name,Status; schtasks /query /fo LIST /v | Select-String \"TaskName|Task To Run\"``` -Timeout=90",
+     "fpNotes": "Compare against software inventory."
+    },
+    {
+     "platform": "S1QL",
+     "title": "RMM tools executing",
+     "query": "EndpointOS = \"windows\" AND SrcProcName In Contains Anycase (\"screenconnect.clientservice.exe\",\"anydesk.exe\",\"teamviewer.exe\",\"rustdesk.exe\",\"meshagent.exe\",\"splashtop\",\"ltsvc.exe\",\"ninjarmm\")",
+     "fpNotes": "Allow-list approved vendor and signer."
+    },
+    {
+     "platform": "KQL",
+     "title": "RMM execution and scheduled task creation",
+     "query": "let rmm = dynamic([\"screenconnect\",\"anydesk\",\"teamviewer\",\"rustdesk\",\"meshagent\",\"atera\",\"splashtop\",\"ltsvc\",\"ninjarmm\",\"syncro\"]);\nunion\n(DeviceProcessEvents | where Timestamp > ago(30d) | where FileName has_any (rmm) | project Timestamp, DeviceName, AccountName, FileName, ProcessCommandLine),\n(DeviceEvents | where Timestamp > ago(30d) | where ActionType == \"ScheduledTaskCreated\" | where AdditionalFields has_any (rmm) | project Timestamp, DeviceName, AccountName, FileName=ActionType, ProcessCommandLine=AdditionalFields)\n| order by Timestamp desc",
+     "fpNotes": "Tune with your sanctioned RMM list."
+    }
+   ],
+   "iocs": [
+    {
+     "type": "process",
+     "value": "ScreenConnect.ClientService.exe"
+    },
+    {
+     "type": "process",
+     "value": "AnyDesk.exe"
+    },
+    {
+     "type": "process",
+     "value": "MeshAgent.exe"
+    }
+   ],
+   "triggers": [
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "rmm"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "screenconnect"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "anydesk"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "remote support"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "atera"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "connectwise"
+    }
+   ]
+  },
+  {
+   "id": "PB-WIN-KB-REGRESSION",
+   "title": "Broken Windows Cumulative Update / CBS / DISM Rollback & Component Store Repair",
+   "description": "Triage patch regressions: failed installs (0x800f081f, 0x80073701), boot loops, and component-store repair with DISM/SFC.",
+   "category": "Patch Management",
+   "mitigation": "Pause the update ring for affected device groups, uninstall the offending KB if the host is unstable, and repair the component store before retrying.",
+   "remediation": [
+    "Collect CBS.log and WindowsUpdate.log from failed hosts",
+    "Run DISM /Online /Cleanup-Image /RestoreHealth then sfc /scannow",
+    "Uninstall the problematic KB with wusa /uninstall if needed",
+    "Check disk space and servicing stack version",
+    "Re-deploy to a pilot ring before broad rollout"
+   ],
+   "powershell": "# Read-only diagnostics, then guided repair\nGet-WinEvent -FilterHashtable @{LogName='System';ProviderName='Microsoft-Windows-WindowsUpdateClient';Level=2,3;StartTime=(Get-Date).AddDays(-7)} -ErrorAction SilentlyContinue |\n  Select-Object TimeCreated, Id, Message -First 20\nGet-HotFix | Sort-Object InstalledOn -Descending | Select-Object -First 10\nGet-PSDrive C | Select-Object Used, Free\n# Repair (run elevated, one at a time):\n# DISM /Online /Cleanup-Image /RestoreHealth\n# sfc /scannow\n# wusa /uninstall /kb:XXXXXXX /quiet /norestart",
+   "queries": [
+    {
+     "platform": "CS_CQL",
+     "title": "Servicing repair activity",
+     "query": "#event_simpleName=ProcessRollup2 FileName=/^(dism|sfc|wusa|tiworker|trustedinstaller)\\.exe$/i CommandLine=/(RestoreHealth|scannow|uninstall|cleanup-image)/i\n| groupBy([ComputerName, FileName], function=count())",
+     "fpNotes": "Spikes after Patch Tuesday indicate a widespread regression."
+    },
+    {
+     "platform": "CS_RTR",
+     "title": "Recent update errors",
+     "query": "runscript -Raw=```Get-WinEvent -FilterHashtable @{LogName=\"System\";ProviderName=\"Microsoft-Windows-WindowsUpdateClient\";Level=2,3} -MaxEvents 20 | Select TimeCreated,Id,Message``` -Timeout=60",
+     "fpNotes": "Look for 0x800f081f and 0x80073701."
+    },
+    {
+     "platform": "S1QL",
+     "title": "DISM / SFC / WUSA activity",
+     "query": "EndpointOS = \"windows\" AND SrcProcName In Contains Anycase (\"dism.exe\",\"sfc.exe\",\"wusa.exe\") AND SrcProcCmdLine In Contains Anycase (\"restorehealth\",\"scannow\",\"uninstall\")",
+     "fpNotes": "Helpdesk repairs are expected in small numbers."
+    },
+    {
+     "platform": "KQL",
+     "title": "Update repair tooling spike",
+     "query": "DeviceProcessEvents\n| where Timestamp > ago(7d)\n| where FileName in~ (\"dism.exe\",\"sfc.exe\",\"wusa.exe\")\n| where ProcessCommandLine has_any (\"RestoreHealth\",\"scannow\",\"/uninstall\",\"Cleanup-Image\")\n| summarize Hosts=dcount(DeviceName), Events=count() by bin(Timestamp, 1d), FileName\n| order by Timestamp desc",
+     "fpNotes": "Compare daily host counts with your baseline."
+    }
+   ],
+   "iocs": [
+    {
+     "type": "error",
+     "value": "0x800f081f"
+    },
+    {
+     "type": "error",
+     "value": "0x80073701"
+    },
+    {
+     "type": "log",
+     "value": "C:\\Windows\\Logs\\CBS\\CBS.log"
+    }
+   ],
+   "triggers": [
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "cumulative update"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "windows update"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "dism"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "fails to install"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "boot loop"
+    },
+    {
+     "type": "PRODUCT_KEYWORD",
+     "value": "0x800f081f"
+    }
+   ]
+  },
+  {
+   "id": "PB-BEHAVIOR-RCE-SHELL",
+   "title": "Behavioral: Remote Code Execution -> Shell Spawn",
+   "description": "Generic fallback for any RCE advisory without a CVE-specific playbook: server, browser and Office processes spawning shells or LOLBins.",
+   "category": "Behavioral",
+   "mitigation": "Isolate exposed services behind a WAF or VPN, disable the vulnerable component if possible, and increase process-creation logging.",
+   "remediation": [
+    "Identify internet-facing hosts running the affected product",
+    "Apply the vendor patch or mitigation",
+    "Review process trees for server processes spawning shells",
+    "Hunt for new services, tasks and autoruns",
+    "Rotate credentials accessible to the exposed service"
+   ],
+   "powershell": "# Read-only: shells whose parent is a service/web/Office process\n$parents = 'w3wp.exe','sqlservr.exe','java.exe','httpd.exe','nginx.exe','tomcat9.exe','winword.exe','excel.exe','outlook.exe','msedge.exe','chrome.exe'\nGet-CimInstance Win32_Process -Filter \"Name='cmd.exe' OR Name='powershell.exe' OR Name='pwsh.exe'\" | ForEach-Object {\n  $p = Get-CimInstance Win32_Process -Filter \"ProcessId=$($_.ParentProcessId)\" -ErrorAction SilentlyContinue\n  if ($p -and $p.Name -in $parents) { [pscustomobject]@{Child=$_.Name; Parent=$p.Name; Cmd=$_.CommandLine} }\n}",
+   "queries": [
+    {
+     "platform": "CS_CQL",
+     "title": "Server/Office parents spawning shells",
+     "query": "#event_simpleName=ProcessRollup2 ParentBaseFileName=/^(w3wp|sqlservr|java|httpd|nginx|tomcat\\d*|winword|excel|outlook|msedge|chrome)\\.exe$/i FileName=/^(cmd|powershell|pwsh|certutil|bitsadmin|mshta|wscript|cscript|curl|whoami|net1?)\\.exe$/i\n| table([@timestamp, ComputerName, ParentBaseFileName, FileName, CommandLine], limit=200)",
+     "fpNotes": "Browsers legitimately spawn some helpers; focus on shells/LOLBins."
+    },
+    {
+     "platform": "CS_RTR",
+     "title": "Process list and parents",
+     "query": "ps\nnetstat",
+     "fpNotes": "Use with ps output to trace suspicious parents."
+    },
+    {
+     "platform": "S1QL",
+     "title": "Service/Office parents spawning shells",
+     "query": "EndpointOS = \"windows\" AND SrcProcName In Contains Anycase (\"w3wp.exe\",\"sqlservr.exe\",\"java.exe\",\"httpd.exe\",\"nginx.exe\",\"winword.exe\",\"excel.exe\",\"outlook.exe\") AND TgtProcName In Contains Anycase (\"cmd.exe\",\"powershell.exe\",\"pwsh.exe\",\"certutil.exe\",\"bitsadmin.exe\",\"mshta.exe\",\"wscript.exe\",\"cscript.exe\",\"curl.exe\",\"whoami.exe\")",
+     "fpNotes": "Baseline Java build servers."
+    },
+    {
+     "platform": "KQL",
+     "title": "Common RCE post-exploitation parent/child pairs",
+     "query": "DeviceProcessEvents\n| where Timestamp > ago(14d)\n| where InitiatingProcessFileName in~ (\"w3wp.exe\",\"sqlservr.exe\",\"java.exe\",\"httpd.exe\",\"nginx.exe\",\"winword.exe\",\"excel.exe\",\"outlook.exe\")\n| where FileName in~ (\"cmd.exe\",\"powershell.exe\",\"pwsh.exe\",\"certutil.exe\",\"bitsadmin.exe\",\"mshta.exe\",\"wscript.exe\",\"cscript.exe\",\"curl.exe\",\"whoami.exe\",\"net.exe\",\"net1.exe\")\n| project Timestamp, DeviceName, InitiatingProcessFileName, FileName, ProcessCommandLine",
+     "fpNotes": "Exclude approved admin scripts."
+    }
+   ],
+   "iocs": [
+    {
+     "type": "behavior",
+     "value": "Server process -> cmd.exe/powershell.exe"
+    }
+   ],
+   "triggers": [
+    {
+     "type": "BEHAVIOR_KEYWORD",
+     "value": "remote code execution"
+    },
+    {
+     "type": "BEHAVIOR_KEYWORD",
+     "value": "rce"
+    }
+   ]
+  },
+  {
+   "id": "PB-BEHAVIOR-LPE-TOKEN",
+   "title": "Behavioral: Elevation of Privilege -> SYSTEM Token Abuse",
+   "description": "Generic fallback for EoP advisories: low-privilege processes producing SYSTEM children and known potato/token tools.",
+   "category": "Behavioral",
+   "mitigation": "Remove unnecessary local admin rights, enable attack-surface-reduction rules, and restrict service-account privileges such as SeImpersonate where feasible.",
+   "remediation": [
+    "Install the vendor patch on all affected endpoints and servers",
+    "Audit local administrators and SeImpersonate/SeAssignPrimaryToken holders",
+    "Review SYSTEM-spawned shells from user sessions",
+    "Check for new services and scheduled tasks",
+    "Collect memory from hosts with token-abuse tooling"
+   ],
+   "powershell": "# Read-only: SYSTEM-owned interactive shells and privilege holders\nGet-CimInstance Win32_Process -Filter \"Name='cmd.exe' OR Name='powershell.exe'\" | ForEach-Object {\n  $o = Invoke-CimMethod -InputObject $_ -MethodName GetOwner\n  if ($o.User -eq 'SYSTEM') { [pscustomobject]@{Pid=$_.ProcessId; Cmd=$_.CommandLine; Parent=$_.ParentProcessId} }\n}\nwhoami /priv | Select-String 'SeImpersonate|SeAssignPrimaryToken|SeDebug'\nGet-LocalGroupMember Administrators",
+   "queries": [
+    {
+     "platform": "CS_CQL",
+     "title": "Known token-abuse tools and SYSTEM shells",
+     "query": "#event_simpleName=ProcessRollup2 (FileName=/(printspoofer|godpotato|juicypotato|roguepotato|sweetpotato|efspotato)/i OR (UserName=/SYSTEM/i FileName=/^(cmd|powershell)\\.exe$/i ParentBaseFileName!=/^(services|wininit|svchost|winlogon)\\.exe$/i))\n| table([@timestamp, ComputerName, UserName, ParentBaseFileName, FileName, CommandLine], limit=200)",
+     "fpNotes": "Management agents may run PowerShell as SYSTEM; allow-list by parent."
+    },
+    {
+     "platform": "CS_RTR",
+     "title": "Local admins and privileges",
+     "query": "runscript -Raw=```whoami /priv; net localgroup administrators``` -Timeout=60",
+     "fpNotes": "Compare against your privileged access baseline."
+    },
+    {
+     "platform": "S1QL",
+     "title": "Potato-family tools",
+     "query": "EndpointOS = \"windows\" AND SrcProcName In Contains Anycase (\"printspoofer\",\"godpotato\",\"juicypotato\",\"roguepotato\",\"sweetpotato\",\"efspotato\")",
+     "fpNotes": "Rename-resistant detection needs behavioral rules in addition."
+    },
+    {
+     "platform": "KQL",
+     "title": "SYSTEM shells from non-system parents",
+     "query": "DeviceProcessEvents\n| where Timestamp > ago(14d)\n| where AccountName =~ \"system\" and FileName in~ (\"cmd.exe\",\"powershell.exe\",\"pwsh.exe\")\n| where InitiatingProcessFileName !in~ (\"services.exe\",\"svchost.exe\",\"wininit.exe\",\"winlogon.exe\",\"ccmexec.exe\")\n| project Timestamp, DeviceName, InitiatingProcessFileName, InitiatingProcessAccountName, ProcessCommandLine",
+     "fpNotes": "SCCM/Intune extensions may match; exclude by parent path."
+    }
+   ],
+   "iocs": [
+    {
+     "type": "tool",
+     "value": "PrintSpoofer / GodPotato / JuicyPotato"
+    }
+   ],
+   "triggers": [
+    {
+     "type": "BEHAVIOR_KEYWORD",
+     "value": "elevation of privilege"
+    },
+    {
+     "type": "BEHAVIOR_KEYWORD",
+     "value": "privilege escalation"
+    }
+   ]
+  },
+  {
+   "id": "PB-BEHAVIOR-WEB-SESSION",
+   "title": "Behavioral: XSS / Spoofing -> Session & Token Theft",
+   "description": "Generic fallback for XSS and spoofing advisories: phishing-driven session theft, impossible travel and browser credential store access.",
+   "category": "Behavioral",
+   "mitigation": "Force sign-out and token revocation for impacted users, enforce MFA with phishing-resistant methods and tighten Conditional Access for risky sign-ins.",
+   "remediation": [
+    "Apply the vendor fix for the affected web application",
+    "Revoke refresh tokens and sessions for exposed users",
+    "Review sign-ins for impossible travel and new device registrations",
+    "Search mail for the lure URL and purge it",
+    "Enable token protection / continuous access evaluation"
+   ],
+   "powershell": "# Requires Microsoft Graph PowerShell with User.ReadWrite.All\nConnect-MgGraph -Scopes 'User.ReadWrite.All','AuditLog.Read.All'\n$upn = Read-Host 'User principal name'\nGet-MgAuditLogSignIn -Filter \"userPrincipalName eq '$upn'\" -Top 25 | Select-Object CreatedDateTime, IPAddress, AppDisplayName, @{n='Country';e={$_.Location.CountryOrRegion}}\n# Remediation (confirm first): revoke sessions\n# Revoke-MgUserSignInSession -UserId $upn",
+   "queries": [
+    {
+     "platform": "CS_CQL",
+     "title": "Browsers spawning shells / reading credential stores",
+     "query": "#event_simpleName=ProcessRollup2 ((ParentBaseFileName=/^(chrome|msedge|firefox)\\.exe$/i FileName=/^(cmd|powershell|mshta)\\.exe$/i) OR CommandLine=/(Login Data|Cookies|Local State).*(copy|xcopy|type|sqlite)/i)\n| table([@timestamp, ComputerName, UserName, ParentBaseFileName, FileName, CommandLine], limit=200)",
+     "fpNotes": "Extensions and updaters can spawn helpers; shells are the signal."
+    },
+    {
+     "platform": "CS_RTR",
+     "title": "Browser profile files recently copied",
+     "query": "runscript -Raw=```Get-ChildItem \"$env:LOCALAPPDATA\\Google\\Chrome\\User Data\\Default\" -Include \"Login Data\",\"Cookies\" -ErrorAction SilentlyContinue | Select FullName,LastWriteTime``` -Timeout=60",
+     "fpNotes": "Normal browsing updates these files."
+    },
+    {
+     "platform": "S1QL",
+     "title": "Browser credential-store access by scripts",
+     "query": "EndpointOS = \"windows\" AND CmdLine In Contains Anycase (\"Login Data\",\"Cookies\",\"Local State\") AND SrcProcName In Contains Anycase (\"powershell.exe\",\"cmd.exe\",\"python.exe\")",
+     "fpNotes": "Backup tools may match."
+    },
+    {
+     "platform": "KQL",
+     "title": "Users clicking suspicious URLs",
+     "query": "UrlClickEvents\n| where Timestamp > ago(7d)\n| where ActionType in (\"ClickAllowed\",\"ClickedThrough\")\n| summarize Clicks=count(), Users=dcount(AccountUpn) by Url\n| order by Users desc",
+     "fpNotes": "Use with a lure URL from the advisory for precision."
+    }
+   ],
+   "iocs": [
+    {
+     "type": "behavior",
+     "value": "Impossible travel / new MFA method following phishing click"
+    }
+   ],
+   "triggers": [
+    {
+     "type": "BEHAVIOR_KEYWORD",
+     "value": "cross-site scripting"
+    },
+    {
+     "type": "BEHAVIOR_KEYWORD",
+     "value": "xss"
+    },
+    {
+     "type": "BEHAVIOR_KEYWORD",
+     "value": "spoofing"
+    }
+   ]
+  }
+ ]
+}

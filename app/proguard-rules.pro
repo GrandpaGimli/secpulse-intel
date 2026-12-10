@@ -1,0 +1,8 @@
+-keepattributes *Annotation*, InnerClasses, Signature
+-keep,includedescriptorclasses class com.grandpagimli.secpulse.**$$serializer { *; }
+-keepclassmembers class com.grandpagimli.secpulse.** { *** Companion; }
+-keepclasseswithmembers class com.grandpagimli.secpulse.** { kotlinx.serialization.KSerializer serializer(...); }
+-dontwarn okhttp3.internal.platform.**
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
