@@ -248,7 +248,7 @@ def main():
 
         is_relevant = bool(matched_tags) or (kev is not None and kev.get("knownRansomwareCampaignUse") == "Known")
         delta_fp = hashlib.sha256(
-            f"{cve}|{forensic_triage}|{due_date}|{,.join(sorted(c['relatedCves']))}|{'machinekey' in corpus.lower()}".encode()
+            f"{cve}|{forensic_triage}|{due_date}|{','.join(sorted(c['relatedCves']))}|{'machinekey' in corpus.lower()}".encode()
         ).hexdigest()[:16]
 
         scored_clusters.append({
