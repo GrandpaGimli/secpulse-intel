@@ -1,0 +1,3677 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T10:45:59.213696+00:00",
+  "stats": {
+    "totalClusters": 129,
+    "stackRelevantCount": 33,
+    "filteredNoiseCount": 96
+  },
+  "clusters": [
+    {
+      "clusterKey": "CVE-2026-145693",
+      "primaryCve": "CVE-2026-145693",
+      "relatedCves": [
+        "CVE-2026-145693"
+      ],
+      "headline": "CVE-2026-145693 Microsoft Exchange Server Spoofing Vulnerability",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+        "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+      ],
+      "sources": [
+        "MSRC",
+        "CISA Alerts",
+        "CISA KEV"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 69,
+      "reasonBadges": [
+        "M365 / Entra",
+        "CISA KEV",
+        "Due 2026-12-10",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-10",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-79"
+      ],
+      "epssScore": 0.03058,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "6cd9ef24994c3329",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-139934",
+      "primaryCve": "CVE-2026-139934",
+      "relatedCves": [
+        "CVE-2026-139934",
+        "CVE-2026-80325",
+        "CVE-2026-80326"
+      ],
+      "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability CVE-2026-139934 Microsoft Azure API Management Incorrect Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: ",
+      "links": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 65,
+      "reasonBadges": [
+        "M365 / Entra",
+        "CISA KEV",
+        "Due 2026-12-07",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-07",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-863"
+      ],
+      "epssScore": 0.09728,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "a45437ece88e95b8",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-131530",
+      "primaryCve": "CVE-2026-131530",
+      "relatedCves": [
+        "CVE-2026-131530",
+        "CVE-2026-142748",
+        "CVE-2026-144435",
+        "CVE-2026-23871",
+        "CVE-2026-52910"
+      ],
+      "headline": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability&nbsp; CVE-2026-131530 &nbsp;Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability&nbsp; CVE-2026-142748 Microsoft .NET Framework Code Injection Vulnerability&nbsp; CVE-2026-144435 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability&nbsp; C",
+      "links": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+        "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+      ],
+      "sources": [
+        "CISA Alerts",
+        "The Hacker News",
+        "CISA KEV"
+      ],
+      "matchedTags": [
+        "Perimeter"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 62,
+      "reasonBadges": [
+        "Perimeter",
+        "CISA KEV",
+        "Due 2026-12-12",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-12",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-95"
+      ],
+      "epssScore": 0.02379,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "1e2268cbe31778f2",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-147577",
+      "primaryCve": "CVE-2026-147577",
+      "relatedCves": [
+        "CVE-2026-147577"
+      ],
+      "headline": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+        "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+      ],
+      "sources": [
+        "BleepingComputer",
+        "The Hacker News",
+        "CISA KEV"
+      ],
+      "matchedTags": [
+        "Perimeter"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 62,
+      "reasonBadges": [
+        "Perimeter",
+        "CISA KEV",
+        "Due 2026-12-13",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-13",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-287"
+      ],
+      "epssScore": 0.00991,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "5d3d13837492cebe",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-0342",
+      "primaryCve": "CVE-2026-0342",
+      "relatedCves": [
+        "CVE-2026-0342",
+        "CVE-2026-105519",
+        "CVE-2026-136858",
+        "CVE-2026-147577"
+      ],
+      "headline": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability&nbsp; CVE-2026-105519 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability&nbsp; CVE-2026-136858 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability&nbsp; CVE-2026-147577 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for m",
+      "links": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+      ],
+      "sources": [
+        "CISA Alerts",
+        "The Hacker News",
+        "CISA KEV"
+      ],
+      "matchedTags": [
+        "Perimeter"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 54,
+      "reasonBadges": [
+        "Perimeter",
+        "CISA KEV",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-24",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-347"
+      ],
+      "epssScore": 0.00426,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "b5e690457aa20490",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-144435",
+      "primaryCve": "CVE-2026-144435",
+      "relatedCves": [
+        "CVE-2026-144435"
+      ],
+      "headline": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+      "links": [
+        "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+      ],
+      "sources": [
+        "The Hacker News",
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 48,
+      "reasonBadges": [
+        "CISA KEV",
+        "Forensic Triage",
+        "Urgent Action"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-23",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-918"
+      ],
+      "epssScore": 0.0249,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "274c9755a8adf72f",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-105519",
+      "primaryCve": "CVE-2026-105519",
+      "relatedCves": [
+        "CVE-2026-105519",
+        "CVE-2026-142748"
+      ],
+      "headline": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
+      "summary": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+        "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+        "https://isc.sans.edu/diary/rss/33600"
+      ],
+      "sources": [
+        "MSRC",
+        "The Hacker News",
+        "SANS ISC",
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 46,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-13",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-13",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-41"
+      ],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "262652e07e1ee371",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-142748",
+      "primaryCve": "CVE-2026-142748",
+      "relatedCves": [
+        "CVE-2026-142748"
+      ],
+      "headline": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+      "summary": "Removed incorrectly added rows from the Security Updates table. This is an informational change only.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+        "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+        "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+        "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+      ],
+      "sources": [
+        "MSRC",
+        "CISA Alerts",
+        "The Hacker News",
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": true,
+      "priorityScore": 46,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-12",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-12",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-94"
+      ],
+      "epssScore": 0.99064,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "048900f8c576de86",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:555069dde704",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [
+        "Windows / IIS"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 45,
+      "reasonBadges": [
+        "Windows / IIS",
+        "OOB / Active"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:ad93dd8ce114",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+      "links": [
+        "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 45,
+      "reasonBadges": [
+        "M365 / Entra",
+        "OOB / Active"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:ccfb6293f4b3",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+      "links": [
+        "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+      ],
+      "sources": [
+        "Krebs on Security"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 45,
+      "reasonBadges": [
+        "M365 / Entra",
+        "OOB / Active"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-136858",
+      "primaryCve": "CVE-2026-136858",
+      "relatedCves": [
+        "CVE-2026-136858"
+      ],
+      "headline": "JetBrains TeamCity: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+      ],
+      "sources": [
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 40,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-13",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-13",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-639"
+      ],
+      "epssScore": 0.01662,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "1e4fead278ea26d1",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-145717",
+      "primaryCve": "CVE-2026-145717",
+      "relatedCves": [
+        "CVE-2026-145717"
+      ],
+      "headline": "F5 BIG-IP APM: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
+      ],
+      "sources": [
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 40,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-12",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-12",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-95"
+      ],
+      "epssScore": 0.04357,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "da325160c00e7941",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-52910",
+      "primaryCve": "CVE-2026-52910",
+      "relatedCves": [
+        "CVE-2026-52910"
+      ],
+      "headline": "Linux Kernel: Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+      ],
+      "sources": [
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 40,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-12",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-12",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-362"
+      ],
+      "epssScore": 0.00407,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "a529e6b287916936",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:e7b7ea916345",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "The Hacker's Toolkit Is Already on Your Endpoints \u2014 This Webinar Shows How to Spot It",
+      "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday",
+      "links": [
+        "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [
+        "Infra / Remote",
+        "EDR / Endpoint"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 40,
+      "reasonBadges": [
+        "Infra / Remote",
+        "EDR / Endpoint"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:dea40cd1c60c",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [
+        "Perimeter"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 38,
+      "reasonBadges": [
+        "Perimeter",
+        "OOB / Active"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2024-12847",
+      "primaryCve": "CVE-2024-12847",
+      "relatedCves": [
+        "CVE-2024-12847"
+      ],
+      "headline": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+      "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner &#x5b;1&#x5d;. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned only on 10 January 2025. I wrapped up that diary by reminding everyone to take a moment to ensure their routers are up to date. &#xd;",
+      "links": [
+        "https://isc.sans.edu/diary/rss/33604"
+      ],
+      "sources": [
+        "SANS ISC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 35,
+      "reasonBadges": [
+        "EPSS 55%",
+        "OOB / Active"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.55861,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "2825a5f7fc9bca29",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-23871",
+      "primaryCve": "CVE-2026-23871",
+      "relatedCves": [
+        "CVE-2026-23871"
+      ],
+      "headline": "Meta Platforms WhatsApp: Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+      ],
+      "sources": [
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 32,
+      "reasonBadges": [
+        "CISA KEV",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-23",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-20"
+      ],
+      "epssScore": 0.01474,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8bf31478c71c9ca3",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-87887",
+      "primaryCve": "CVE-2026-87887",
+      "relatedCves": [
+        "CVE-2026-87887"
+      ],
+      "headline": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requ",
+      "links": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 32,
+      "reasonBadges": [
+        "CISA KEV",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-17",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-863"
+      ],
+      "epssScore": 0.04833,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "3ee159b252d5a7e0",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-118155",
+      "primaryCve": "CVE-2026-118155",
+      "relatedCves": [
+        "CVE-2026-118155"
+      ],
+      "headline": "CVE-2026-118155 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118155"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00867,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "0e2d20f8543f482f",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-118158",
+      "primaryCve": "CVE-2026-118158",
+      "relatedCves": [
+        "CVE-2026-118158"
+      ],
+      "headline": "CVE-2026-118158 Microsoft Exchange Server Remote Code Execution Vulnerability",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0554,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "94a04ed155ed2c94",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-129747",
+      "primaryCve": "CVE-2026-129747",
+      "relatedCves": [
+        "CVE-2026-129747",
+        "CVE-2026-134908"
+      ],
+      "headline": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / DynamoDB) &gt;=4.0.17|&lt;=4.0.36, &gt;=5.0.0|&lt;=5.0.4 (CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908) Azure Injector (IoT Hub / IoT Central / IoT Edge Hub / Event Hub) &gt;=4.0.17|&lt;=4.0.36, &gt;=5.0.0|&lt;=5.0.4 (CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908) Google Cloud Inj",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8a945c0984460f83",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-132569",
+      "primaryCve": "CVE-2026-132569",
+      "relatedCves": [
+        "CVE-2026-132569"
+      ],
+      "headline": "CVE-2026-132569 Microsoft Exchange Server Remote Code Execution Vulnerability",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132569"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.02744,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "893d3d306f52b6d4",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-132570",
+      "primaryCve": "CVE-2026-132570",
+      "relatedCves": [
+        "CVE-2026-132570"
+      ],
+      "headline": "CVE-2026-132570 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132570"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.01555,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "5528931ab3a98895",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-132571",
+      "primaryCve": "CVE-2026-132571",
+      "relatedCves": [
+        "CVE-2026-132571"
+      ],
+      "headline": "CVE-2026-132571 Microsoft Exchange Server Information Disclosure Vulnerability",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132571"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00847,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "c3ba8a4139a124b8",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-132572",
+      "primaryCve": "CVE-2026-132572",
+      "relatedCves": [
+        "CVE-2026-132572"
+      ],
+      "headline": "CVE-2026-132572 Microsoft Exchange Server Remote Code Execution Vulnerability",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132572"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.01639,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "9fbb2262a18b3ae9",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-132573",
+      "primaryCve": "CVE-2026-132573",
+      "relatedCves": [
+        "CVE-2026-132573"
+      ],
+      "headline": "CVE-2026-132573 Microsoft Exchange Server Spoofing Vulnerability",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132573"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.01021,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "94881a0cf84bb201",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-132575",
+      "primaryCve": "CVE-2026-132575",
+      "relatedCves": [
+        "CVE-2026-132575"
+      ],
+      "headline": "CVE-2026-132575 Microsoft Exchange Server Remote Code Execution Vulnerability",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132575"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0554,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "08ba296357ff18cd",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-132576",
+      "primaryCve": "CVE-2026-132576",
+      "relatedCves": [
+        "CVE-2026-132576"
+      ],
+      "headline": "CVE-2026-132576 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132576"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.01331,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "de75de70c947d570",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-132577",
+      "primaryCve": "CVE-2026-132577",
+      "relatedCves": [
+        "CVE-2026-132577"
+      ],
+      "headline": "CVE-2026-132577 Microsoft Exchange Server Denial of Service Vulnerability",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132577"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.02388,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "a8e3a1817fcb59db",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-132578",
+      "primaryCve": "CVE-2026-132578",
+      "relatedCves": [
+        "CVE-2026-132578"
+      ],
+      "headline": "CVE-2026-132578 Microsoft Exchange Server Spoofing Vulnerability",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132578"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00858,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "59794181f64d8a06",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-136558",
+      "primaryCve": "CVE-2026-136558",
+      "relatedCves": [
+        "CVE-2026-136558"
+      ],
+      "headline": "CVE-2026-136558 Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability",
+      "summary": "Added FAQ information. This is an informational change only.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0131,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "5a0a68b96a5df758",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-139917",
+      "primaryCve": "CVE-2026-139917",
+      "relatedCves": [
+        "CVE-2026-139917"
+      ],
+      "headline": "CVE-2026-139917 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139917"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0122,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "83d50f67b69610bf",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-139921",
+      "primaryCve": "CVE-2026-139921",
+      "relatedCves": [
+        "CVE-2026-139921"
+      ],
+      "headline": "CVE-2026-139921 Microsoft Exchange Server Elevation of Privilege Vulnerability",
+      "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139921"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00657,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "acb184fb5490a065",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:142479825270",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Microsoft confirms Windows Hello issues after December updates",
+      "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [
+        "Windows / IIS"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "Windows / IIS"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:28ade78945f1",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "ADV260002 Microsoft guidance on email spoofing through Exchange Online inbound connector configurations",
+      "summary": "Microsoft is aware of a technique, reported through coordinated vulnerability disclosure, that could allow an attacker to send email from an attacker-controlled Microsoft 365 tenant that appears to come from a domain the attacker does not own. Under certain inbound connector configurations, these messages could pass sender authentication checks such as SPF and DMARC at the receiving mail system, making spoofed mail appear legitimate to recipients at other organizations. Microsoft has deployed mitigations in Microsoft Defender for Office 365 that cause mail matching this pattern to fail authent",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [
+        "M365 / Entra"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "M365 / Entra"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:e499d1806942",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW . &#xd;",
+      "links": [
+        "https://isc.sans.edu/diary/rss/33592"
+      ],
+      "sources": [
+        "SANS ISC"
+      ],
+      "matchedTags": [
+        "Windows / IIS"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "Windows / IIS"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:f09e06d75b65",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Microsoft confirms Bluetooth issues after December Windows updates",
+      "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [
+        "Windows / IIS"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 25,
+      "reasonBadges": [
+        "Windows / IIS"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:63f1caab3419",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "summary": "Microsoft ha\u0219 disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
+      "links": [
+        "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [
+        "Infra / Remote"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 22,
+      "reasonBadges": [
+        "Infra / Remote"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:bc6c796b6bb3",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the",
+      "links": [
+        "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 20,
+      "reasonBadges": [
+        "OOB / Active"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:221756e44aab",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [
+        "Perimeter"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 18,
+      "reasonBadges": [
+        "Perimeter"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:328050511667",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [
+        "Perimeter"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 18,
+      "reasonBadges": [
+        "Perimeter"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2023-50387",
+      "primaryCve": "CVE-2023-50387",
+      "relatedCves": [
+        "CVE-2023-50387"
+      ],
+      "headline": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 15,
+      "reasonBadges": [
+        "EPSS 99%"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.9999,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "b721a851ceb61e73",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-114938",
+      "primaryCve": "CVE-2026-114938",
+      "relatedCves": [
+        "CVE-2026-114938"
+      ],
+      "headline": "Siemens Desigo CC, Siveillance Control",
+      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An affected JVM. Including Java runtimes bundled inside products. -",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 15,
+      "reasonBadges": [
+        "EPSS 72%"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.72539,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "6e91b2be247de5fe",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:0a7e282de5ae",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+      "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s earlier diary . &#xd;",
+      "links": [
+        "https://isc.sans.edu/diary/rss/33602"
+      ],
+      "sources": [
+        "SANS ISC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 14,
+      "reasonBadges": [
+        "Urgent Action"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:1134be2a2e3d",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+      "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
+      "links": [
+        "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/"
+      ],
+      "sources": [
+        "Krebs on Security"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 14,
+      "reasonBadges": [
+        "Urgent Action"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:447fa62a828c",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 14,
+      "reasonBadges": [
+        "Urgent Action"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:80ad31c20ee6",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+      "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in the main Linux branches. The flaws sit in how the kernel handles network",
+      "links": [
+        "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 14,
+      "reasonBadges": [
+        "Urgent Action"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:ad973836f3b6",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Widespread PHP Flaw May Cause Many Site Outages Today",
+      "summary": "Expect to see quite a few websites serving \"404\" or \"Page Not Found\" errors today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attacker to seize full control over affected servers. Experts say there are working exploits for the flaws, and that these critical bugs are already being exploited in the wild.",
+      "links": [
+        "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/"
+      ],
+      "sources": [
+        "Krebs on Security"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 14,
+      "reasonBadges": [
+        "Urgent Action"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:b8b317aeea6b",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Defense Critical Infrastructure Community Coordination Guide",
+      "summary": "Military installations depend on critical infrastructure\u2014including electricity, water, transportation, communications, fuel and other essential services\u2014often owned and operated by private utilities, commercial partners, and local government.&nbsp; This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners. It is not a crisis-management or incident-",
+      "links": [
+        "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 14,
+      "reasonBadges": [
+        "Urgent Action"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:c4b96abddda1",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Hitachi Energy RTU500 series CMU",
+      "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the mitigation/remediation. The following versions of Hitachi Energy RTU500 series CMU are affected: RTU500 series CMU Firmware vers:RTU500_series_CMU_Firmware/&gt;=13.5.1|&lt;=13.5.4, vers:RTU500_series_CMU_Firmware/&gt;=13.6.1|&lt;=13.6.3, vers:RTU500_series_CMU_Firmware/&gt;=13.7.1|&lt;=1",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 14,
+      "reasonBadges": [
+        "Urgent Action"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-105819",
+      "primaryCve": "CVE-2026-105819",
+      "relatedCves": [
+        "CVE-2026-105819",
+        "CVE-2026-112350",
+        "CVE-2026-112351",
+        "CVE-2026-112352",
+        "CVE-2026-119676",
+        "CVE-2026-91031"
+      ],
+      "headline": "Sunhillo Sureline",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline &lt;9.1.5 (CVE-2026-105819, CVE-2026-112350, CVE-2026-112351, CVE-2026-112352, CVE-2026-119676, CVE-2026-91031) CVSS Vendor Equipment v3 9.8 Sunhillo Sureline 5 Vulnerabilities Use of Hard-coded Credentials, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), Improper Neutralization of Special Elements used in an OS Com",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "4a2323f8ba968b13",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-113425",
+      "primaryCve": "CVE-2026-113425",
+      "relatedCves": [
+        "CVE-2026-113425",
+        "CVE-2026-121810",
+        "CVE-2026-123007",
+        "CVE-2026-123633",
+        "CVE-2026-123634"
+      ],
+      "headline": "Siemens Industrial Edge",
+      "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens Industrial Edge are affected: Industrial Edge Cloud Device (IECD) vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634) Industrial Edge Device Kit - arm64 vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-202",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.14872,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "ec6a62b2de0b0bed",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-117672",
+      "primaryCve": "CVE-2026-117672",
+      "relatedCves": [
+        "CVE-2026-117672",
+        "CVE-2026-129519",
+        "CVE-2026-130431",
+        "CVE-2026-131908",
+        "CVE-2026-133559",
+        "CVE-2026-133567",
+        "CVE-2026-134586",
+        "CVE-2026-134901",
+        "CVE-2026-140180",
+        "CVE-2026-140264"
+      ],
+      "headline": "CISA Malcolm",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm &lt;=v26.10.0 (CVE-2026-117672, CVE-2026-129519, CVE-2026-130431, CVE-2026-131908, CVE-2026-133559, CVE-2026-133567, CVE-2026-134586, CVE-2026-134901, CVE-2026-140180, CVE-2026-140264) CVSS Vendor Equipment v3 9.3 CISA Malcolm 7 Vulnerabilities Generation of Error Message Containing Sensitive Information, Unintended Proxy or ",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "558caa951b7aed72",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-120992",
+      "primaryCve": "CVE-2026-120992",
+      "relatedCves": [
+        "CVE-2026-120992",
+        "CVE-2026-123004"
+      ],
+      "headline": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor Equipment v3 9.1 CyberPower PowerPanel Business 2 Vulnerabilities Unrestricted Upload of File with Dangerous Type, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') Background Critical Infrastructure Sectors: Energy, Water and Wastewater Systems, Healthcare and Public Healt",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "15c05f83905131f0",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-122215",
+      "primaryCve": "CVE-2026-122215",
+      "relatedCves": [
+        "CVE-2026-122215"
+      ],
+      "headline": "CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability",
+      "summary": "Added Window software to the Security Updates table. Customers that are running supported version of Windows are encouraged to update to the indicated version to be protected from this vulnerability.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0071,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "3a5fd97378bef434",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-124981",
+      "primaryCve": "CVE-2026-124981",
+      "relatedCves": [
+        "CVE-2026-124981"
+      ],
+      "headline": "Siemens Mendix OIDC Provider",
+      "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix OIDC Provider are affected: Mendix OIDC Provider (Mendix 10 compatible) vers:intdot/&lt;6.0.0 (CVE-2026-124981) Mendix OIDC Provider (Mendix 11 compatible) vers:intdot/&lt;6.0.0 (CVE-2026-124981) Mendix OIDC Provider (Mendix 9 compatible) vers:intdot/&lt;4.3.0 (CVE-2026-124981) CVSS Vendor Equipment v3 8.7 Sie",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00385,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8dd4b0928ffae6fb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-125130",
+      "primaryCve": "CVE-2026-125130",
+      "relatedCves": [
+        "CVE-2026-125130",
+        "CVE-2026-126500"
+      ],
+      "headline": "OFFIS DCMTK (DICOM Toolkit) (Update A)",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) (Update A) are affected: Toolkit &gt;=3.5.4|&lt;=3.7.0 (CVE-2026-125130, CVE-2026-126500) CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit 2 Vulnerabilities Missing Authorization, Partial String Comparison Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulne",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00337,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "2a5fd757b11dbf82",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-126927",
+      "primaryCve": "CVE-2026-126927",
+      "relatedCves": [
+        "CVE-2026-126927",
+        "CVE-2026-126928",
+        "CVE-2026-126929",
+        "CVE-2026-126930"
+      ],
+      "headline": "Dynon SkyView HDX EFIS",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView HDX SV-HDX1100 &lt;=16.7.2.12073 (CVE-2026-126927, CVE-2026-126928, CVE-2026-126929, CVE-2026-126930) SkyView HDX SV-HDX800 &lt;=16.7.2.12073 (CVE-2026-126927, CVE-2026-126928, CVE-2026-126929, CVE-2026-126930) CVSS Vendor Equipment v3 9.3 Dynon SkyView HDX SV-HDX1100 2 Vulnerabilities Missing Authentication for Critic",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "db9e3ba3a780a0a5",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-128050",
+      "primaryCve": "CVE-2026-128050",
+      "relatedCves": [
+        "CVE-2026-128050",
+        "CVE-2026-128061",
+        "CVE-2026-128062"
+      ],
+      "headline": "Nextgen Healthcare Mirth Connect (Update A)",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect (Update A) are affected: BridgeLink &lt;26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062) CVSS Vendor Equipment v3 9.8 Innovar Healthcare BridgeLink 3 Vulnerabilities Use of Default Credentials, Insufficiently Protected Credentials, Weak Password Requirements Background Critical Infrastructure Sectors: Healthcare ",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00858,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "18ac6ee56adc660b",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-130825",
+      "primaryCve": "CVE-2026-130825",
+      "relatedCves": [
+        "CVE-2026-130825",
+        "CVE-2026-130826",
+        "CVE-2026-130827"
+      ],
+      "headline": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: TE7 Max &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) TE5 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) TE7 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) CVSS Vendor Equipment v3 7.5 Mindray TE7 Max 3",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "75ba5ba392b16d46",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-135278",
+      "primaryCve": "CVE-2026-135278",
+      "relatedCves": [
+        "CVE-2026-135278"
+      ],
+      "headline": "Siemens Mendix Runtime",
+      "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens Mendix Runtime are affected: Mendix Runtime V10 vers:all/* (CVE-2026-135278) Mendix Runtime V11 vers:int",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00359,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "f467b3c7294df0d8",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-136270",
+      "primaryCve": "CVE-2026-136270",
+      "relatedCves": [
+        "CVE-2026-136270"
+      ],
+      "headline": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+      "links": [
+        "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00154,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "26bec120246a728a",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-136817",
+      "primaryCve": "CVE-2026-136817",
+      "relatedCves": [
+        "CVE-2026-136817"
+      ],
+      "headline": "ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.2. The following CVEs are assigned: CVE-2026-136817.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1250/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.01426,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "58e0402f89bd2d1e",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-139933",
+      "primaryCve": "CVE-2026-139933",
+      "relatedCves": [
+        "CVE-2026-139933"
+      ],
+      "headline": "CVE-2026-139933 Microsoft Teams SDK Spoofing Vulnerability",
+      "summary": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "efd720b92366ce29",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-140172",
+      "primaryCve": "CVE-2026-140172",
+      "relatedCves": [
+        "CVE-2026-140172"
+      ],
+      "headline": "ZDI-26-1242: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140172.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1242/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00276,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8005122d4a966ab9",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-140178",
+      "primaryCve": "CVE-2026-140178",
+      "relatedCves": [
+        "CVE-2026-140178"
+      ],
+      "headline": "ZDI-26-1243: Adobe Acrobat Reader DC AGM Out-Of-Bounds Read Information Disclosure Vulnerability",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140178.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1243/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00289,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "3b2725add7c5fda9",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-140185",
+      "primaryCve": "CVE-2026-140185",
+      "relatedCves": [
+        "CVE-2026-140185"
+      ],
+      "headline": "ZDI-26-1244: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140185.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1244/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00405,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "32e03eef2ca5a8eb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-140188",
+      "primaryCve": "CVE-2026-140188",
+      "relatedCves": [
+        "CVE-2026-140188"
+      ],
+      "headline": "ZDI-26-1245: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140188.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1245/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00371,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "436b6c3f179ef905",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-140192",
+      "primaryCve": "CVE-2026-140192",
+      "relatedCves": [
+        "CVE-2026-140192"
+      ],
+      "headline": "ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140192.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1246/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00371,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "956c050b35204daf",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-140195",
+      "primaryCve": "CVE-2026-140195",
+      "relatedCves": [
+        "CVE-2026-140195"
+      ],
+      "headline": "ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140195.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1247/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00276,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "195617bbfc10ceb2",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-140198",
+      "primaryCve": "CVE-2026-140198",
+      "relatedCves": [
+        "CVE-2026-140198"
+      ],
+      "headline": "ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140198.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1248/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00276,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "b18e8cec752b9a72",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-140208",
+      "primaryCve": "CVE-2026-140208",
+      "relatedCves": [
+        "CVE-2026-140208"
+      ],
+      "headline": "ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140208.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1249/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00276,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "1099d45a4fd228d2",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-142466",
+      "primaryCve": "CVE-2026-142466",
+      "relatedCves": [
+        "CVE-2026-142466"
+      ],
+      "headline": "Systerel S2OPC",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC &gt;=1.0.0|&lt;1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Authentication for Critical Function Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transportation Systems Countries/Areas Deployed: Europe, North America Company Headquarters Location: France Vulnerabilities CVE-2026-142466 When S2OPC runs as a Discovery Server, RegisterServer2 is accept",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "dee725f8413ee8ca",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-145696",
+      "primaryCve": "CVE-2026-145696",
+      "relatedCves": [
+        "CVE-2026-145696"
+      ],
+      "headline": "CVE-2026-145696 Windows Host Guardian Service Tampering Vulnerability",
+      "summary": "Execution with unnecessary privileges in Windows Host Guardian Service allows an authorized attacker to perform tampering locally.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145696"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00346,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "068a3d94c8548140",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-145711",
+      "primaryCve": "CVE-2026-145711",
+      "relatedCves": [
+        "CVE-2026-145711"
+      ],
+      "headline": "CVE-2026-145711 Windows Admin Center Elevation of Privilege Vulnerability",
+      "summary": "Relative path traversal in Windows Admin Center allows an authorized attacker to elevate privileges over a network.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "06277cdc663267aa",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-145712",
+      "primaryCve": "CVE-2026-145712",
+      "relatedCves": [
+        "CVE-2026-145712"
+      ],
+      "headline": "CVE-2026-145712 Windows Distributed File System (DFS) Elevation of Privilege Vulnerability",
+      "summary": "Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "89ed0a28846c58ca",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-145713",
+      "primaryCve": "CVE-2026-145713",
+      "relatedCves": [
+        "CVE-2026-145713"
+      ],
+      "headline": "CVE-2026-145713 Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability",
+      "summary": "Relative path traversal in Microsoft AutoUpdate (MAU) allows an authorized attacker to elevate privileges locally.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "c42458777b3f1e1b",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149719",
+      "primaryCve": "CVE-2026-149719",
+      "relatedCves": [
+        "CVE-2026-149719"
+      ],
+      "headline": "ZDI-26-1252: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol http_parser_update Integer Overflow Information Disclosure Vulnerability",
+      "summary": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 3.1. The following CVEs are assigned: CVE-2026-149719.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1252/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "aa204bb21188e358",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149720",
+      "primaryCve": "CVE-2026-149720",
+      "relatedCves": [
+        "CVE-2026-149720"
+      ],
+      "headline": "ZDI-26-1253: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol Out-of-Bounds Read Information Disclosure Vulnerability",
+      "summary": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 4.3. The following CVEs are assigned: CVE-2026-149720.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1253/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "eecc0e2a3e4ba163",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149721",
+      "primaryCve": "CVE-2026-149721",
+      "relatedCves": [
+        "CVE-2026-149721"
+      ],
+      "headline": "ZDI-26-1254: (Pwn2Own) Philips Hue Bridge HomeKit Authentication Bypass Vulnerability",
+      "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.1. The following CVEs are assigned: CVE-2026-149721.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1254/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "7a690343b6c20a22",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149722",
+      "primaryCve": "CVE-2026-149722",
+      "relatedCves": [
+        "CVE-2026-149722"
+      ],
+      "headline": "ZDI-26-1255: Philips Hue Bridge Pro NULL Pointer Dereference Denial-of-Service Vulnerability",
+      "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-149722.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1255/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "97c3b5fd0da6c685",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149724",
+      "primaryCve": "CVE-2026-149724",
+      "relatedCves": [
+        "CVE-2026-149724"
+      ],
+      "headline": "ZDI-26-1256: Philips Hue Bridge Pro Stack-based Buffer Overflow Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI has assigned a CVSS rating of 8.0. The following CVEs are assigned: CVE-2026-149724.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1256/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "859ee39197c7cddb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149725",
+      "primaryCve": "CVE-2026-149725",
+      "relatedCves": [
+        "CVE-2026-149725"
+      ],
+      "headline": "ZDI-26-1257: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Reliance on Untrusted Inputs Authentication Bypass Vulnerability",
+      "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 4.3. The following CVEs are assigned: CVE-2026-149725.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1257/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "14ff2da46dd0cb4e",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149726",
+      "primaryCve": "CVE-2026-149726",
+      "relatedCves": [
+        "CVE-2026-149726"
+      ],
+      "headline": "ZDI-26-1258: (Pwn2Own) Philips Hue Bridge Pro updated Race Condition Authentication Bypass Vulnerability",
+      "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5. The following CVEs are assigned: CVE-2026-149726.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1258/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "3df1fe5c371602aa",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149727",
+      "primaryCve": "CVE-2026-149727",
+      "relatedCves": [
+        "CVE-2026-149727"
+      ],
+      "headline": "ZDI-26-1259: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Race Condition Authentication Bypass Vulnerability",
+      "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5. The following CVEs are assigned: CVE-2026-149727.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1259/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "92a4866b1de0bf81",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149728",
+      "primaryCve": "CVE-2026-149728",
+      "relatedCves": [
+        "CVE-2026-149728"
+      ],
+      "headline": "ZDI-26-1260: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Incorrect Behaviour Order Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Signify Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI has assigned a CVSS rating of 3.9. The following CVEs are assigned: CVE-2026-149728.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1260/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "a1d8775e96a35242",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149729",
+      "primaryCve": "CVE-2026-149729",
+      "relatedCves": [
+        "CVE-2026-149729"
+      ],
+      "headline": "ZDI-26-1261: (Pwn2Own) Philips Hue Bridge Pro 050_load_container_image Unchecked Return Value Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI has assigned a CVSS rating of 3.9. The following CVEs are assigned: CVE-2026-149729.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1261/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "6df90ea2ccea4d04",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149730",
+      "primaryCve": "CVE-2026-149730",
+      "relatedCves": [
+        "CVE-2026-149730"
+      ],
+      "headline": "ZDI-26-1262: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher External Control of File Path Arbitrary File Deletion Vulnerability",
+      "summary": "This vulnerability allows local attackers to delete arbitrary files on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.3. The following CVEs are assigned: CVE-2026-149730.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1262/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "72e95b45a36ea64b",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149731",
+      "primaryCve": "CVE-2026-149731",
+      "relatedCves": [
+        "CVE-2026-149731"
+      ],
+      "headline": "ZDI-26-1263: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149731.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1263/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "a5784f2d8cb14fd3",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149733",
+      "primaryCve": "CVE-2026-149733",
+      "relatedCves": [
+        "CVE-2026-149733"
+      ],
+      "headline": "ZDI-26-1264: (Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability",
+      "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI has assigned a CVSS rating of 3.5. The following CVEs are assigned: CVE-2026-149733.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1264/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "1552e1693790192b",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149734",
+      "primaryCve": "CVE-2026-149734",
+      "relatedCves": [
+        "CVE-2026-149734"
+      ],
+      "headline": "ZDI-26-1265: (Pwn2Own) Philips Hue Bridge Pro Race Condition Local Privilege Escalation Vulnerability",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149734.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1265/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "6dfc3334001aab04",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149741",
+      "primaryCve": "CVE-2026-149741",
+      "relatedCves": [
+        "CVE-2026-149741"
+      ],
+      "headline": "ZDI-26-1266: MariaDB CONNECT Storage Engine Stack-based Buffer Overflow Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MariaDB. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5. The following CVEs are assigned: CVE-2026-149741.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1266/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "096c51336d89fdeb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149743",
+      "primaryCve": "CVE-2026-149743",
+      "relatedCves": [
+        "CVE-2026-149743"
+      ],
+      "headline": "ZDI-26-1251: e2fsprogs tune2fs EXT4 File System Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of e2fsprogs. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149743.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1251/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "24bb128580b2a6a3",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-3414",
+      "primaryCve": "CVE-2026-3414",
+      "relatedCves": [
+        "CVE-2026-3414"
+      ],
+      "headline": "CEFALY Connected",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFALY Connected 1 Vulnerability Use of Hard-coded Credentials Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: North America, Europe, Australia Company Headquarters Location: Belgium Vulnerabilities CVE-2026-3414 CEFALY Connected uses a 6-digit Bluetooth",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "df7bcf33a76b5372",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:0304f27db8d1",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Lawmakers Probe Data Security at ID Verification Firms",
+      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
+      "links": [
+        "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+      ],
+      "sources": [
+        "Krebs on Security"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:038c70672c50",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+      "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vulnerabilities. &#xd;",
+      "links": [
+        "https://isc.sans.edu/diary/rss/33588"
+      ],
+      "sources": [
+        "SANS ISC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:0669372b4a2d",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and T\u00fcrkiye.",
+      "links": [
+        "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:06da5f3ef375",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "links": [
+        "https://isc.sans.edu/diary/rss/33598"
+      ],
+      "sources": [
+        "SANS ISC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:0c8ebb1ea876",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also",
+      "links": [
+        "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:147d3512f762",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "links": [
+        "https://isc.sans.edu/diary/rss/33586"
+      ],
+      "sources": [
+        "SANS ISC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:2b5850d0f851",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:3151b7e11c06",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+      "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:36eb1841d72e",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "CTO of \u2018RansomwareHelp\u2019 Indicted for Wire Fraud",
+      "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
+      "links": [
+        "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
+      ],
+      "sources": [
+        "Krebs on Security"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:40ddc683e695",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+      "links": [
+        "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:4abad79b0747",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+      "links": [
+        "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:575c61a374bd",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Sungrow Logger1000A",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A CVSS Vendor Equipment v3 9.9 Sungrow Logger1000A 4 Vulnerabilities Use of Hard-coded Credentials, Hidden Functionality, Improper Verification of Cryptographic Signature, Use of Hard-coded Cryptographic Key Background Critical Infrastructure Sectors: Energy Countries/Areas Deployed: Worldwide Company Headquarters Location:",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:6a8690d6ccc6",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:73340b6dbdfc",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Want to Rent an Internet Address at the White House?",
+      "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
+      "links": [
+        "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/"
+      ],
+      "sources": [
+        "Krebs on Security"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:743c21cc849a",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Schneider Electric Oracle Java SE and OpenJDK",
+      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and environments. Our cybersecurity team is actively investigating the impact of the vulnerabilities on Schneider Electric products and will regularly update this document as information becomes available, and until further notice. Failure to apply the remediations or mitigations described below",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:783940a2bbb6",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
+      "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet's access to more than 10 million additional compromised systems, including other Internet of Things (IoT) products such as Android-based healthcare devices and karaoke machines.",
+      "links": [
+        "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/"
+      ],
+      "sources": [
+        "Krebs on Security"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:7a201ce5d3ec",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+      "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There\u2019s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some",
+      "links": [
+        "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:7a81b72c235b",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
+      "links": [
+        "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:7b8619f3dba6",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
+      "links": [
+        "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:828c7a8b094a",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
+      "links": [
+        "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:93eb576e39a7",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
+      "links": [
+        "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:93f3d5c85047",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+      "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content.",
+      "links": [
+        "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
+      ],
+      "sources": [
+        "Krebs on Security"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:a24d2d184a45",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Who Runs the Ransomware Group Qilin?",
+      "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
+      "links": [
+        "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/"
+      ],
+      "sources": [
+        "Krebs on Security"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:a57ee1a57697",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+      "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)&#x3f; &#xd; Everything in this diary assumes one thing about your setup. Your site sits behind a WAF, and the origin server only accepts requests that come through it. By origin, I mean the server that actually hosts the site. Anything that tries to reach the origin on its own IP address, on another port or by any other route around the WAF gets no answer. &#xd; If that is not the case yet, the GraphQL datasets will be missing whatever an attacker chooses to send direct",
+      "links": [
+        "https://isc.sans.edu/diary/rss/33594"
+      ],
+      "sources": [
+        "SANS ISC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:b249445a5f2c",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
+      "links": [
+        "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:c7111dd5804a",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "links": [
+        "https://isc.sans.edu/diary/rss/33606"
+      ],
+      "sources": [
+        "SANS ISC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:c7d8856efe59",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "links": [
+        "https://isc.sans.edu/diary/rss/33590"
+      ],
+      "sources": [
+        "SANS ISC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:d36f2ae1b551",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Microsoft fixes printing issues triggered by security updates",
+      "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:dae28766d0b1",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
+      "summary": "U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who maintained unusually close relations with the extortion group, KrebsOnSecurity has learned. Sources close to the investigation say one of the executives in the United States even helped ShinyHunters operate a website that pressured victims into paying a ransom.",
+      "links": [
+        "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/"
+      ],
+      "sources": [
+        "Krebs on Security"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:eda46070d60d",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+      "links": [
+        "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:f1453a88ec0a",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Threat hunting with Wazuh: Finding threats that evade detection",
+      "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:f22fb50ea183",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:fa7eb32099ea",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
+      "links": [
+        "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:fed462e7bab8",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Nestl\u00e9 confirms cyberattack impacting customer, partner data",
+      "summary": "Nestl\u00e9 has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-11T10:45:59.213696+00:00"
+    }
+  ],
+  "recentIocs": []
+}
