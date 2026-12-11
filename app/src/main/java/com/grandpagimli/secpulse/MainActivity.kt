@@ -189,12 +189,14 @@ private fun SecPulseRoot(
                 lastSyncLabel = digest?.generatedAt?.take(19)?.replace("T", " ") ?: "Tap Poll Git Now",
                 onPollGitNow = {
                     coordinator.pollNow()
-                    vm.syncNow()
+                    vm.sync()
+                    vm.syncKb()
                 },
                 onToggleCritical15m = {
                     val next = if (cadence == SyncCadence.CRITICAL_15M) SyncCadence.NORMAL_60M else SyncCadence.CRITICAL_15M
                     coordinator.setCadence(next)
                     uiPrefs.edit().putString("sync_cadence", next.name).apply()
+                    vm.setInterval(if (next == SyncCadence.CRITICAL_15M) 15 else 60)
                 },
                 onOpenThemeSheet = { showThemeSheet = true },
                 onOpenArtifactLookup = { showLookupSheet = true }
