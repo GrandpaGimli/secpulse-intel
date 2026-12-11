@@ -32,3 +32,6 @@ Project status: the full application is implemented in this repository. Use this
 - No TODO stubs; every import and DAO query complete.
 - `gradle testDebugUnitTest assembleDebug` must exit 0 (tests: IntelAnalyzer, KnowledgebaseResolver, KB seed schema, IncidentBrief).
 - Hunt queries are starting points; keep false-positive tuning notes on every query.
+
+## v2 Triage & UI Update
+- See `docs/V2_SOC_TRIAGE_SPEC.md` for the GitHub Actions digest pipeline (`scripts/build_intel_digest.py`), `CriticalWatchCoordinator` (manual Git poll + 15m watch), `TriageStateStore`, `MorningBriefGenerator`, and `SecPulseDynamicTheme` wiring instructions.
