@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T05:45:42.214752+00:00",
+  "generatedAt": "2026-12-16T16:55:26.598844+00:00",
   "stats": {
-    "totalClusters": 131,
-    "stackRelevantCount": 11,
-    "filteredNoiseCount": 120
+    "totalClusters": 133,
+    "stackRelevantCount": 10,
+    "filteredNoiseCount": 123
   },
   "clusters": [
     {
@@ -14,15 +14,13 @@
         "CVE-2026-142748",
         "CVE-2026-145705"
       ],
-      "headline": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "headline": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
       "links": [
-        "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
         "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
         "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
       ],
       "sources": [
-        "BleepingComputer",
         "The Hacker News"
       ],
       "matchedTags": [
@@ -30,7 +28,7 @@
         ".NET / ASP.NET"
       ],
       "isStackRelevant": true,
-      "priorityScore": 82,
+      "priorityScore": 80,
       "reasonBadges": [
         "Windows / IIS",
         ".NET / ASP.NET",
@@ -44,10 +42,10 @@
       "cwes": [
         "CWE-94"
       ],
-      "epssScore": 0.99992,
-      "epssDelta": 0.0,
+      "epssScore": 0.99986,
+      "epssDelta": -0.0001,
       "deltaFingerprint": "9216c73c5a575945",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-142119",
@@ -67,12 +65,13 @@
         ".NET / ASP.NET"
       ],
       "isStackRelevant": true,
-      "priorityScore": 65,
+      "priorityScore": 71,
       "reasonBadges": [
         ".NET / ASP.NET",
         "CISA KEV",
         "Due 2026-12-18",
-        "Forensic Triage"
+        "Forensic Triage",
+        "+20% Spike"
       ],
       "inKev": true,
       "kevDueDate": "2026-12-18",
@@ -81,40 +80,83 @@
         "CWE-345",
         "CWE-502"
       ],
-      "epssScore": 0.05861,
-      "epssDelta": 0.0,
+      "epssScore": 0.26456,
+      "epssDelta": 0.206,
       "deltaFingerprint": "c1961bfa3cc17df5",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
-      "clusterKey": "PRE-CVE:1f5211ddd8f5",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "Microsoft pushes emergency hotpatch for Windows startup issues",
-      "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+      "clusterKey": "CVE-2026-123903",
+      "primaryCve": "CVE-2026-123903",
+      "relatedCves": [
+        "CVE-2026-123903",
+        "CVE-2026-142119"
+      ],
+      "headline": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requiremen",
       "links": [
-        "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/"
+        "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
       ],
       "sources": [
-        "BleepingComputer"
+        "CISA Alerts",
+        "The Hacker News",
+        "CISA KEV"
       ],
-      "matchedTags": [
-        "Windows / IIS"
-      ],
-      "isStackRelevant": true,
-      "priorityScore": 45,
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 50,
       "reasonBadges": [
-        "Windows / IIS",
-        "OOB / Active"
+        "CISA KEV",
+        "Due 2026-12-18",
+        "Forensic Triage",
+        "+64% Spike"
       ],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "inKev": true,
+      "kevDueDate": "2026-12-18",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-287"
+      ],
+      "epssScore": 0.8524,
+      "epssDelta": 0.6453,
+      "deltaFingerprint": "2159986f9cc49f5d",
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-140097",
+      "primaryCve": "CVE-2026-140097",
+      "relatedCves": [
+        "CVE-2026-140097"
+      ],
+      "headline": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 &nbsp;Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Cat",
+      "links": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
+      ],
+      "sources": [
+        "CISA Alerts",
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 48,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-14",
+        "Forensic Triage",
+        "+51% Spike"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-14",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-116"
+      ],
+      "epssScore": 0.56382,
+      "epssDelta": 0.516,
+      "deltaFingerprint": "57ad4be9c5a88b5b",
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:ccfb6293f4b3",
@@ -144,79 +186,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-140097",
-      "primaryCve": "CVE-2026-140097",
-      "relatedCves": [
-        "CVE-2026-140097"
-      ],
-      "headline": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "summary": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 &nbsp;Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Cat",
-      "links": [
-        "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-        "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-        "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
-      ],
-      "sources": [
-        "CISA Alerts",
-        "The Hacker News",
-        "CISA KEV"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 44,
-      "reasonBadges": [
-        "CISA KEV",
-        "Due 2026-12-14",
-        "Forensic Triage"
-      ],
-      "inKev": true,
-      "kevDueDate": "2026-12-14",
-      "forensicTriage": true,
-      "cwes": [
-        "CWE-116"
-      ],
-      "epssScore": 0.04779,
-      "epssDelta": 0.0052,
-      "deltaFingerprint": "57ad4be9c5a88b5b",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-123903",
-      "primaryCve": "CVE-2026-123903",
-      "relatedCves": [
-        "CVE-2026-123903",
-        "CVE-2026-142119"
-      ],
-      "headline": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requiremen",
-      "links": [
-        "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-      ],
-      "sources": [
-        "CISA Alerts",
-        "CISA KEV"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 42,
-      "reasonBadges": [
-        "CISA KEV",
-        "Due 2026-12-18",
-        "Forensic Triage"
-      ],
-      "inKev": true,
-      "kevDueDate": "2026-12-18",
-      "forensicTriage": true,
-      "cwes": [
-        "CWE-287"
-      ],
-      "epssScore": 0.20709,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "2159986f9cc49f5d",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:bd914e346d7d",
@@ -247,7 +217,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:692438d0c32e",
@@ -277,7 +247,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2024-12847",
@@ -307,7 +277,7 @@
       "epssScore": 0.60586,
       "epssDelta": 0.0,
       "deltaFingerprint": "2825a5f7fc9bca29",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-129747",
@@ -339,7 +309,7 @@
       "epssScore": 0.01013,
       "epssDelta": 0.0,
       "deltaFingerprint": "8a945c0984460f83",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:0856c3d4efe6",
@@ -368,7 +338,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:68f64e933cab",
@@ -397,7 +367,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:88b5b913f35c",
@@ -426,27 +396,27 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
-      "clusterKey": "PRE-CVE:96c1a58ca754",
+      "clusterKey": "PRE-CVE:6b93b009224b",
       "primaryCve": null,
       "relatedCves": [],
-      "headline": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+      "headline": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
       "links": [
-        "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+        "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
       ],
       "sources": [
         "The Hacker News"
       ],
       "matchedTags": [
-        ".NET / ASP.NET"
+        "EDR / Endpoint"
       ],
       "isStackRelevant": true,
-      "priorityScore": 25,
+      "priorityScore": 22,
       "reasonBadges": [
-        ".NET / ASP.NET"
+        "EDR / Endpoint"
       ],
       "inKev": false,
       "kevDueDate": null,
@@ -455,61 +425,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:27c752113cea",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-      "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
-      "links": [
-        "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 20,
-      "reasonBadges": [
-        "OOB / Active"
-      ],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:89d66554c131",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-      "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
-      "links": [
-        "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
-      ],
-      "sources": [
-        "BleepingComputer"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 20,
-      "reasonBadges": [
-        "OOB / Active"
-      ],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-114938",
@@ -529,16 +445,16 @@
       "isStackRelevant": false,
       "priorityScore": 15,
       "reasonBadges": [
-        "EPSS 72%"
+        "EPSS 71%"
       ],
       "inKev": false,
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.72539,
-      "epssDelta": 0.0924,
+      "epssScore": 0.71965,
+      "epssDelta": -0.0057,
       "deltaFingerprint": "6e91b2be247de5fe",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-98432",
@@ -567,7 +483,7 @@
       "epssScore": 0.86655,
       "epssDelta": 0.0,
       "deltaFingerprint": "ee9d2c1c482e230f",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-127148",
@@ -596,7 +512,7 @@
       "epssScore": 0.02503,
       "epssDelta": 0.0,
       "deltaFingerprint": "2ac9148fd17ce40c",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:1134be2a2e3d",
@@ -623,7 +539,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:a14098d67665",
@@ -650,7 +566,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:ff6dd94074e3",
@@ -677,7 +593,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-101194",
@@ -705,7 +621,7 @@
       "epssScore": 0.0056,
       "epssDelta": 0.0,
       "deltaFingerprint": "8f0a1149b0205080",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-101197",
@@ -733,7 +649,7 @@
       "epssScore": 0.00326,
       "epssDelta": 0.0,
       "deltaFingerprint": "1a635326e7b16119",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-103861",
@@ -764,7 +680,7 @@
       "epssScore": 0.00691,
       "epssDelta": 0.0,
       "deltaFingerprint": "bf3e1213593d572c",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-105819",
@@ -796,7 +712,34 @@
       "epssScore": 0.00644,
       "epssDelta": 0.0,
       "deltaFingerprint": "4a2323f8ba968b13",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-120017",
+      "primaryCve": "CVE-2026-120017",
+      "relatedCves": [
+        "CVE-2026-120017"
+      ],
+      "headline": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
+      "links": [
+        "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0044,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8de75a17bba95327",
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-121004",
@@ -824,7 +767,7 @@
       "epssScore": 0.00209,
       "epssDelta": 0.0,
       "deltaFingerprint": "fcdd2b1992933b3b",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-121879",
@@ -851,7 +794,7 @@
       "epssScore": 0.01027,
       "epssDelta": 0.0,
       "deltaFingerprint": "a26ba763b4f58212",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-127507",
@@ -875,10 +818,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.0,
+      "epssScore": 0.00923,
       "epssDelta": 0.0,
       "deltaFingerprint": "31b9f88f0b223ef1",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-128787",
@@ -902,10 +845,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00183,
-      "epssDelta": 0.0,
+      "epssScore": 0.00336,
+      "epssDelta": 0.0015,
       "deltaFingerprint": "b9e06d14559b4b8a",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-136817",
@@ -932,7 +875,7 @@
       "epssScore": 0.01426,
       "epssDelta": 0.0,
       "deltaFingerprint": "58e0402f89bd2d1e",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-137897",
@@ -959,7 +902,7 @@
       "epssScore": 0.00193,
       "epssDelta": 0.0,
       "deltaFingerprint": "edaa7c239d1398cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-140185",
@@ -986,7 +929,7 @@
       "epssScore": 0.00405,
       "epssDelta": 0.0,
       "deltaFingerprint": "32e03eef2ca5a8eb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-140188",
@@ -1013,7 +956,7 @@
       "epssScore": 0.00371,
       "epssDelta": 0.0,
       "deltaFingerprint": "436b6c3f179ef905",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-140192",
@@ -1040,7 +983,7 @@
       "epssScore": 0.00371,
       "epssDelta": 0.0,
       "deltaFingerprint": "956c050b35204daf",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-140195",
@@ -1067,7 +1010,7 @@
       "epssScore": 0.00276,
       "epssDelta": 0.0,
       "deltaFingerprint": "195617bbfc10ceb2",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-140198",
@@ -1094,7 +1037,7 @@
       "epssScore": 0.00276,
       "epssDelta": 0.0,
       "deltaFingerprint": "b18e8cec752b9a72",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-140208",
@@ -1121,7 +1064,7 @@
       "epssScore": 0.00276,
       "epssDelta": 0.0,
       "deltaFingerprint": "1099d45a4fd228d2",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-140285",
@@ -1154,10 +1097,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.0,
+      "epssScore": 0.00514,
       "epssDelta": 0.0,
       "deltaFingerprint": "9ddc58c7f12234a2",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-141110",
@@ -1181,10 +1124,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00781,
-      "epssDelta": 0.0,
+      "epssScore": 0.00938,
+      "epssDelta": 0.0016,
       "deltaFingerprint": "d35b69bf52e4909a",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-141683",
@@ -1208,10 +1151,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00392,
-      "epssDelta": 0.0,
+      "epssScore": 0.00369,
+      "epssDelta": -0.0002,
       "deltaFingerprint": "7cc2cfbc3be05bba",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-141685",
@@ -1235,10 +1178,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.0077,
-      "epssDelta": 0.0,
+      "epssScore": 0.00725,
+      "epssDelta": -0.0004,
       "deltaFingerprint": "a01a5bea338003ab",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-141717",
@@ -1265,7 +1208,7 @@
       "epssScore": 0.00443,
       "epssDelta": 0.0,
       "deltaFingerprint": "f5d0eff905313df5",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-141724",
@@ -1292,7 +1235,7 @@
       "epssScore": 0.00409,
       "epssDelta": 0.0,
       "deltaFingerprint": "e3fbf1a1fa0e0632",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-141752",
@@ -1319,7 +1262,7 @@
       "epssScore": 0.0038,
       "epssDelta": 0.0,
       "deltaFingerprint": "597787adce5536d3",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-141765",
@@ -1346,7 +1289,7 @@
       "epssScore": 0.00734,
       "epssDelta": 0.0,
       "deltaFingerprint": "bcdc83d541e74b4e",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-141770",
@@ -1373,7 +1316,7 @@
       "epssScore": 0.00493,
       "epssDelta": 0.0,
       "deltaFingerprint": "bd33828dc9ad936f",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-141830",
@@ -1400,7 +1343,7 @@
       "epssScore": 0.0082,
       "epssDelta": 0.0,
       "deltaFingerprint": "20e25cd6919c35a4",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-141875",
@@ -1427,7 +1370,7 @@
       "epssScore": 0.00417,
       "epssDelta": 0.0,
       "deltaFingerprint": "d03dfd6d7eea27f7",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-142466",
@@ -1454,7 +1397,7 @@
       "epssScore": 0.00361,
       "epssDelta": 0.0,
       "deltaFingerprint": "dee725f8413ee8ca",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-142720",
@@ -1481,7 +1424,7 @@
       "epssScore": 0.00247,
       "epssDelta": 0.0,
       "deltaFingerprint": "0186b4fbd541981f",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-146700",
@@ -1505,10 +1448,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.0,
+      "epssScore": 0.00671,
       "epssDelta": 0.0,
       "deltaFingerprint": "a0fd46717e20b5f9",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-147852",
@@ -1535,7 +1478,7 @@
       "epssScore": 0.0047,
       "epssDelta": 0.0,
       "deltaFingerprint": "e5391d02c6e83b10",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-147853",
@@ -1562,7 +1505,7 @@
       "epssScore": 0.00252,
       "epssDelta": 0.0,
       "deltaFingerprint": "e99a5b8cf138b6c0",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-147854",
@@ -1589,7 +1532,7 @@
       "epssScore": 0.0033,
       "epssDelta": 0.0,
       "deltaFingerprint": "d7d58b767191f6e3",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-147855",
@@ -1616,7 +1559,7 @@
       "epssScore": 0.00411,
       "epssDelta": 0.0,
       "deltaFingerprint": "b40c649991a84dba",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-147917",
@@ -1640,10 +1583,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00478,
-      "epssDelta": 0.0,
+      "epssScore": 0.00512,
+      "epssDelta": 0.0003,
       "deltaFingerprint": "dac586a0dae02916",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-147918",
@@ -1667,10 +1610,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00246,
-      "epssDelta": 0.0,
+      "epssScore": 0.00278,
+      "epssDelta": 0.0003,
       "deltaFingerprint": "0882fb2fc2765704",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-147919",
@@ -1694,10 +1637,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00304,
-      "epssDelta": 0.0,
+      "epssScore": 0.00279,
+      "epssDelta": -0.0003,
       "deltaFingerprint": "ab28082ff3107776",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-147921",
@@ -1721,10 +1664,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00414,
-      "epssDelta": 0.0,
+      "epssScore": 0.00461,
+      "epssDelta": 0.0005,
       "deltaFingerprint": "fd79f663035cb407",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-147965",
@@ -1751,7 +1694,7 @@
       "epssScore": 0.00441,
       "epssDelta": 0.0,
       "deltaFingerprint": "b0989bd9116d15ab",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-147988",
@@ -1778,7 +1721,7 @@
       "epssScore": 0.00297,
       "epssDelta": 0.0,
       "deltaFingerprint": "43271503306936ea",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-147990",
@@ -1805,7 +1748,7 @@
       "epssScore": 0.00446,
       "epssDelta": 0.0,
       "deltaFingerprint": "adb60948f1407085",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-147991",
@@ -1832,7 +1775,7 @@
       "epssScore": 0.00529,
       "epssDelta": 0.0,
       "deltaFingerprint": "ab8e141ecb431dd1",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-147993",
@@ -1859,7 +1802,7 @@
       "epssScore": 0.00297,
       "epssDelta": 0.0,
       "deltaFingerprint": "2903607c837c77ce",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-148060",
@@ -1883,10 +1826,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00583,
-      "epssDelta": 0.0,
+      "epssScore": 0.00726,
+      "epssDelta": 0.0014,
       "deltaFingerprint": "4cd2043564254deb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-148061",
@@ -1910,10 +1853,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00313,
-      "epssDelta": 0.0,
+      "epssScore": 0.00307,
+      "epssDelta": -0.0001,
       "deltaFingerprint": "5e10ce59701cf765",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149719",
@@ -1940,7 +1883,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "aa204bb21188e358",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149720",
@@ -1967,7 +1910,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "eecc0e2a3e4ba163",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149721",
@@ -1994,7 +1937,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "7a690343b6c20a22",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149722",
@@ -2021,7 +1964,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "97c3b5fd0da6c685",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149724",
@@ -2048,7 +1991,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "859ee39197c7cddb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149725",
@@ -2075,7 +2018,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "14ff2da46dd0cb4e",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149726",
@@ -2102,7 +2045,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "3df1fe5c371602aa",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149727",
@@ -2129,7 +2072,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "92a4866b1de0bf81",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149728",
@@ -2156,7 +2099,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "a1d8775e96a35242",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149729",
@@ -2183,7 +2126,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "6df90ea2ccea4d04",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149730",
@@ -2210,7 +2153,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "72e95b45a36ea64b",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149731",
@@ -2237,7 +2180,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "a5784f2d8cb14fd3",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149733",
@@ -2264,7 +2207,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "1552e1693790192b",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149734",
@@ -2291,7 +2234,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "6dfc3334001aab04",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149741",
@@ -2318,7 +2261,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "096c51336d89fdeb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149743",
@@ -2345,7 +2288,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "24bb128580b2a6a3",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-149744",
@@ -2372,7 +2315,34 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "71c41d406283047f",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-151084",
+      "primaryCve": "CVE-2026-151084",
+      "relatedCves": [
+        "CVE-2026-151084"
+      ],
+      "headline": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability",
+      "links": [
+        "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0051,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "db0fdc8344a0ba88",
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-2648",
@@ -2403,7 +2373,7 @@
       "epssScore": 0.00607,
       "epssDelta": 0.0,
       "deltaFingerprint": "de284af309c25409",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "CVE-2026-81572",
@@ -2434,7 +2404,32 @@
       "epssScore": 0.0013,
       "epssDelta": 0.0,
       "deltaFingerprint": "040658150c0d9828",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:02c079ad858b",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
+      "links": [
+        "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:0304f27db8d1",
@@ -2459,7 +2454,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:04246a11b997",
@@ -2484,16 +2479,16 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
-      "clusterKey": "PRE-CVE:18738d847668",
+      "clusterKey": "PRE-CVE:17a9fde6133a",
       "primaryCve": null,
       "relatedCves": [],
-      "headline": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
+      "headline": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned",
       "links": [
-        "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+        "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
       ],
       "sources": [
         "The Hacker News"
@@ -2509,19 +2504,19 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
-      "clusterKey": "PRE-CVE:196dac11bac8",
+      "clusterKey": "PRE-CVE:1b61c2229418",
       "primaryCve": null,
       "relatedCves": [],
-      "headline": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+      "headline": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
       "links": [
-        "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+        "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
       ],
       "sources": [
-        "The Hacker News"
+        "BleepingComputer"
       ],
       "matchedTags": [],
       "isStackRelevant": false,
@@ -2534,7 +2529,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:1bf93567a9e6",
@@ -2559,7 +2554,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:1d581a91cc80",
@@ -2584,7 +2579,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:2063a80cf78b",
@@ -2609,7 +2604,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:23306881bdb1",
@@ -2634,7 +2629,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:2992ef690ae9",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Rebuild the planet",
+      "summary": "For the last twelve months, I\u2019ve worried that I was overestimating how fast this would change. Every time I looked back, I\u2019d underestimated it. I hope I\u2019m not making that mistake again right now. Every single person and company I\u2019ve talked to with frontier access is staring at a wall. We are too. We\u2019re finding more terrible vulnerabilities than we know how to upstream, and they\u2019re coming in",
+      "links": [
+        "https://thehackernews.com/2026/12/rebuild-planet.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:2c35f0d4c13f",
@@ -2660,7 +2680,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:319cfa27fabd",
@@ -2685,7 +2705,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:36eb1841d72e",
@@ -2710,32 +2730,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:389ae8783e5c",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "Official Windows Mailbird installer compromised to push malware",
-      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-      "links": [
-        "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
-      ],
-      "sources": [
-        "BleepingComputer"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:3cadcfaf4660",
@@ -2760,7 +2755,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:44ef4e5cc355",
@@ -2785,7 +2780,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:5066af2a5cf6",
@@ -2810,7 +2805,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:511c39b04da8",
@@ -2835,19 +2830,19 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
-      "clusterKey": "PRE-CVE:587069646c57",
+      "clusterKey": "PRE-CVE:5c0d88cd68e8",
       "primaryCve": null,
       "relatedCves": [],
-      "headline": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+      "headline": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
       "links": [
-        "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+        "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
       ],
       "sources": [
-        "The Hacker News"
+        "BleepingComputer"
       ],
       "matchedTags": [],
       "isStackRelevant": false,
@@ -2860,7 +2855,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:69914dc07c0c",
@@ -2885,7 +2880,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:6fab830577e8",
@@ -2910,7 +2905,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:73340b6dbdfc",
@@ -2935,7 +2930,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:740d6aafc1b1",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Microsoft fixes Windows Hello issues caused by December updates",
+      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:75360e039ca9",
@@ -2960,7 +2980,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:783940a2bbb6",
@@ -2985,32 +3005,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:7e32f393c2cf",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than \u20ac3 million in cryptocurrency and fiat currency. [...]",
-      "links": [
-        "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
-      ],
-      "sources": [
-        "BleepingComputer"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:818fd191a8dc",
@@ -3035,7 +3030,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:858f318e3d05",
@@ -3060,19 +3055,19 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
-      "clusterKey": "PRE-CVE:9115568aec03",
+      "clusterKey": "PRE-CVE:907cc89e6c8e",
       "primaryCve": null,
       "relatedCves": [],
-      "headline": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+      "headline": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
       "links": [
-        "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+        "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
       ],
       "sources": [
-        "BleepingComputer"
+        "The Hacker News"
       ],
       "matchedTags": [],
       "isStackRelevant": false,
@@ -3085,7 +3080,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:93f3d5c85047",
@@ -3110,7 +3105,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:96743e81bfe0",
@@ -3135,7 +3130,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:99802a8b1900",
@@ -3160,7 +3155,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:9a81487ce23b",
@@ -3185,7 +3180,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:9efa27bf1f40",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "The Real Challenge Isn\u2019t the Deadline; It\u2019s Knowing Your Exposure",
+      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:a24d2d184a45",
@@ -3210,7 +3230,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:a54f0cf23ead",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:aa9ed2c786c0",
@@ -3235,32 +3280,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:b2e5e0c31cfb",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
-      "summary": "As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down as Director of the Internet Storm Center on December 31, 2026. It is my turn to be on duty today, and it is a privilege to share my reflections as an ISC Handler. This diary entry is not about vulnerabilities, phishing emails, or shenanigans on the Internet. It is a thank-you note, of sorts, to the person who shaped how I approach this craft, and by extension, how the diary you are reading came to exist at all. &#xd;",
-      "links": [
-        "https://isc.sans.edu/diary/rss/33608"
-      ],
-      "sources": [
-        "SANS ISC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:b3c9bbe978f9",
@@ -3285,7 +3305,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:b7299ea256bc",
@@ -3310,7 +3330,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:b9219635797d",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
+      "summary": "I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email. &#xd;",
+      "links": [
+        "https://isc.sans.edu/diary/rss/33632"
+      ],
+      "sources": [
+        "SANS ISC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:bac8c80f141c",
@@ -3335,7 +3380,57 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:bc926d255f72",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Webinar: How browser-based attacks bypass traditional security defenses",
+      "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:bd14f9786927",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Insurance giant MetLife discloses breach of groups benefits portals",
+      "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:c23fb5432d5a",
@@ -3360,7 +3455,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:c4e05ccc77e8",
@@ -3385,7 +3480,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:d390fdee13f8",
@@ -3410,32 +3505,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:d43ca2781b65",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "Backup is now a security control: Building the 2027 MSP stack",
-      "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
-      "links": [
-        "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/"
-      ],
-      "sources": [
-        "BleepingComputer"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:d7cea6cf8448",
@@ -3460,32 +3530,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:e45338a6719f",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
-      "links": [
-        "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:eeacf63fb006",
@@ -3510,16 +3555,16 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
-      "clusterKey": "PRE-CVE:f6e331597b77",
+      "clusterKey": "PRE-CVE:f858dcfba6c2",
       "primaryCve": null,
       "relatedCves": [],
-      "headline": "Barnes & Noble discloses data breach exposing customer info",
-      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "headline": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
       "links": [
-        "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+        "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
       ],
       "sources": [
         "BleepingComputer"
@@ -3535,7 +3580,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     },
     {
       "clusterKey": "PRE-CVE:f8a59f50d932",
@@ -3560,7 +3605,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-16T05:45:42.214752+00:00"
+      "updatedAt": "2026-12-16T16:55:26.598844+00:00"
     }
   ],
   "recentIocs": []
