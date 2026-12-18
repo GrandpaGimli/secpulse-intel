@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T18:18:48.257125+00:00",
+  "generatedAt": "2026-12-18T22:20:04.183342+00:00",
   "stats": {
-    "totalClusters": 133,
+    "totalClusters": 164,
     "stackRelevantCount": 13,
-    "filteredNoiseCount": 120
+    "filteredNoiseCount": 151
   },
   "clusters": [
     {
@@ -42,7 +42,7 @@
       "epssScore": 0.28413,
       "epssDelta": 0.0,
       "deltaFingerprint": "c1961bfa3cc17df5",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-145705",
@@ -76,46 +76,9 @@
         "CWE-125"
       ],
       "epssScore": 0.79043,
-      "epssDelta": 0.0446,
+      "epssDelta": 0.0,
       "deltaFingerprint": "25d65edd01db1b74",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-142383",
-      "primaryCve": "CVE-2026-142383",
-      "relatedCves": [
-        "CVE-2026-142383"
-      ],
-      "headline": "Fortinet FortiWeb: Fortinet FortiWeb Path Traversal Vulnerability",
-      "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
-      "links": [
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
-      ],
-      "sources": [
-        "CISA KEV"
-      ],
-      "matchedTags": [
-        "Perimeter"
-      ],
-      "isStackRelevant": true,
-      "priorityScore": 64,
-      "reasonBadges": [
-        "Perimeter",
-        "CISA KEV",
-        "Due 2026-12-19",
-        "Forensic Triage",
-        "+53% Spike"
-      ],
-      "inKev": true,
-      "kevDueDate": "2026-12-19",
-      "forensicTriage": true,
-      "cwes": [
-        "CWE-22"
-      ],
-      "epssScore": 0.58129,
-      "epssDelta": 0.5333,
-      "deltaFingerprint": "04f11f2888236a3a",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-131524",
@@ -149,9 +112,45 @@
         "CWE-122"
       ],
       "epssScore": 0.09849,
-      "epssDelta": 0.0041,
+      "epssDelta": 0.0,
       "deltaFingerprint": "f9602f9ee6b652b2",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-142383",
+      "primaryCve": "CVE-2026-142383",
+      "relatedCves": [
+        "CVE-2026-142383"
+      ],
+      "headline": "Fortinet FortiWeb: Fortinet FortiWeb Path Traversal Vulnerability",
+      "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
+      ],
+      "sources": [
+        "CISA KEV"
+      ],
+      "matchedTags": [
+        "Perimeter"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 58,
+      "reasonBadges": [
+        "Perimeter",
+        "CISA KEV",
+        "Due 2026-12-19",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-19",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-22"
+      ],
+      "epssScore": 0.58129,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "04f11f2888236a3a",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:ccfb6293f4b3",
@@ -181,7 +180,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-133146",
@@ -219,7 +218,7 @@
       "epssScore": 0.0085,
       "epssDelta": 0.0,
       "deltaFingerprint": "f908b49ca9d8fd72",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2022-0342",
@@ -256,9 +255,9 @@
         "CWE-287"
       ],
       "epssScore": 0.99832,
-      "epssDelta": -0.001,
+      "epssDelta": 0.0,
       "deltaFingerprint": "dbdc95df8b073213",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-123903",
@@ -293,7 +292,81 @@
       "epssScore": 0.85561,
       "epssDelta": 0.0,
       "deltaFingerprint": "2159986f9cc49f5d",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-146857",
+      "primaryCve": "CVE-2026-146857",
+      "relatedCves": [
+        "CVE-2026-146857",
+        "CVE-2026-146859",
+        "CVE-2026-146868",
+        "CVE-2026-146879",
+        "CVE-2026-146888",
+        "CVE-2026-152070",
+        "CVE-2026-152079"
+      ],
+      "headline": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-152070 Acronis Backup Improper Authorization Vulnerability CVE-2026-152079 Acronis Ba",
+      "links": [
+        "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+      ],
+      "sources": [
+        "CISA Alerts",
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 42,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-21",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-21",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-89"
+      ],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "2609896bbcc08d20",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-146888",
+      "primaryCve": "CVE-2026-146888",
+      "relatedCves": [
+        "CVE-2026-146888"
+      ],
+      "headline": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+      "links": [
+        "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+      ],
+      "sources": [
+        "The Hacker News",
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 42,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-21",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-21",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-78"
+      ],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "7799f3ff4578e4a2",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2022-26771",
@@ -324,9 +397,9 @@
         "CWE-787"
       ],
       "epssScore": 0.028,
-      "epssDelta": 0.0046,
+      "epssDelta": 0.0,
       "deltaFingerprint": "0930ce1758caa821",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2022-32793",
@@ -357,9 +430,9 @@
         "CWE-787"
       ],
       "epssScore": 0.02247,
-      "epssDelta": 0.0035,
+      "epssDelta": 0.0,
       "deltaFingerprint": "18113bc26bb41875",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2023-45648",
@@ -390,9 +463,9 @@
         "CWE-20"
       ],
       "epssScore": 0.27812,
-      "epssDelta": 0.0262,
+      "epssDelta": 0.0,
       "deltaFingerprint": "137907c545a488ef",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2024-37152",
@@ -424,9 +497,9 @@
         "CWE-306"
       ],
       "epssScore": 0.1999,
-      "epssDelta": 0.0137,
+      "epssDelta": 0.0,
       "deltaFingerprint": "72ab20a97c1538a7",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2024-38474",
@@ -457,9 +530,9 @@
         "CWE-116"
       ],
       "epssScore": 0.04449,
-      "epssDelta": 0.0033,
+      "epssDelta": 0.0,
       "deltaFingerprint": "742cb4824015ed3c",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2025-29927",
@@ -490,9 +563,9 @@
         "CWE-285"
       ],
       "epssScore": 0.99484,
-      "epssDelta": 0.0028,
+      "epssDelta": 0.0,
       "deltaFingerprint": "5959a3dba51e9398",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2025-4388",
@@ -523,9 +596,9 @@
         "CWE-79"
       ],
       "epssScore": 0.17143,
-      "epssDelta": 0.0059,
+      "epssDelta": 0.0,
       "deltaFingerprint": "12572ac9a9a513ab",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2025-4576",
@@ -558,7 +631,7 @@
       "epssScore": 0.03507,
       "epssDelta": 0.0,
       "deltaFingerprint": "798e8afc0dd3509e",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2025-46337",
@@ -589,9 +662,9 @@
         "CWE-89"
       ],
       "epssScore": 0.01602,
-      "epssDelta": 0.0024,
+      "epssDelta": 0.0,
       "deltaFingerprint": "f42db5d3b3ce0665",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-120017",
@@ -622,9 +695,108 @@
         "CWE-347"
       ],
       "epssScore": 0.0108,
-      "epssDelta": 0.0011,
+      "epssDelta": 0.0,
       "deltaFingerprint": "b65476bc6bcc2e14",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-146859",
+      "primaryCve": "CVE-2026-146859",
+      "relatedCves": [
+        "CVE-2026-146859"
+      ],
+      "headline": "Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+      ],
+      "sources": [
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 40,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-21",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-21",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-78"
+      ],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "b9995aa5de0968fc",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-146868",
+      "primaryCve": "CVE-2026-146868",
+      "relatedCves": [
+        "CVE-2026-146868"
+      ],
+      "headline": "Mitel MiCollab and MiVoice: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+      ],
+      "sources": [
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 40,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-21",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-21",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-434"
+      ],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "f7b7e316f7ed3f9f",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-146879",
+      "primaryCve": "CVE-2026-146879",
+      "relatedCves": [
+        "CVE-2026-146879"
+      ],
+      "headline": "Mitel MiCollab: Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+      ],
+      "sources": [
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 40,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-21",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-21",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-798"
+      ],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "2bbd05e82f715f62",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-151754",
@@ -656,9 +828,9 @@
         "CWE-306"
       ],
       "epssScore": 0.02296,
-      "epssDelta": 0.0115,
+      "epssDelta": 0.0,
       "deltaFingerprint": "d51dcfea338f4ad4",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-154269",
@@ -691,7 +863,106 @@
       "epssScore": 0.00604,
       "epssDelta": 0.0,
       "deltaFingerprint": "5b2fd592a69c754c",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-155111",
+      "primaryCve": "CVE-2026-155111",
+      "relatedCves": [
+        "CVE-2026-155111"
+      ],
+      "headline": "Mitel MiCollab: Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+      ],
+      "sources": [
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 40,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-21",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-21",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-1188"
+      ],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "e1a50cef85f1d4c7",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-155112",
+      "primaryCve": "CVE-2026-155112",
+      "relatedCves": [
+        "CVE-2026-155112"
+      ],
+      "headline": "Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+      ],
+      "sources": [
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 40,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-21",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-21",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-78"
+      ],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "9b569971fb967474",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-155117",
+      "primaryCve": "CVE-2026-155117",
+      "relatedCves": [
+        "CVE-2026-155117"
+      ],
+      "headline": "Mitel MiCollab: Mitel MiCollab Untrusted Search Path Vulnerability",
+      "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
+      ],
+      "sources": [
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 40,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-21",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-21",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-426"
+      ],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "dc96797603419149",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-41225",
@@ -722,9 +993,9 @@
         "CWE-648"
       ],
       "epssScore": 0.0086,
-      "epssDelta": 0.0007,
+      "epssDelta": 0.0,
       "deltaFingerprint": "b564edcb6e17a55a",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-58072",
@@ -755,9 +1026,9 @@
         "CWE-22"
       ],
       "epssScore": 0.01444,
-      "epssDelta": 0.0016,
+      "epssDelta": 0.0,
       "deltaFingerprint": "73ee138ef5909796",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-58073",
@@ -788,9 +1059,9 @@
         "CWE-288"
       ],
       "epssScore": 0.0163,
-      "epssDelta": 0.001,
+      "epssDelta": 0.0,
       "deltaFingerprint": "9d22339191f37bc0",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-86934",
@@ -821,9 +1092,9 @@
         "CWE-693"
       ],
       "epssScore": 0.10476,
-      "epssDelta": 0.0967,
+      "epssDelta": 0.0,
       "deltaFingerprint": "516249c37d8f6d2c",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2024-25608",
@@ -853,9 +1124,9 @@
         "CWE-601"
       ],
       "epssScore": 0.02058,
-      "epssDelta": 0.001,
+      "epssDelta": 0.0,
       "deltaFingerprint": "c23f4642fcd7feec",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2024-3157",
@@ -885,9 +1156,9 @@
         "CWE-787"
       ],
       "epssScore": 0.01849,
-      "epssDelta": 0.0021,
+      "epssDelta": 0.0,
       "deltaFingerprint": "76d389ad3c141cc5",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2025-4123",
@@ -918,9 +1189,9 @@
         "CWE-601"
       ],
       "epssScore": 0.98702,
-      "epssDelta": -0.001,
+      "epssDelta": 0.0,
       "deltaFingerprint": "840e11cd0268dac8",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2025-54249",
@@ -950,9 +1221,73 @@
         "CWE-918"
       ],
       "epssScore": 0.25785,
-      "epssDelta": 0.0115,
+      "epssDelta": 0.0,
       "deltaFingerprint": "a1296babbeb76c9d",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-152070",
+      "primaryCve": "CVE-2026-152070",
+      "relatedCves": [
+        "CVE-2026-152070"
+      ],
+      "headline": "Acronis Acronis Backup: Acronis Backup Improper Authorization Vulnerability",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+      ],
+      "sources": [
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 32,
+      "reasonBadges": [
+        "CISA KEV",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2027-01-01",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-863"
+      ],
+      "epssScore": 0.0014,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "a9e7190fc8e449c7",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-152079",
+      "primaryCve": "CVE-2026-152079",
+      "relatedCves": [
+        "CVE-2026-152079"
+      ],
+      "headline": "Acronis Acronis Backup: Acronis Backup OS Command Injection Vulnerability",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+      ],
+      "sources": [
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 32,
+      "reasonBadges": [
+        "CISA KEV",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2027-01-01",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-78"
+      ],
+      "epssScore": 0.00818,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "25f7ec36b75f4299",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-109489",
@@ -983,7 +1318,7 @@
       "epssScore": 0.00789,
       "epssDelta": 0.0,
       "deltaFingerprint": "ef58c2e84e80df12",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-116716",
@@ -1014,7 +1349,7 @@
       "epssScore": 0.00994,
       "epssDelta": 0.0,
       "deltaFingerprint": "b0a3f02368ae2efc",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-125148",
@@ -1045,7 +1380,7 @@
       "epssScore": 0.00921,
       "epssDelta": 0.0,
       "deltaFingerprint": "5bfda76b769a5a37",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-136560",
@@ -1076,7 +1411,7 @@
       "epssScore": 0.00942,
       "epssDelta": 0.0,
       "deltaFingerprint": "47365a535aada3e1",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-139928",
@@ -1107,36 +1442,7 @@
       "epssScore": 0.00394,
       "epssDelta": 0.0,
       "deltaFingerprint": "5adec7c6f5cbd52a",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:0eac669854a0",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-      "links": [
-        "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
-      ],
-      "sources": [
-        "BleepingComputer"
-      ],
-      "matchedTags": [
-        "Windows / IIS"
-      ],
-      "isStackRelevant": true,
-      "priorityScore": 25,
-      "reasonBadges": [
-        "Windows / IIS"
-      ],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:17d304c6ca54",
@@ -1165,7 +1471,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:68f64e933cab",
@@ -1194,7 +1500,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:1af7fadf92f6",
@@ -1221,7 +1527,36 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:9bf55d5edec0",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "ZDI-26-1270: Cisco Snort file find_and_extract_vba Out-of-Bounds Read Information Disclosure Vulnerability",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 3.7.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1270/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [
+        "Perimeter"
+      ],
+      "isStackRelevant": true,
+      "priorityScore": 18,
+      "reasonBadges": [
+        "Perimeter"
+      ],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-114938",
@@ -1250,7 +1585,7 @@
       "epssScore": 0.71965,
       "epssDelta": 0.0,
       "deltaFingerprint": "6e91b2be247de5fe",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-152654",
@@ -1279,7 +1614,7 @@
       "epssScore": 0.00361,
       "epssDelta": 0.0,
       "deltaFingerprint": "2e01ab8bb0834f0f",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:1134be2a2e3d",
@@ -1306,7 +1641,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:e9bb393a47ce",
@@ -1333,7 +1668,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:ff6dd94074e3",
@@ -1360,7 +1695,64 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-121879",
+      "primaryCve": "CVE-2026-121879",
+      "relatedCves": [
+        "CVE-2026-121879"
+      ],
+      "headline": "Siemens SICAM FCM Configurator",
+      "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/* (CVE-2026-121879) CVSS Vendor Equipment v3 9.8 Siemens SICAM FCM Configurator 1 Vulnerability Relative Path Traversal Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countrie",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1269/"
+      ],
+      "sources": [
+        "CISA Alerts",
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 2,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.01027,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "a26ba763b4f58212",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-101194",
+      "primaryCve": "CVE-2026-101194",
+      "relatedCves": [
+        "CVE-2026-101194",
+        "CVE-2026-101199"
+      ],
+      "headline": "Siemens Building X Access for Android/iOS",
+      "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Building X Access for Android/iOS are affected: Building X Access for Android vers:intdot/&lt;2.3.2 (CVE-2026-101194, CVE-2026-101199) Building X Access for iOS vers:intdot/&lt;2.3.2",
+      "links": [
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06"
+      ],
+      "sources": [
+        "CISA Alerts"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0056,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8f0a1149b0205080",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-103861",
@@ -1391,7 +1783,7 @@
       "epssScore": 0.00691,
       "epssDelta": 0.0,
       "deltaFingerprint": "bf3e1213593d572c",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-109500",
@@ -1418,7 +1810,7 @@
       "epssScore": 0.00689,
       "epssDelta": 0.0,
       "deltaFingerprint": "412a0ac4377df2d0",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-110054",
@@ -1445,7 +1837,7 @@
       "epssScore": 0.00948,
       "epssDelta": 0.0,
       "deltaFingerprint": "0cd93e66cf467a7e",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-112720",
@@ -1472,7 +1864,7 @@
       "epssScore": 0.00558,
       "epssDelta": 0.0,
       "deltaFingerprint": "29e8aa860c488ccf",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-118732",
@@ -1499,7 +1891,7 @@
       "epssScore": 0.00929,
       "epssDelta": 0.0,
       "deltaFingerprint": "96affe96ae26d52a",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-118740",
@@ -1526,7 +1918,7 @@
       "epssScore": 0.00923,
       "epssDelta": 0.0,
       "deltaFingerprint": "bbb2160c3ce71343",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-119987",
@@ -1553,22 +1945,21 @@
       "epssScore": 0.00446,
       "epssDelta": 0.0,
       "deltaFingerprint": "738f63e9a91b448b",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
-      "clusterKey": "CVE-2026-121004",
-      "primaryCve": "CVE-2026-121004",
+      "clusterKey": "CVE-2026-121878",
+      "primaryCve": "CVE-2026-121878",
       "relatedCves": [
-        "CVE-2026-121004",
-        "CVE-2026-121005"
+        "CVE-2026-121878"
       ],
-      "headline": "Siemens Tecnomatix Plant Simulation",
-      "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Tecnomatix Plant Simulation are affected: Tecnomatix Plant Simulation V2504 vers:intdot/&lt;2504.0021 (CVE-2026-121004, CVE-2026-121005) Tecnomatix Plant ",
+      "headline": "ZDI-26-1281: Siemens SICAM FSI Manager Hard-Coded Credentials Authentication Bypass Vulnerability",
+      "summary": "This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-121878.",
       "links": [
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1281/"
       ],
       "sources": [
-        "CISA Alerts"
+        "Zero Day Initiative"
       ],
       "matchedTags": [],
       "isStackRelevant": false,
@@ -1578,37 +1969,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00209,
+      "epssScore": 0.01482,
       "epssDelta": 0.0,
-      "deltaFingerprint": "fcdd2b1992933b3b",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-121879",
-      "primaryCve": "CVE-2026-121879",
-      "relatedCves": [
-        "CVE-2026-121879"
-      ],
-      "headline": "Siemens SICAM FCM Configurator",
-      "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/* (CVE-2026-121879) CVSS Vendor Equipment v3 9.8 Siemens SICAM FCM Configurator 1 Vulnerability Relative Path Traversal Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countrie",
-      "links": [
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12"
-      ],
-      "sources": [
-        "CISA Alerts"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.01027,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "a26ba763b4f58212",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "deltaFingerprint": "7b82ba5294b06c6b",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-122186",
@@ -1635,7 +1999,7 @@
       "epssScore": 0.00616,
       "epssDelta": 0.0,
       "deltaFingerprint": "283d3197eb3d4b4d",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-123793",
@@ -1662,7 +2026,7 @@
       "epssScore": 0.00545,
       "epssDelta": 0.0,
       "deltaFingerprint": "0a518f8a64fa6646",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-124115",
@@ -1689,7 +2053,7 @@
       "epssScore": 0.01049,
       "epssDelta": 0.0,
       "deltaFingerprint": "9cb17645691e3c85",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-124132",
@@ -1716,7 +2080,7 @@
       "epssScore": 0.00553,
       "epssDelta": 0.0,
       "deltaFingerprint": "254f3417edbe7613",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-125131",
@@ -1744,7 +2108,7 @@
       "epssScore": 0.00512,
       "epssDelta": 0.0,
       "deltaFingerprint": "77a6bdc1cec53e06",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-125457",
@@ -1771,7 +2135,7 @@
       "epssScore": 0.00773,
       "epssDelta": 0.0,
       "deltaFingerprint": "1c24edf009d2f475",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-126882",
@@ -1798,21 +2162,21 @@
       "epssScore": 0.00235,
       "epssDelta": 0.0,
       "deltaFingerprint": "317a326915e38e55",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
-      "clusterKey": "CVE-2026-128787",
-      "primaryCve": "CVE-2026-128787",
+      "clusterKey": "CVE-2026-126960",
+      "primaryCve": "CVE-2026-126960",
       "relatedCves": [
-        "CVE-2026-128787"
+        "CVE-2026-126960"
       ],
-      "headline": "Mitsubishi Electric GX Works3",
-      "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete protected the protected control programs information. The following versions of Mitsubishi Electric GX Works3 are affected: Mitsubishi Electric GX Works3 vers:all/* (CVE-2026-128787) CVSS Vendor Equipment v3 8.8 Mitsubishi Electric Mitsubishi Electr",
+      "headline": "ZDI-26-1276: KeePassXC Browser Integration Incorrect Authorization Information Disclosure Vulnerability",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of KeePassXC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-126960.",
       "links": [
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02"
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1276/"
       ],
       "sources": [
-        "CISA Alerts"
+        "Zero Day Initiative"
       ],
       "matchedTags": [],
       "isStackRelevant": false,
@@ -1822,10 +2186,118 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00336,
+      "epssScore": 0.0,
       "epssDelta": 0.0,
-      "deltaFingerprint": "b9e06d14559b4b8a",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "deltaFingerprint": "81054534f8a2fc12",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-127507",
+      "primaryCve": "CVE-2026-127507",
+      "relatedCves": [
+        "CVE-2026-127507"
+      ],
+      "headline": "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-127507.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.06483,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "31b9f88f0b223ef1",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-132551",
+      "primaryCve": "CVE-2026-132551",
+      "relatedCves": [
+        "CVE-2026-132551"
+      ],
+      "headline": "ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132551.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0127,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8386b35ccf8d0666",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-132552",
+      "primaryCve": "CVE-2026-132552",
+      "relatedCves": [
+        "CVE-2026-132552"
+      ],
+      "headline": "ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132552.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.01473,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "4fa067c1cba1394c",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-132553",
+      "primaryCve": "CVE-2026-132553",
+      "relatedCves": [
+        "CVE-2026-132553"
+      ],
+      "headline": "ZDI-26-1280: Apple macOS USD File Parsing Integer Overflow Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132553.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1280/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00279,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "7627c4d6618f281c",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-134401",
@@ -1852,7 +2324,7 @@
       "epssScore": 0.02233,
       "epssDelta": 0.0,
       "deltaFingerprint": "40c1aec16ec18eb1",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-134590",
@@ -1894,7 +2366,7 @@
       "epssScore": 0.00234,
       "epssDelta": 0.0,
       "deltaFingerprint": "994c36c755fd3b29",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-134905",
@@ -1922,21 +2394,21 @@
       "epssScore": 0.00653,
       "epssDelta": 0.0,
       "deltaFingerprint": "a3caaac4d7e02fe9",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
-      "clusterKey": "CVE-2026-137897",
-      "primaryCve": "CVE-2026-137897",
+      "clusterKey": "CVE-2026-135195",
+      "primaryCve": "CVE-2026-135195",
       "relatedCves": [
-        "CVE-2026-137897"
+        "CVE-2026-135195"
       ],
-      "headline": "Siemens debsbom",
-      "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions of Siemens debsbom are affected: debsbom vers:intdot/&lt;0.11.0 (CVE-2026-137897) CVSS Vendor Equipment v3 3.1 Siemens debsbom 1 Vulnerability Improper Validation of Integrity Check Value Background C",
+      "headline": "ZDI-26-1274: Dassault Syst\u00e8mes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135195.",
       "links": [
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1274/"
       ],
       "sources": [
-        "CISA Alerts"
+        "Zero Day Initiative"
       ],
       "matchedTags": [],
       "isStackRelevant": false,
@@ -1946,10 +2418,118 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00193,
+      "epssScore": 0.00255,
       "epssDelta": 0.0,
-      "deltaFingerprint": "edaa7c239d1398cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "deltaFingerprint": "93dda18c96a738a1",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-135196",
+      "primaryCve": "CVE-2026-135196",
+      "relatedCves": [
+        "CVE-2026-135196"
+      ],
+      "headline": "ZDI-26-1273: Dassault Syst\u00e8mes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135196.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1273/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00255,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "6c0de77501675fc5",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-135197",
+      "primaryCve": "CVE-2026-135197",
+      "relatedCves": [
+        "CVE-2026-135197"
+      ],
+      "headline": "ZDI-26-1272: Dassault Syst\u00e8mes eDrawings EASM File Parsing Memory Corruption Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135197.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1272/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00165,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "a1b80764bed6a86d",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-135198",
+      "primaryCve": "CVE-2026-135198",
+      "relatedCves": [
+        "CVE-2026-135198"
+      ],
+      "headline": "ZDI-26-1271: Dassault Syst\u00e8mes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135198.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1271/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00165,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "26ba261835d1d63d",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-138348",
+      "primaryCve": "CVE-2026-138348",
+      "relatedCves": [
+        "CVE-2026-138348"
+      ],
+      "headline": "ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following CVEs are assigned: CVE-2026-138348.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1285/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0123,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "2bd2a85d9cd38bc5",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-138442",
@@ -1976,7 +2556,7 @@
       "epssScore": 0.00624,
       "epssDelta": 0.0,
       "deltaFingerprint": "404ec930f3091e7f",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-141683",
@@ -2003,7 +2583,7 @@
       "epssScore": 0.00417,
       "epssDelta": 0.0,
       "deltaFingerprint": "7cc2cfbc3be05bba",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-141685",
@@ -2030,7 +2610,7 @@
       "epssScore": 0.0082,
       "epssDelta": 0.0,
       "deltaFingerprint": "a01a5bea338003ab",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-141717",
@@ -2057,7 +2637,7 @@
       "epssScore": 0.00443,
       "epssDelta": 0.0,
       "deltaFingerprint": "f5d0eff905313df5",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-141724",
@@ -2084,7 +2664,7 @@
       "epssScore": 0.00409,
       "epssDelta": 0.0,
       "deltaFingerprint": "e3fbf1a1fa0e0632",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-141752",
@@ -2111,7 +2691,7 @@
       "epssScore": 0.0038,
       "epssDelta": 0.0,
       "deltaFingerprint": "597787adce5536d3",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-141765",
@@ -2138,7 +2718,7 @@
       "epssScore": 0.00734,
       "epssDelta": 0.0,
       "deltaFingerprint": "bcdc83d541e74b4e",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-141770",
@@ -2165,7 +2745,7 @@
       "epssScore": 0.00493,
       "epssDelta": 0.0,
       "deltaFingerprint": "bd33828dc9ad936f",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-142720",
@@ -2192,7 +2772,7 @@
       "epssScore": 0.00247,
       "epssDelta": 0.0,
       "deltaFingerprint": "0186b4fbd541981f",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-144285",
@@ -2219,7 +2799,7 @@
       "epssScore": 0.01046,
       "epssDelta": 0.0,
       "deltaFingerprint": "67cbd9b66a4103cf",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-146700",
@@ -2246,7 +2826,7 @@
       "epssScore": 0.00671,
       "epssDelta": 0.0,
       "deltaFingerprint": "a0fd46717e20b5f9",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-146833",
@@ -2273,34 +2853,7 @@
       "epssScore": 0.00376,
       "epssDelta": 0.0,
       "deltaFingerprint": "74ad98d6ea60b209",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-146888",
-      "primaryCve": "CVE-2026-146888",
-      "relatedCves": [
-        "CVE-2026-146888"
-      ],
-      "headline": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
-      "links": [
-        "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "59db1e011193e2ce",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-147536",
@@ -2327,7 +2880,7 @@
       "epssScore": 0.00498,
       "epssDelta": 0.0,
       "deltaFingerprint": "eda62d367c1a4438",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-147700",
@@ -2354,7 +2907,7 @@
       "epssScore": 0.00644,
       "epssDelta": 0.0,
       "deltaFingerprint": "71b860e0f3039cd3",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-147761",
@@ -2381,7 +2934,7 @@
       "epssScore": 0.02638,
       "epssDelta": 0.0,
       "deltaFingerprint": "9b5ec05c90c7e5e2",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-149556",
@@ -2408,7 +2961,277 @@
       "epssScore": 0.00192,
       "epssDelta": 0.0,
       "deltaFingerprint": "e81853aa40e1616e",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149559",
+      "primaryCve": "CVE-2026-149559",
+      "relatedCves": [
+        "CVE-2026-149559"
+      ],
+      "headline": "ZDI-26-1282: VMware Workstation HGFS Link Following Local Privilege Escalation Vulnerability",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target guest system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149559.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1282/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00158,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "e64079499056cbae",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149560",
+      "primaryCve": "CVE-2026-149560",
+      "relatedCves": [
+        "CVE-2026-149560"
+      ],
+      "headline": "ZDI-26-1283: VMware Workstation vmware-authd Link Following Local Privilege Escalation Vulnerability",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation Pro. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149560.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1283/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00137,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "fa53cdf70d991eba",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149561",
+      "primaryCve": "CVE-2026-149561",
+      "relatedCves": [
+        "CVE-2026-149561"
+      ],
+      "headline": "ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149561.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1284/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00154,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "76513be168b82637",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149729",
+      "primaryCve": "CVE-2026-149729",
+      "relatedCves": [
+        "CVE-2026-149729"
+      ],
+      "headline": "ZDI-26-1261: (Pwn2Own) Philips Hue Bridge Pro 050_load_container_image Unchecked Return Value Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI has assigned a CVSS rating of 3.9. The following CVEs are assigned: CVE-2026-149729.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1261/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "6df90ea2ccea4d04",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149730",
+      "primaryCve": "CVE-2026-149730",
+      "relatedCves": [
+        "CVE-2026-149730"
+      ],
+      "headline": "ZDI-26-1262: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher External Control of File Path Arbitrary File Deletion Vulnerability",
+      "summary": "This vulnerability allows local attackers to delete arbitrary files on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.3. The following CVEs are assigned: CVE-2026-149730.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1262/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "72e95b45a36ea64b",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149731",
+      "primaryCve": "CVE-2026-149731",
+      "relatedCves": [
+        "CVE-2026-149731"
+      ],
+      "headline": "ZDI-26-1263: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149731.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1263/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "a5784f2d8cb14fd3",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149733",
+      "primaryCve": "CVE-2026-149733",
+      "relatedCves": [
+        "CVE-2026-149733"
+      ],
+      "headline": "ZDI-26-1264: (Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability",
+      "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI has assigned a CVSS rating of 3.5. The following CVEs are assigned: CVE-2026-149733.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1264/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "1552e1693790192b",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149734",
+      "primaryCve": "CVE-2026-149734",
+      "relatedCves": [
+        "CVE-2026-149734"
+      ],
+      "headline": "ZDI-26-1265: (Pwn2Own) Philips Hue Bridge Pro Race Condition Local Privilege Escalation Vulnerability",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149734.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1265/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "6dfc3334001aab04",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149741",
+      "primaryCve": "CVE-2026-149741",
+      "relatedCves": [
+        "CVE-2026-149741"
+      ],
+      "headline": "ZDI-26-1266: MariaDB CONNECT Storage Engine Stack-based Buffer Overflow Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MariaDB. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5. The following CVEs are assigned: CVE-2026-149741.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1266/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "096c51336d89fdeb",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-149744",
+      "primaryCve": "CVE-2026-149744",
+      "relatedCves": [
+        "CVE-2026-149744"
+      ],
+      "headline": "ZDI-26-1267: 7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.0. The following CVEs are assigned: CVE-2026-149744.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1267/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "71c41d406283047f",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-149932",
@@ -2440,7 +3263,7 @@
       "epssScore": 0.00779,
       "epssDelta": 0.0,
       "deltaFingerprint": "b891b74e2a1aadf0",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-155310",
@@ -2468,7 +3291,34 @@
       "epssScore": 0.00185,
       "epssDelta": 0.0,
       "deltaFingerprint": "aef940b86def3144",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-76430",
+      "primaryCve": "CVE-2026-76430",
+      "relatedCves": [
+        "CVE-2026-76430"
+      ],
+      "headline": "ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-76430.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00587,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "0b6c854c8e26a68f",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "CVE-2026-81572",
@@ -2499,7 +3349,7 @@
       "epssScore": 0.0013,
       "epssDelta": 0.0,
       "deltaFingerprint": "040658150c0d9828",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:0304f27db8d1",
@@ -2524,7 +3374,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:04246a11b997",
@@ -2549,7 +3399,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:0edf42a97e67",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:12948cdc78ec",
@@ -2574,7 +3449,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:1b9512425fb7",
@@ -2599,7 +3474,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:1d581a91cc80",
@@ -2624,7 +3499,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:2063a80cf78b",
@@ -2649,7 +3524,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:25ae8b49eed8",
@@ -2674,7 +3549,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:2c35f0d4c13f",
@@ -2683,7 +3558,8 @@
       "headline": "Siemens SIMATIC S7 PLCs Web Server",
       "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is accessed directly without an intermediate HTTP proxy are not affected. Siemens has released new versions for several affected products and recommends to update to the latest versions. Sie",
       "links": [
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14"
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13"
       ],
       "sources": [
         "CISA Alerts"
@@ -2699,7 +3575,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:31b3d1ff74bf",
@@ -2724,7 +3600,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:36eb1841d72e",
@@ -2749,7 +3625,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:3c639362a226",
@@ -2774,7 +3650,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:3e65385a8ce7",
@@ -2799,7 +3675,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:4d0b4145f9bd",
@@ -2824,7 +3700,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:6bf982bcb9a7",
@@ -2849,7 +3725,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:6fab830577e8",
@@ -2874,7 +3750,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:73340b6dbdfc",
@@ -2899,7 +3775,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:75360e039ca9",
@@ -2924,7 +3800,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:783940a2bbb6",
@@ -2949,7 +3825,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:80ea44e58b07",
@@ -2974,7 +3850,57 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:83191bd2425e",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "ZDI-26-1275: (Pwn2Own) LiteLLM GOOGLE_EXTERNAL_ACCOUNT_ALLOW_EXECUTABLES Security Feature Bypass Vulnerability",
+      "summary": "This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 2.7.",
+      "links": [
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1275/"
+      ],
+      "sources": [
+        "Zero Day Initiative"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:84a899b639e5",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Side-channel attack could leak 1Password vault data to any site",
+      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:8b2466463119",
@@ -2999,7 +3925,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:9121f5e10470",
@@ -3024,7 +3950,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:9366382a44c3",
@@ -3049,7 +3975,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:93f3d5c85047",
@@ -3074,7 +4000,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:941a2ca00b53",
@@ -3099,7 +4025,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:996b4e0642f6",
@@ -3124,7 +4050,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:9e79a9053045",
@@ -3149,7 +4075,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:a24d2d184a45",
@@ -3174,7 +4100,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:a2770e5c5e55",
@@ -3199,7 +4125,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:a32ab17c61e3",
@@ -3224,7 +4150,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:a5f60975de1f",
@@ -3249,32 +4175,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:abd35f9e1aac",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-      "links": [
-        "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
-      ],
-      "sources": [
-        "BleepingComputer"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:afbf20030f94",
@@ -3299,7 +4200,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:b7299ea256bc",
@@ -3324,7 +4225,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:b9219635797d",
@@ -3349,7 +4250,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:bc7dacc7218b",
@@ -3374,32 +4275,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:bd9061b7ea1a",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "TikTok fined $2 bilion in Europe over addictive design",
-      "summary": "The European Commission has fined TikTok a record \u20ac1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-      "links": [
-        "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
-      ],
-      "sources": [
-        "BleepingComputer"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:bf0fa9ee2e10",
@@ -3424,7 +4300,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:c187a434d27d",
@@ -3449,7 +4325,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:c5b11f5ff371",
@@ -3474,7 +4350,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:cd5c156d794e",
@@ -3499,7 +4375,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:d7cea6cf8448",
@@ -3524,7 +4400,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:d96bf6569704",
@@ -3549,7 +4425,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:e5919d4865a8",
@@ -3574,7 +4450,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:e69929ec324c",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "FreshBooks takes accounting platform offline after security threat",
+      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:ef234c9af865",
@@ -3599,7 +4500,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:efa44f3d22f0",
@@ -3624,7 +4525,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:f14ba128fc6e",
@@ -3649,7 +4550,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:f19b34e5b10f",
@@ -3674,7 +4575,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:f2fd27767695",
@@ -3699,7 +4600,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:f6a32064d7bf",
@@ -3724,7 +4625,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     },
     {
       "clusterKey": "PRE-CVE:f7ba396cdfa1",
@@ -3749,7 +4650,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-18T18:18:48.257125+00:00"
+      "updatedAt": "2026-12-18T22:20:04.183342+00:00"
     }
   ],
   "recentIocs": []
