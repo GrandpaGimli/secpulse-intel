@@ -1,12 +1,47 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T11:13:10.164433+00:00",
+  "generatedAt": "2026-12-22T18:09:42.709892+00:00",
   "stats": {
-    "totalClusters": 142,
-    "stackRelevantCount": 7,
-    "filteredNoiseCount": 135
+    "totalClusters": 144,
+    "stackRelevantCount": 6,
+    "filteredNoiseCount": 138
   },
   "clusters": [
+    {
+      "clusterKey": "CVE-2026-145459",
+      "primaryCve": "CVE-2026-145459",
+      "relatedCves": [
+        "CVE-2026-145459"
+      ],
+      "headline": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+      "links": [
+        "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+      ],
+      "sources": [
+        "The Hacker News",
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 56,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-25",
+        "Forensic Triage",
+        "Urgent Action"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-25",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-89"
+      ],
+      "epssScore": 0.00355,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "ef9c5332635a00a4",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
     {
       "clusterKey": "PRE-CVE:ccfb6293f4b3",
       "primaryCve": null,
@@ -35,7 +70,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-133146",
@@ -48,17 +83,15 @@
       "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability&nbsp; CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability&nbsp; CVE-2026-154269 Drupal Core Missing Authorization Vulnerability &nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security U",
       "links": [
-        "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-        "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
       ],
       "sources": [
         "CISA Alerts",
-        "The Hacker News",
         "CISA KEV"
       ],
       "matchedTags": [],
       "isStackRelevant": false,
-      "priorityScore": 44,
+      "priorityScore": 42,
       "reasonBadges": [
         "CISA KEV",
         "Due 2026-12-20",
@@ -70,10 +103,10 @@
       "cwes": [
         "CWE-184"
       ],
-      "epssScore": 0.02714,
-      "epssDelta": 0.0,
+      "epssScore": 0.02874,
+      "epssDelta": 0.0016,
       "deltaFingerprint": "f908b49ca9d8fd72",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-146857",
@@ -110,10 +143,10 @@
       "cwes": [
         "CWE-89"
       ],
-      "epssScore": 0.01649,
-      "epssDelta": 0.0,
+      "epssScore": 0.01488,
+      "epssDelta": -0.0016,
       "deltaFingerprint": "2609896bbcc08d20",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-146888",
@@ -144,10 +177,10 @@
       "cwes": [
         "CWE-78"
       ],
-      "epssScore": 0.0408,
-      "epssDelta": 0.0,
+      "epssScore": 0.03843,
+      "epssDelta": -0.0024,
       "deltaFingerprint": "7799f3ff4578e4a2",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2022-0342",
@@ -185,7 +218,7 @@
       "epssScore": 0.99844,
       "epssDelta": 0.0,
       "deltaFingerprint": "dbdc95df8b073213",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-123903",
@@ -219,7 +252,40 @@
       "epssScore": 0.86046,
       "epssDelta": 0.0,
       "deltaFingerprint": "2159986f9cc49f5d",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-138442",
+      "primaryCve": "CVE-2026-138442",
+      "relatedCves": [
+        "CVE-2026-138442"
+      ],
+      "headline": "ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (\u201cunsafe reflection\u201d) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+      ],
+      "sources": [
+        "CISA KEV"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 40,
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-12-25",
+        "Forensic Triage"
+      ],
+      "inKev": true,
+      "kevDueDate": "2026-12-25",
+      "forensicTriage": true,
+      "cwes": [
+        "CWE-470"
+      ],
+      "epssScore": 0.01582,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "cb342d6ea262571d",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-146859",
@@ -249,10 +315,10 @@
       "cwes": [
         "CWE-78"
       ],
-      "epssScore": 0.03403,
-      "epssDelta": 0.0,
+      "epssScore": 0.03163,
+      "epssDelta": -0.0024,
       "deltaFingerprint": "b9995aa5de0968fc",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-146868",
@@ -282,10 +348,10 @@
       "cwes": [
         "CWE-434"
       ],
-      "epssScore": 0.02095,
-      "epssDelta": 0.0,
+      "epssScore": 0.02451,
+      "epssDelta": 0.0036,
       "deltaFingerprint": "f7b7e316f7ed3f9f",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-146879",
@@ -315,10 +381,10 @@
       "cwes": [
         "CWE-798"
       ],
-      "epssScore": 0.01572,
-      "epssDelta": 0.0,
+      "epssScore": 0.01376,
+      "epssDelta": -0.002,
       "deltaFingerprint": "2bbd05e82f715f62",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-151754",
@@ -352,7 +418,7 @@
       "epssScore": 0.02784,
       "epssDelta": 0.0,
       "deltaFingerprint": "d51dcfea338f4ad4",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-154269",
@@ -385,7 +451,7 @@
       "epssScore": 0.01687,
       "epssDelta": 0.0,
       "deltaFingerprint": "5b2fd592a69c754c",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-155111",
@@ -415,10 +481,10 @@
       "cwes": [
         "CWE-1188"
       ],
-      "epssScore": 0.01771,
-      "epssDelta": 0.0,
+      "epssScore": 0.01739,
+      "epssDelta": -0.0003,
       "deltaFingerprint": "e1a50cef85f1d4c7",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-155112",
@@ -448,10 +514,10 @@
       "cwes": [
         "CWE-78"
       ],
-      "epssScore": 0.03292,
-      "epssDelta": 0.0,
+      "epssScore": 0.03128,
+      "epssDelta": -0.0016,
       "deltaFingerprint": "9b569971fb967474",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-155117",
@@ -481,10 +547,10 @@
       "cwes": [
         "CWE-426"
       ],
-      "epssScore": 0.00642,
-      "epssDelta": 0.0,
+      "epssScore": 0.0057,
+      "epssDelta": -0.0007,
       "deltaFingerprint": "dc96797603419149",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-152070",
@@ -493,7 +559,7 @@
         "CVE-2026-152070"
       ],
       "headline": "Acronis Acronis Backup: Acronis Backup Improper Authorization Vulnerability",
-      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
       "links": [
         "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
       ],
@@ -513,10 +579,10 @@
       "cwes": [
         "CWE-863"
       ],
-      "epssScore": 0.01124,
-      "epssDelta": 0.0,
+      "epssScore": 0.01,
+      "epssDelta": -0.0012,
       "deltaFingerprint": "a9e7190fc8e449c7",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-152079",
@@ -545,10 +611,10 @@
       "cwes": [
         "CWE-78"
       ],
-      "epssScore": 0.03502,
-      "epssDelta": 0.0,
+      "epssScore": 0.03462,
+      "epssDelta": -0.0004,
       "deltaFingerprint": "25f7ec36b75f4299",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:34f17cbf03f8",
@@ -577,7 +643,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:671a857e8fd1",
@@ -606,7 +672,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:68f64e933cab",
@@ -635,7 +701,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:dbe60d0dc8b7",
@@ -664,36 +730,37 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
-      "clusterKey": "PRE-CVE:621493538072",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "clusterKey": "CVE-2026-127507",
+      "primaryCve": "CVE-2026-127507",
+      "relatedCves": [
+        "CVE-2026-127507"
+      ],
+      "headline": "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-127507.",
       "links": [
-        "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+        "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/"
       ],
       "sources": [
-        "BleepingComputer"
+        "Zero Day Initiative"
       ],
-      "matchedTags": [
-        "Infra / Remote"
-      ],
-      "isStackRelevant": true,
-      "priorityScore": 22,
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 21,
       "reasonBadges": [
-        "Infra / Remote"
+        "EPSS 50%",
+        "+43% Spike"
       ],
       "inKev": false,
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "epssScore": 0.50645,
+      "epssDelta": 0.4334,
+      "deltaFingerprint": "31b9f88f0b223ef1",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:ca30dad018c4",
@@ -720,7 +787,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:9bf55d5edec0",
@@ -749,7 +816,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-114938",
@@ -778,36 +845,7 @@
       "epssScore": 0.72739,
       "epssDelta": 0.0,
       "deltaFingerprint": "6e91b2be247de5fe",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-145459",
-      "primaryCve": "CVE-2026-145459",
-      "relatedCves": [
-        "CVE-2026-145459"
-      ],
-      "headline": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
-      "links": [
-        "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 14,
-      "reasonBadges": [
-        "Urgent Action"
-      ],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "0ef75bf331e01805",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:1134be2a2e3d",
@@ -834,7 +872,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:ff6dd94074e3",
@@ -861,7 +899,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-121879",
@@ -890,7 +928,7 @@
       "epssScore": 0.01027,
       "epssDelta": 0.0,
       "deltaFingerprint": "a26ba763b4f58212",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-101194",
@@ -918,7 +956,7 @@
       "epssScore": 0.0056,
       "epssDelta": 0.0,
       "deltaFingerprint": "8f0a1149b0205080",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-103861",
@@ -949,7 +987,7 @@
       "epssScore": 0.00691,
       "epssDelta": 0.0,
       "deltaFingerprint": "bf3e1213593d572c",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-121878",
@@ -976,7 +1014,7 @@
       "epssScore": 0.01482,
       "epssDelta": 0.0,
       "deltaFingerprint": "7b82ba5294b06c6b",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-123793",
@@ -1003,7 +1041,7 @@
       "epssScore": 0.00913,
       "epssDelta": 0.0,
       "deltaFingerprint": "0a518f8a64fa6646",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-125131",
@@ -1031,7 +1069,7 @@
       "epssScore": 0.00443,
       "epssDelta": 0.0,
       "deltaFingerprint": "77a6bdc1cec53e06",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-126960",
@@ -1058,34 +1096,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "81054534f8a2fc12",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-127507",
-      "primaryCve": "CVE-2026-127507",
-      "relatedCves": [
-        "CVE-2026-127507"
-      ],
-      "headline": "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-127507.",
-      "links": [
-        "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/"
-      ],
-      "sources": [
-        "Zero Day Initiative"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.07308,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "31b9f88f0b223ef1",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-132551",
@@ -1112,7 +1123,7 @@
       "epssScore": 0.0127,
       "epssDelta": 0.0,
       "deltaFingerprint": "8386b35ccf8d0666",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-132552",
@@ -1139,7 +1150,7 @@
       "epssScore": 0.01473,
       "epssDelta": 0.0,
       "deltaFingerprint": "4fa067c1cba1394c",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-132553",
@@ -1166,7 +1177,34 @@
       "epssScore": 0.00279,
       "epssDelta": 0.0,
       "deltaFingerprint": "7627c4d6618f281c",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-134401",
+      "primaryCve": "CVE-2026-134401",
+      "relatedCves": [
+        "CVE-2026-134401"
+      ],
+      "headline": "Chromium CVE-2026-134401: Improper input validation in Variations in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.02233,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "40c1aec16ec18eb1",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-134590",
@@ -1208,7 +1246,7 @@
       "epssScore": 0.00432,
       "epssDelta": 0.0,
       "deltaFingerprint": "994c36c755fd3b29",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-134905",
@@ -1236,7 +1274,7 @@
       "epssScore": 0.01005,
       "epssDelta": 0.0,
       "deltaFingerprint": "a3caaac4d7e02fe9",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-135195",
@@ -1263,7 +1301,7 @@
       "epssScore": 0.00255,
       "epssDelta": 0.0,
       "deltaFingerprint": "93dda18c96a738a1",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-135196",
@@ -1290,7 +1328,7 @@
       "epssScore": 0.00255,
       "epssDelta": 0.0,
       "deltaFingerprint": "6c0de77501675fc5",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-135197",
@@ -1317,7 +1355,7 @@
       "epssScore": 0.00165,
       "epssDelta": 0.0,
       "deltaFingerprint": "a1b80764bed6a86d",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-135198",
@@ -1344,7 +1382,7 @@
       "epssScore": 0.00165,
       "epssDelta": 0.0,
       "deltaFingerprint": "26ba261835d1d63d",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-138348",
@@ -1371,7 +1409,655 @@
       "epssScore": 0.01317,
       "epssDelta": 0.0,
       "deltaFingerprint": "2bd2a85d9cd38bc5",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141687",
+      "primaryCve": "CVE-2026-141687",
+      "relatedCves": [
+        "CVE-2026-141687"
+      ],
+      "headline": "Chromium CVE-2026-141687: Use after free in SVG in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141687"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00406,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8e3970086eba3fe9",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141701",
+      "primaryCve": "CVE-2026-141701",
+      "relatedCves": [
+        "CVE-2026-141701"
+      ],
+      "headline": "Chromium CVE-2026-141701: Use after free in Chromoting in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141701"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00689,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "7c449acdaa74d772",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141714",
+      "primaryCve": "CVE-2026-141714",
+      "relatedCves": [
+        "CVE-2026-141714"
+      ],
+      "headline": "Chromium CVE-2026-141714: Use after free in FedCM in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141714"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00424,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "c9ab486241c265c1",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141726",
+      "primaryCve": "CVE-2026-141726",
+      "relatedCves": [
+        "CVE-2026-141726"
+      ],
+      "headline": "Chromium CVE-2026-141726: Out of bounds read in FileSystem in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141726"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00266,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "ba8c8e8cce01333f",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141751",
+      "primaryCve": "CVE-2026-141751",
+      "relatedCves": [
+        "CVE-2026-141751"
+      ],
+      "headline": "Chromium CVE-2026-141751: Use after free in Writing Assistance in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141751"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00266,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "769a8328a2605e7b",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141760",
+      "primaryCve": "CVE-2026-141760",
+      "relatedCves": [
+        "CVE-2026-141760"
+      ],
+      "headline": "Chromium CVE-2026-141760: Out of bounds write in Loader in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141760"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00417,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "9c1ef4548f66dd69",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141766",
+      "primaryCve": "CVE-2026-141766",
+      "relatedCves": [
+        "CVE-2026-141766"
+      ],
+      "headline": "Chromium CVE-2026-141766: Use after free in Network in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141766"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00424,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "5d2d360dd546737e",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141774",
+      "primaryCve": "CVE-2026-141774",
+      "relatedCves": [
+        "CVE-2026-141774"
+      ],
+      "headline": "Chromium CVE-2026-141774: Use after free in Safebrowsing in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141774"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00734,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "310f22632cff06de",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141782",
+      "primaryCve": "CVE-2026-141782",
+      "relatedCves": [
+        "CVE-2026-141782"
+      ],
+      "headline": "Chromium CVE-2026-141782: Use after free in Bluetooth in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141782"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00466,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8bfdcd9a2a4673e6",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141800",
+      "primaryCve": "CVE-2026-141800",
+      "relatedCves": [
+        "CVE-2026-141800"
+      ],
+      "headline": "Chromium CVE-2026-141800: Incorrect authorization in FileSystem in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141800"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00711,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "49e0f28933a5dea3",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141823",
+      "primaryCve": "CVE-2026-141823",
+      "relatedCves": [
+        "CVE-2026-141823"
+      ],
+      "headline": "Chromium CVE-2026-141823: Use after free in Accessibility in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141823"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0082,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "a048e22756cd6a3e",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141843",
+      "primaryCve": "CVE-2026-141843",
+      "relatedCves": [
+        "CVE-2026-141843"
+      ],
+      "headline": "Chromium CVE-2026-141843: Use after free in PDF in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141843"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00385,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "dbfc69d2fb05cce1",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141849",
+      "primaryCve": "CVE-2026-141849",
+      "relatedCves": [
+        "CVE-2026-141849"
+      ],
+      "headline": "Chromium CVE-2026-141849: Uninitialized resource in GPU in Google Chrome on on Windows",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141849"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00281,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "beb1687f1aa03d10",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141858",
+      "primaryCve": "CVE-2026-141858",
+      "relatedCves": [
+        "CVE-2026-141858"
+      ],
+      "headline": "Chromium CVE-2026-141858: Use after free in WebRTC in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141858"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00466,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8cff888097b8b7a1",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141859",
+      "primaryCve": "CVE-2026-141859",
+      "relatedCves": [
+        "CVE-2026-141859"
+      ],
+      "headline": "Chromium CVE-2026-141859: Use after free in FedCM in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141859"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00466,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "baf2804dc98b6963",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141872",
+      "primaryCve": "CVE-2026-141872",
+      "relatedCves": [
+        "CVE-2026-141872"
+      ],
+      "headline": "Chromium CVE-2026-141872: Buffer overflow in V8 in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141872"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00458,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "1ce7b6fac0fe4ba2",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141879",
+      "primaryCve": "CVE-2026-141879",
+      "relatedCves": [
+        "CVE-2026-141879"
+      ],
+      "headline": "Chromium CVE-2026-141879: Use after free in GarbageCollection in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141879"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00417,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "73529c18ee58e4d3",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141881",
+      "primaryCve": "CVE-2026-141881",
+      "relatedCves": [
+        "CVE-2026-141881"
+      ],
+      "headline": "Chromium CVE-2026-141881: Use after free in Animation in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141881"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00433,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "f182b4e0a38d0842",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141882",
+      "primaryCve": "CVE-2026-141882",
+      "relatedCves": [
+        "CVE-2026-141882"
+      ],
+      "headline": "Chromium CVE-2026-141882: Use after free in Input in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141882"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00433,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "350eac7399ac21a9",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141884",
+      "primaryCve": "CVE-2026-141884",
+      "relatedCves": [
+        "CVE-2026-141884"
+      ],
+      "headline": "Chromium CVE-2026-141884: Use after free in FedCM in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141884"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00484,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "727ca007130b563f",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141889",
+      "primaryCve": "CVE-2026-141889",
+      "relatedCves": [
+        "CVE-2026-141889"
+      ],
+      "headline": "Chromium CVE-2026-141889: Use after free in Plugins in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141889"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00489,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8789a32deeb08d02",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141891",
+      "primaryCve": "CVE-2026-141891",
+      "relatedCves": [
+        "CVE-2026-141891"
+      ],
+      "headline": "Chromium CVE-2026-141891: Information leak in Input in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141891"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00553,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "41684c3e7265d43c",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141900",
+      "primaryCve": "CVE-2026-141900",
+      "relatedCves": [
+        "CVE-2026-141900"
+      ],
+      "headline": "Chromium CVE-2026-141900: Out of bounds read in Network in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141900"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00192,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "6aa02cdd2a9d22cf",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "CVE-2026-141906",
+      "primaryCve": "CVE-2026-141906",
+      "relatedCves": [
+        "CVE-2026-141906"
+      ],
+      "headline": "Chromium CVE-2026-141906: Out of bounds read in FileSystem in Google Chrome",
+      "summary": "Information published.",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141906"
+      ],
+      "sources": [
+        "MSRC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.00291,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "dd262978c5e34fc3",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-144285",
@@ -1398,7 +2084,7 @@
       "epssScore": 0.01368,
       "epssDelta": 0.0,
       "deltaFingerprint": "67cbd9b66a4103cf",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-146700",
@@ -1425,7 +2111,7 @@
       "epssScore": 0.00671,
       "epssDelta": 0.0,
       "deltaFingerprint": "a0fd46717e20b5f9",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-146833",
@@ -1452,7 +2138,7 @@
       "epssScore": 0.00606,
       "epssDelta": 0.0,
       "deltaFingerprint": "74ad98d6ea60b209",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-147536",
@@ -1479,7 +2165,7 @@
       "epssScore": 0.00835,
       "epssDelta": 0.0,
       "deltaFingerprint": "eda62d367c1a4438",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-147700",
@@ -1506,7 +2192,7 @@
       "epssScore": 0.01052,
       "epssDelta": 0.0,
       "deltaFingerprint": "71b860e0f3039cd3",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-147761",
@@ -1533,7 +2219,7 @@
       "epssScore": 0.02178,
       "epssDelta": 0.0,
       "deltaFingerprint": "9b5ec05c90c7e5e2",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-149559",
@@ -1560,7 +2246,7 @@
       "epssScore": 0.00406,
       "epssDelta": 0.0,
       "deltaFingerprint": "e64079499056cbae",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-149560",
@@ -1587,7 +2273,7 @@
       "epssScore": 0.00353,
       "epssDelta": 0.0,
       "deltaFingerprint": "fa53cdf70d991eba",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-149561",
@@ -1614,7 +2300,7 @@
       "epssScore": 0.00395,
       "epssDelta": 0.0,
       "deltaFingerprint": "76513be168b82637",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-149729",
@@ -1641,7 +2327,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "6df90ea2ccea4d04",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-149730",
@@ -1668,7 +2354,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "72e95b45a36ea64b",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-149731",
@@ -1695,7 +2381,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "a5784f2d8cb14fd3",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-149733",
@@ -1722,7 +2408,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "1552e1693790192b",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-149734",
@@ -1749,7 +2435,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "6dfc3334001aab04",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-149741",
@@ -1776,7 +2462,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "096c51336d89fdeb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-149744",
@@ -1803,7 +2489,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "71c41d406283047f",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-149932",
@@ -1835,682 +2521,7 @@
       "epssScore": 0.00977,
       "epssDelta": 0.0,
       "deltaFingerprint": "b891b74e2a1aadf0",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153096",
-      "primaryCve": "CVE-2026-153096",
-      "relatedCves": [
-        "CVE-2026-153096"
-      ],
-      "headline": "Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00689,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "63aec29287717012",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153097",
-      "primaryCve": "CVE-2026-153097",
-      "relatedCves": [
-        "CVE-2026-153097"
-      ],
-      "headline": "Chromium CVE-2026-153097: Use after free in UI in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153097"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00698,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7a8fc53b7d4322",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153200",
-      "primaryCve": "CVE-2026-153200",
-      "relatedCves": [
-        "CVE-2026-153200"
-      ],
-      "headline": "Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00575,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "2c0ad71f8dd36ed1",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153201",
-      "primaryCve": "CVE-2026-153201",
-      "relatedCves": [
-        "CVE-2026-153201"
-      ],
-      "headline": "Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00209,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "f6899741040bd9db",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153202",
-      "primaryCve": "CVE-2026-153202",
-      "relatedCves": [
-        "CVE-2026-153202"
-      ],
-      "headline": "Chromium CVE-2026-153202: Use after free in DOM in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00575,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "e19e2f03838ace87",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153203",
-      "primaryCve": "CVE-2026-153203",
-      "relatedCves": [
-        "CVE-2026-153203"
-      ],
-      "headline": "Chromium CVE-2026-153203: Use after free in Loader in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153203"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00327,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "baf89d5ca4027f88",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153204",
-      "primaryCve": "CVE-2026-153204",
-      "relatedCves": [
-        "CVE-2026-153204"
-      ],
-      "headline": "Chromium CVE-2026-153204: Use after free in Geometry in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153204"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00327,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "5f89bff55284bb60",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153205",
-      "primaryCve": "CVE-2026-153205",
-      "relatedCves": [
-        "CVE-2026-153205"
-      ],
-      "headline": "Chromium CVE-2026-153205: Incorrect authorization in Workers in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153205"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0029,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "20baf661ca4040e6",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153206",
-      "primaryCve": "CVE-2026-153206",
-      "relatedCves": [
-        "CVE-2026-153206"
-      ],
-      "headline": "Chromium CVE-2026-153206: Incorrect authorization in FileSystem in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153206"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00571,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "0c9d7dcc5d64e177",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153208",
-      "primaryCve": "CVE-2026-153208",
-      "relatedCves": [
-        "CVE-2026-153208"
-      ],
-      "headline": "Chromium CVE-2026-153208: Use after free in Fullscreen in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153208"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00593,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "e4abcda5f83ca4e0",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153209",
-      "primaryCve": "CVE-2026-153209",
-      "relatedCves": [
-        "CVE-2026-153209"
-      ],
-      "headline": "Chromium CVE-2026-153209: Missing authorization in MediaCapture in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153209"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00193,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "cd48dc30f1c29ad1",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153210",
-      "primaryCve": "CVE-2026-153210",
-      "relatedCves": [
-        "CVE-2026-153210"
-      ],
-      "headline": "Chromium CVE-2026-153210: Incorrect authorization in Canvas in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153210"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00209,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "89521efd709a50fb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153211",
-      "primaryCve": "CVE-2026-153211",
-      "relatedCves": [
-        "CVE-2026-153211"
-      ],
-      "headline": "Chromium CVE-2026-153211: Use after free in ViewTransitions in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153211"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00575,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "2ca7e30315dbaf9d",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153212",
-      "primaryCve": "CVE-2026-153212",
-      "relatedCves": [
-        "CVE-2026-153212"
-      ],
-      "headline": "Chromium CVE-2026-153212: Uninitialized resource in ServiceWorker in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153212"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00291,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "1fb1d791b160c404",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153213",
-      "primaryCve": "CVE-2026-153213",
-      "relatedCves": [
-        "CVE-2026-153213"
-      ],
-      "headline": "Chromium CVE-2026-153213: Improper initialization in Simple in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153213"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0031,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "5eb7cfc265295231",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153214",
-      "primaryCve": "CVE-2026-153214",
-      "relatedCves": [
-        "CVE-2026-153214"
-      ],
-      "headline": "Chromium CVE-2026-153214: Incorrect authorization in Bindings in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153214"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0029,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "a31a4a8e4b1e875a",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153215",
-      "primaryCve": "CVE-2026-153215",
-      "relatedCves": [
-        "CVE-2026-153215"
-      ],
-      "headline": "Chromium CVE-2026-153215: Use after free in Grid in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153215"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00575,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "7cb3ec9e119b035c",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153216",
-      "primaryCve": "CVE-2026-153216",
-      "relatedCves": [
-        "CVE-2026-153216"
-      ],
-      "headline": "Chromium CVE-2026-153216: Use after free in Web Authentication (Passkeys & Security Keys) in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153216"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00706,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "c6bd343eff57498a",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153217",
-      "primaryCve": "CVE-2026-153217",
-      "relatedCves": [
-        "CVE-2026-153217"
-      ],
-      "headline": "Chromium CVE-2026-153217: Use after free in DOMStorage in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153217"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00327,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "908edf6e6eb3dbc2",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153218",
-      "primaryCve": "CVE-2026-153218",
-      "relatedCves": [
-        "CVE-2026-153218"
-      ],
-      "headline": "Chromium CVE-2026-153218: Non-equivalent data transformation in WebSQL in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153218"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00437,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "4900b657e079b579",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153219",
-      "primaryCve": "CVE-2026-153219",
-      "relatedCves": [
-        "CVE-2026-153219"
-      ],
-      "headline": "Chromium CVE-2026-153219: Use after free in Frames in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153219"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00327,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "778f2df93e4c91e9",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153220",
-      "primaryCve": "CVE-2026-153220",
-      "relatedCves": [
-        "CVE-2026-153220"
-      ],
-      "headline": "Chromium CVE-2026-153220: Use after free in TabStrip in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153220"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00642,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "6596449ca47d9844",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153221",
-      "primaryCve": "CVE-2026-153221",
-      "relatedCves": [
-        "CVE-2026-153221"
-      ],
-      "headline": "Chromium CVE-2026-153221: Use after free in Translate in Google Chrome on on Android",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153221"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00642,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "9cdb003a7b5b334e",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153222",
-      "primaryCve": "CVE-2026-153222",
-      "relatedCves": [
-        "CVE-2026-153222"
-      ],
-      "headline": "Chromium CVE-2026-153222: Type confusion in Workers in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153222"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00357,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "08b183efff31596b",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "CVE-2026-153223",
-      "primaryCve": "CVE-2026-153223",
-      "relatedCves": [
-        "CVE-2026-153223"
-      ],
-      "headline": "Chromium CVE-2026-153223: Missing authorization in PDF in Google Chrome",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153223"
-      ],
-      "sources": [
-        "MSRC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.00209,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "777606654f1c9dcd",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-155310",
@@ -2538,7 +2549,7 @@
       "epssScore": 0.0025,
       "epssDelta": 0.0,
       "deltaFingerprint": "aef940b86def3144",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-76430",
@@ -2565,7 +2576,7 @@
       "epssScore": 0.00587,
       "epssDelta": 0.0,
       "deltaFingerprint": "0b6c854c8e26a68f",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "CVE-2026-81572",
@@ -2596,7 +2607,32 @@
       "epssScore": 0.0013,
       "epssDelta": 0.0,
       "deltaFingerprint": "040658150c0d9828",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:0161c073e752",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:0304f27db8d1",
@@ -2621,7 +2657,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:037d9d469eb1",
@@ -2646,7 +2682,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:127a432cd75f",
@@ -2671,32 +2707,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:12948cdc78ec",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
-      "links": [
-        "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:1fce10ac382d",
@@ -2721,7 +2732,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:20047191359e",
@@ -2746,7 +2757,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:2061cfba23c6",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6",
+      "links": [
+        "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:25a20e277a19",
@@ -2771,7 +2807,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:25ae8b49eed8",
@@ -2796,7 +2832,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:2c35f0d4c13f",
@@ -2822,7 +2858,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:36eb1841d72e",
@@ -2847,7 +2883,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:38df64e46b98",
@@ -2872,7 +2908,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:416f8140bdb5",
@@ -2897,7 +2933,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:462e1ba31766",
@@ -2922,7 +2958,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:4af68ddefbea",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
+      "links": [
+        "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:4d0b4145f9bd",
@@ -2947,7 +3008,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:4d662316ddd0",
@@ -2972,7 +3033,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:52fde098e58e",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+      "links": [
+        "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:53e2da3858a7",
@@ -2997,7 +3083,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:56c351d839f9",
@@ -3022,7 +3108,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:5d66162418bc",
@@ -3047,7 +3133,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:5dda407cc2ac",
@@ -3072,7 +3158,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:6ead66419a6b",
@@ -3097,7 +3183,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:6fab830577e8",
@@ -3122,7 +3208,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:724d2319a21e",
@@ -3147,7 +3233,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:73340b6dbdfc",
@@ -3172,7 +3258,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:7b007d79d44d",
@@ -3197,7 +3283,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:7ede945477be",
@@ -3222,7 +3308,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:83191bd2425e",
@@ -3247,32 +3333,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:867f34d21c07",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-      "links": [
-        "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
-      ],
-      "sources": [
-        "BleepingComputer"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:9121f5e10470",
@@ -3297,7 +3358,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:91d55c2362da",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Archetyp dark web marketplace admin gets nine years in prison",
+      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:93f3d5c85047",
@@ -3322,7 +3408,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:94c9473ea558",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
+      ],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:9938ef9c3f02",
@@ -3347,7 +3458,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:996b4e0642f6",
@@ -3372,7 +3483,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:9e54a1df1ce4",
@@ -3397,13 +3508,13 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:9ffc967ab071",
       "primaryCve": null,
       "relatedCves": [],
-      "headline": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "headline": "US charges ShinyHunters members with operating BreachForums hacker forum",
       "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
       "links": [
         "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
@@ -3422,7 +3533,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:a1ea5a0eeba8",
@@ -3447,7 +3558,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:a24d2d184a45",
@@ -3472,7 +3583,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:a5529caffe38",
@@ -3497,7 +3608,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:ab513e592cd1",
@@ -3522,7 +3633,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:ae04eefb1179",
@@ -3547,7 +3658,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:b7299ea256bc",
@@ -3572,7 +3683,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:b9219635797d",
@@ -3597,7 +3708,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:bd9aea62203f",
@@ -3622,7 +3733,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:bf1254f441fc",
@@ -3647,7 +3758,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:c54df5917358",
@@ -3672,7 +3783,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:c5b11f5ff371",
@@ -3697,32 +3808,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:d011fa5d1c6a",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-      "links": [
-        "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
-      ],
-      "sources": [
-        "BleepingComputer"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:d373a1cc1ad8",
@@ -3747,7 +3833,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:d7cea6cf8448",
@@ -3772,7 +3858,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:e34fc532fbcf",
@@ -3797,7 +3883,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:ef3ced97fa59",
@@ -3822,7 +3908,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:f14ba128fc6e",
@@ -3847,7 +3933,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     },
     {
       "clusterKey": "PRE-CVE:f6a32064d7bf",
@@ -3872,32 +3958,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:f7ba396cdfa1",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on",
-      "links": [
-        "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-22T11:13:10.164433+00:00"
+      "updatedAt": "2026-12-22T18:09:42.709892+00:00"
     }
   ],
   "recentIocs": []
