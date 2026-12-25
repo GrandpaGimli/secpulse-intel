@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T10:11:00.920272+00:00",
+  "generatedAt": "2026-12-25T17:20:02.054306+00:00",
   "stats": {
     "totalClusters": 137,
-    "stackRelevantCount": 7,
-    "filteredNoiseCount": 130
+    "stackRelevantCount": 6,
+    "filteredNoiseCount": 131
   },
   "clusters": [
     {
@@ -41,7 +41,7 @@
       "epssScore": 0.9984,
       "epssDelta": 0.0,
       "deltaFingerprint": "048900f8c576de86",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:2a01ee4eb588",
@@ -71,7 +71,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:ccfb6293f4b3",
@@ -101,7 +101,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-125615",
@@ -135,10 +135,10 @@
       "cwes": [
         "CWE-78"
       ],
-      "epssScore": 0.74634,
-      "epssDelta": 0.0,
+      "epssScore": 0.8246,
+      "epssDelta": 0.0783,
       "deltaFingerprint": "321880b07cc23a2e",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-138442",
@@ -170,10 +170,10 @@
       "cwes": [
         "CWE-470"
       ],
-      "epssScore": 0.02836,
-      "epssDelta": 0.0,
+      "epssScore": 0.03128,
+      "epssDelta": 0.0029,
       "deltaFingerprint": "e03ed1501c80fbab",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-156441",
@@ -204,10 +204,10 @@
       "cwes": [
         "CWE-306"
       ],
-      "epssScore": 0.01404,
-      "epssDelta": 0.0,
+      "epssScore": 0.01624,
+      "epssDelta": 0.0022,
       "deltaFingerprint": "56f1fddaabe824e6",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2022-0342",
@@ -245,7 +245,7 @@
       "epssScore": 0.99844,
       "epssDelta": 0.0,
       "deltaFingerprint": "dbdc95df8b073213",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-123903",
@@ -279,7 +279,7 @@
       "epssScore": 0.83586,
       "epssDelta": 0.0,
       "deltaFingerprint": "2159986f9cc49f5d",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-133146",
@@ -314,7 +314,7 @@
       "epssScore": 0.02874,
       "epssDelta": 0.0,
       "deltaFingerprint": "f908b49ca9d8fd72",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-144980",
@@ -344,10 +344,10 @@
       "cwes": [
         "CWE-203"
       ],
-      "epssScore": 0.01172,
-      "epssDelta": 0.0,
+      "epssScore": 0.01298,
+      "epssDelta": 0.0013,
       "deltaFingerprint": "aca373a0bba559b0",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-145459",
@@ -377,10 +377,10 @@
       "cwes": [
         "CWE-89"
       ],
-      "epssScore": 0.00574,
-      "epssDelta": 0.0,
+      "epssScore": 0.01835,
+      "epssDelta": 0.0126,
       "deltaFingerprint": "ef9c5332635a00a4",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-146857",
@@ -419,7 +419,7 @@
       "epssScore": 0.01488,
       "epssDelta": 0.0,
       "deltaFingerprint": "2609896bbcc08d20",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-156442",
@@ -449,10 +449,10 @@
       "cwes": [
         "CWE-89"
       ],
-      "epssScore": 0.00868,
-      "epssDelta": 0.0,
+      "epssScore": 0.01143,
+      "epssDelta": 0.0027,
       "deltaFingerprint": "a55fed3d8a4e5956",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:68f64e933cab",
@@ -481,36 +481,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:f7ea35ed1fc6",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
-      "links": [
-        "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "matchedTags": [
-        "M365 / Entra"
-      ],
-      "isStackRelevant": true,
-      "priorityScore": 25,
-      "reasonBadges": [
-        "M365 / Entra"
-      ],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:2e5f8d39cfe6",
@@ -537,7 +508,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:49f32bc77218",
@@ -564,7 +535,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:cdd771738aca",
@@ -591,7 +562,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:9bf55d5edec0",
@@ -620,7 +591,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:b40e14e0f43a",
@@ -649,7 +620,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-127507",
@@ -678,7 +649,7 @@
       "epssScore": 0.50645,
       "epssDelta": 0.0,
       "deltaFingerprint": "31b9f88f0b223ef1",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:1134be2a2e3d",
@@ -705,7 +676,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:22e6102d858e",
@@ -732,7 +703,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:ff6dd94074e3",
@@ -759,7 +730,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-121879",
@@ -788,7 +759,7 @@
       "epssScore": 0.01027,
       "epssDelta": 0.0,
       "deltaFingerprint": "a26ba763b4f58212",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-101194",
@@ -816,7 +787,7 @@
       "epssScore": 0.0056,
       "epssDelta": 0.0,
       "deltaFingerprint": "8f0a1149b0205080",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-103861",
@@ -847,7 +818,7 @@
       "epssScore": 0.00691,
       "epssDelta": 0.0,
       "deltaFingerprint": "bf3e1213593d572c",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-105537",
@@ -874,7 +845,7 @@
       "epssScore": 0.00515,
       "epssDelta": 0.0,
       "deltaFingerprint": "b0c852c78ab0d2e5",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-107101",
@@ -898,10 +869,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00699,
-      "epssDelta": 0.0,
+      "epssScore": 0.00808,
+      "epssDelta": 0.0011,
       "deltaFingerprint": "3042982433cd2a65",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-114015",
@@ -925,10 +896,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00885,
-      "epssDelta": 0.0,
+      "epssScore": 0.01132,
+      "epssDelta": 0.0025,
       "deltaFingerprint": "abc3cf2578acf027",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-121878",
@@ -955,7 +926,7 @@
       "epssScore": 0.01482,
       "epssDelta": 0.0,
       "deltaFingerprint": "7b82ba5294b06c6b",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-123793",
@@ -982,7 +953,7 @@
       "epssScore": 0.00913,
       "epssDelta": 0.0,
       "deltaFingerprint": "0a518f8a64fa6646",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-125131",
@@ -1010,7 +981,7 @@
       "epssScore": 0.00443,
       "epssDelta": 0.0,
       "deltaFingerprint": "77a6bdc1cec53e06",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-126960",
@@ -1037,7 +1008,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "81054534f8a2fc12",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-126983",
@@ -1061,10 +1032,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.01127,
-      "epssDelta": 0.0,
+      "epssScore": 0.01244,
+      "epssDelta": 0.0012,
       "deltaFingerprint": "66c184937bd91ada",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-132551",
@@ -1088,10 +1059,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.0127,
-      "epssDelta": 0.0,
+      "epssScore": 0.0129,
+      "epssDelta": 0.0002,
       "deltaFingerprint": "8386b35ccf8d0666",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-132552",
@@ -1115,10 +1086,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.01473,
-      "epssDelta": 0.0,
+      "epssScore": 0.01496,
+      "epssDelta": 0.0002,
       "deltaFingerprint": "4fa067c1cba1394c",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-132553",
@@ -1142,10 +1113,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00279,
+      "epssScore": 0.00283,
       "epssDelta": 0.0,
       "deltaFingerprint": "7627c4d6618f281c",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-134401",
@@ -1172,7 +1143,7 @@
       "epssScore": 0.02233,
       "epssDelta": 0.0,
       "deltaFingerprint": "40c1aec16ec18eb1",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-134590",
@@ -1214,7 +1185,7 @@
       "epssScore": 0.00432,
       "epssDelta": 0.0,
       "deltaFingerprint": "994c36c755fd3b29",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-134905",
@@ -1242,7 +1213,7 @@
       "epssScore": 0.01005,
       "epssDelta": 0.0,
       "deltaFingerprint": "a3caaac4d7e02fe9",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-135195",
@@ -1269,7 +1240,7 @@
       "epssScore": 0.00255,
       "epssDelta": 0.0,
       "deltaFingerprint": "93dda18c96a738a1",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-135196",
@@ -1296,7 +1267,7 @@
       "epssScore": 0.00255,
       "epssDelta": 0.0,
       "deltaFingerprint": "6c0de77501675fc5",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-135197",
@@ -1323,7 +1294,7 @@
       "epssScore": 0.00165,
       "epssDelta": 0.0,
       "deltaFingerprint": "a1b80764bed6a86d",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-135198",
@@ -1350,7 +1321,7 @@
       "epssScore": 0.00165,
       "epssDelta": 0.0,
       "deltaFingerprint": "26ba261835d1d63d",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-138348",
@@ -1377,7 +1348,7 @@
       "epssScore": 0.01317,
       "epssDelta": 0.0,
       "deltaFingerprint": "2bd2a85d9cd38bc5",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141687",
@@ -1404,7 +1375,7 @@
       "epssScore": 0.00406,
       "epssDelta": 0.0,
       "deltaFingerprint": "8e3970086eba3fe9",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141701",
@@ -1431,7 +1402,7 @@
       "epssScore": 0.00689,
       "epssDelta": 0.0,
       "deltaFingerprint": "7c449acdaa74d772",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141714",
@@ -1458,7 +1429,7 @@
       "epssScore": 0.00424,
       "epssDelta": 0.0,
       "deltaFingerprint": "c9ab486241c265c1",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141726",
@@ -1485,7 +1456,7 @@
       "epssScore": 0.00266,
       "epssDelta": 0.0,
       "deltaFingerprint": "ba8c8e8cce01333f",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141760",
@@ -1512,7 +1483,7 @@
       "epssScore": 0.00417,
       "epssDelta": 0.0,
       "deltaFingerprint": "9c1ef4548f66dd69",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141766",
@@ -1539,7 +1510,7 @@
       "epssScore": 0.00424,
       "epssDelta": 0.0,
       "deltaFingerprint": "5d2d360dd546737e",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141774",
@@ -1566,7 +1537,7 @@
       "epssScore": 0.00734,
       "epssDelta": 0.0,
       "deltaFingerprint": "310f22632cff06de",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141782",
@@ -1593,7 +1564,7 @@
       "epssScore": 0.00466,
       "epssDelta": 0.0,
       "deltaFingerprint": "8bfdcd9a2a4673e6",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141843",
@@ -1620,7 +1591,7 @@
       "epssScore": 0.00385,
       "epssDelta": 0.0,
       "deltaFingerprint": "dbfc69d2fb05cce1",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141849",
@@ -1647,7 +1618,7 @@
       "epssScore": 0.00281,
       "epssDelta": 0.0,
       "deltaFingerprint": "beb1687f1aa03d10",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141859",
@@ -1674,7 +1645,7 @@
       "epssScore": 0.00466,
       "epssDelta": 0.0,
       "deltaFingerprint": "baf2804dc98b6963",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141872",
@@ -1701,7 +1672,7 @@
       "epssScore": 0.00458,
       "epssDelta": 0.0,
       "deltaFingerprint": "1ce7b6fac0fe4ba2",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141879",
@@ -1728,7 +1699,7 @@
       "epssScore": 0.00417,
       "epssDelta": 0.0,
       "deltaFingerprint": "73529c18ee58e4d3",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141881",
@@ -1755,7 +1726,7 @@
       "epssScore": 0.00433,
       "epssDelta": 0.0,
       "deltaFingerprint": "f182b4e0a38d0842",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141882",
@@ -1782,7 +1753,7 @@
       "epssScore": 0.00433,
       "epssDelta": 0.0,
       "deltaFingerprint": "350eac7399ac21a9",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141884",
@@ -1809,7 +1780,7 @@
       "epssScore": 0.00484,
       "epssDelta": 0.0,
       "deltaFingerprint": "727ca007130b563f",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141889",
@@ -1836,7 +1807,7 @@
       "epssScore": 0.00489,
       "epssDelta": 0.0,
       "deltaFingerprint": "8789a32deeb08d02",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141891",
@@ -1863,7 +1834,7 @@
       "epssScore": 0.00553,
       "epssDelta": 0.0,
       "deltaFingerprint": "41684c3e7265d43c",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141900",
@@ -1890,7 +1861,7 @@
       "epssScore": 0.00192,
       "epssDelta": 0.0,
       "deltaFingerprint": "6aa02cdd2a9d22cf",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-141906",
@@ -1917,7 +1888,7 @@
       "epssScore": 0.00291,
       "epssDelta": 0.0,
       "deltaFingerprint": "dd262978c5e34fc3",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-144285",
@@ -1944,7 +1915,7 @@
       "epssScore": 0.01368,
       "epssDelta": 0.0,
       "deltaFingerprint": "67cbd9b66a4103cf",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-146700",
@@ -1971,7 +1942,7 @@
       "epssScore": 0.00671,
       "epssDelta": 0.0,
       "deltaFingerprint": "a0fd46717e20b5f9",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-146833",
@@ -1998,7 +1969,7 @@
       "epssScore": 0.00606,
       "epssDelta": 0.0,
       "deltaFingerprint": "74ad98d6ea60b209",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-147536",
@@ -2025,7 +1996,7 @@
       "epssScore": 0.00835,
       "epssDelta": 0.0,
       "deltaFingerprint": "eda62d367c1a4438",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-147700",
@@ -2052,7 +2023,7 @@
       "epssScore": 0.01052,
       "epssDelta": 0.0,
       "deltaFingerprint": "71b860e0f3039cd3",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-147761",
@@ -2079,7 +2050,7 @@
       "epssScore": 0.02178,
       "epssDelta": 0.0,
       "deltaFingerprint": "9b5ec05c90c7e5e2",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-149559",
@@ -2106,7 +2077,7 @@
       "epssScore": 0.00406,
       "epssDelta": 0.0,
       "deltaFingerprint": "e64079499056cbae",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-149560",
@@ -2133,7 +2104,7 @@
       "epssScore": 0.00353,
       "epssDelta": 0.0,
       "deltaFingerprint": "fa53cdf70d991eba",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-149561",
@@ -2160,7 +2131,7 @@
       "epssScore": 0.00395,
       "epssDelta": 0.0,
       "deltaFingerprint": "76513be168b82637",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-149729",
@@ -2187,7 +2158,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "6df90ea2ccea4d04",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-149730",
@@ -2214,7 +2185,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "72e95b45a36ea64b",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-149731",
@@ -2241,7 +2212,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "a5784f2d8cb14fd3",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-149733",
@@ -2268,7 +2239,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "1552e1693790192b",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-149734",
@@ -2295,7 +2266,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "6dfc3334001aab04",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-149741",
@@ -2322,7 +2293,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "096c51336d89fdeb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-149744",
@@ -2349,7 +2320,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "71c41d406283047f",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-149932",
@@ -2381,7 +2352,7 @@
       "epssScore": 0.00977,
       "epssDelta": 0.0,
       "deltaFingerprint": "b891b74e2a1aadf0",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-155101",
@@ -2405,10 +2376,10 @@
       "kevDueDate": null,
       "forensicTriage": false,
       "cwes": [],
-      "epssScore": 0.00526,
-      "epssDelta": 0.0,
+      "epssScore": 0.08832,
+      "epssDelta": 0.0831,
       "deltaFingerprint": "d502c4d139cfdc57",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-155310",
@@ -2436,7 +2407,7 @@
       "epssScore": 0.0025,
       "epssDelta": 0.0,
       "deltaFingerprint": "aef940b86def3144",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-76430",
@@ -2463,7 +2434,7 @@
       "epssScore": 0.00587,
       "epssDelta": 0.0,
       "deltaFingerprint": "0b6c854c8e26a68f",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-81572",
@@ -2494,7 +2465,7 @@
       "epssScore": 0.0013,
       "epssDelta": 0.0,
       "deltaFingerprint": "040658150c0d9828",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "CVE-2026-96321",
@@ -2521,7 +2492,7 @@
       "epssScore": 0.0044,
       "epssDelta": 0.0,
       "deltaFingerprint": "c88f4a89c96a8533",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:02ed85b39603",
@@ -2546,7 +2517,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:0304f27db8d1",
@@ -2571,7 +2542,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:077abf8f9f56",
@@ -2596,7 +2567,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:1154ae04a9dd",
@@ -2621,7 +2592,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:22199f05bbd0",
@@ -2646,7 +2617,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:25ae8b49eed8",
@@ -2671,7 +2642,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:2b2a66267943",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+      "links": [
+        "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:2c35f0d4c13f",
@@ -2696,7 +2692,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:2ca369d0dc36",
@@ -2721,16 +2717,16 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
-      "clusterKey": "PRE-CVE:309c2563b027",
+      "clusterKey": "PRE-CVE:33fa5ef32044",
       "primaryCve": null,
       "relatedCves": [],
-      "headline": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "headline": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
       "links": [
-        "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
       ],
       "sources": [
         "BleepingComputer"
@@ -2746,7 +2742,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:36eb1841d72e",
@@ -2771,7 +2767,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:38df64e46b98",
@@ -2796,7 +2792,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:462e1ba31766",
@@ -2821,7 +2817,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:479227581c80",
@@ -2846,7 +2842,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:49a039619a1a",
@@ -2871,7 +2867,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:4adbe52ca6a8",
@@ -2896,7 +2892,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:4e24cf5ca3c7",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "summary": "Wireshark has a new, nifty feature: distribution statistics. &#xd;",
+      "links": [
+        "https://isc.sans.edu/diary/rss/33654"
+      ],
+      "sources": [
+        "SANS ISC"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:551d9687853c",
@@ -2921,7 +2942,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:62241170630b",
@@ -2946,7 +2967,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:6271d9515501",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+      "links": [
+        "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:67b76011d8f3",
@@ -2971,7 +3017,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:6d6e7c9432fe",
@@ -2996,7 +3042,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:6fab830577e8",
@@ -3021,7 +3067,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:72342d08304e",
@@ -3046,7 +3092,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:7252653394aa",
@@ -3071,7 +3117,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:73340b6dbdfc",
@@ -3096,7 +3142,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:78018affac98",
@@ -3121,7 +3167,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:7ede945477be",
@@ -3146,7 +3192,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:83191bd2425e",
@@ -3171,7 +3217,32 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
+    },
+    {
+      "clusterKey": "PRE-CVE:86d06fbb6850",
+      "primaryCve": null,
+      "relatedCves": [],
+      "headline": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+      "links": [
+        "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "matchedTags": [],
+      "isStackRelevant": false,
+      "priorityScore": 0,
+      "reasonBadges": [],
+      "inKev": false,
+      "kevDueDate": null,
+      "forensicTriage": false,
+      "cwes": [],
+      "epssScore": 0.0,
+      "epssDelta": 0.0,
+      "deltaFingerprint": "8d7b6fe317b5c4cb",
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:8f0859d8b091",
@@ -3196,7 +3267,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:93f3d5c85047",
@@ -3221,7 +3292,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:9476d90f6160",
@@ -3246,7 +3317,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:98172a819339",
@@ -3271,7 +3342,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:992701284a12",
@@ -3296,7 +3367,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:996b4e0642f6",
@@ -3321,7 +3392,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:9d88064d4c18",
@@ -3346,32 +3417,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:a0a225889772",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
-      "links": [
-        "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:a24d2d184a45",
@@ -3396,7 +3442,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:aa54d710e0a0",
@@ -3421,7 +3467,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:b7299ea256bc",
@@ -3446,7 +3492,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:bd9aea62203f",
@@ -3471,32 +3517,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:c5b11f5ff371",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "links": [
-        "https://isc.sans.edu/diary/rss/33634"
-      ],
-      "sources": [
-        "SANS ISC"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:cd0d91860668",
@@ -3521,7 +3542,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:cd531d49c569",
@@ -3546,7 +3567,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:d373a1cc1ad8",
@@ -3571,7 +3592,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:d516ed98c7aa",
@@ -3596,7 +3617,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:dab7a43e80b3",
@@ -3621,7 +3642,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:de3214cad9e5",
@@ -3646,7 +3667,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:f025a0894564",
@@ -3671,7 +3692,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:f14ba128fc6e",
@@ -3696,7 +3717,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     },
     {
       "clusterKey": "PRE-CVE:f5ac503b5464",
@@ -3721,32 +3742,7 @@
       "epssScore": 0.0,
       "epssDelta": 0.0,
       "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
-    },
-    {
-      "clusterKey": "PRE-CVE:f972ef4fdc8a",
-      "primaryCve": null,
-      "relatedCves": [],
-      "headline": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
-      "links": [
-        "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "matchedTags": [],
-      "isStackRelevant": false,
-      "priorityScore": 0,
-      "reasonBadges": [],
-      "inKev": false,
-      "kevDueDate": null,
-      "forensicTriage": false,
-      "cwes": [],
-      "epssScore": 0.0,
-      "epssDelta": 0.0,
-      "deltaFingerprint": "8d7b6fe317b5c4cb",
-      "updatedAt": "2026-12-25T10:11:00.920272+00:00"
+      "updatedAt": "2026-12-25T17:20:02.054306+00:00"
     }
   ],
   "recentIocs": []
