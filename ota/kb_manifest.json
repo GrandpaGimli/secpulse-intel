@@ -4,8 +4,8 @@
   "sha256": "f240abb38c00eaaf8bece23991d5722e90dd6e0eee19a4d254fc556d267ad049",
   "intelDigest": {
     "path": "ota/intel_digest.json",
-    "sha256": "b7f052fefd40fc2562b13282e9c6ce4ee2d98b0c9135ca2a34559502c60275a0",
-    "generatedAt": "2026-12-26T02:33:11.843628+00:00",
+    "sha256": "8d7ec8212590b7cfda26b8fa4fe1c0fa3f6132ae909a39c0c4ed3d6788b7a176",
+    "generatedAt": "2026-12-26T09:37:02.858876+00:00",
     "clusterCount": 137
   }
 }
