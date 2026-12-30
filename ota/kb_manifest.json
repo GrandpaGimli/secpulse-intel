@@ -4,8 +4,10 @@
   "sha256": "f240abb38c00eaaf8bece23991d5722e90dd6e0eee19a4d254fc556d267ad049",
   "intelDigest": {
     "path": "ota/intel_digest.json",
-    "sha256": "0008cc9e8d3d1cb9a629350339eb6b2be234dd84e6b32f1ef13a05e8e256807a",
-    "generatedAt": "2026-12-29T20:20:18.621567+00:00",
-    "clusterCount": 138
+    "sigPath": "ota/intel_digest.json.sig",
+    "sha256": "bc575ed2be4cf8380f81f4b204c441fbc59e8ef85b5828f9331463d8d6fd58b2",
+    "generatedAt": "2026-12-30T01:10:58.635375+00:00",
+    "clusterCount": 151,
+    "digestFormat": "v3"
   }
 }
