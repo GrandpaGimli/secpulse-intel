@@ -104,4 +104,49 @@ abstract class SecPulseDao {
 
     @Query("SELECT COUNT(*) FROM kb_playbooks")
     abstract suspend fun playbookCount(): Int
+
+    // ---------- v3 Digest Snapshot & 6-State Triage ----------
+    @Query("SELECT * FROM intel_clusters ORDER BY priorityScore DESC, clusterKey ASC")
+    abstract suspend fun allDigestClusters(): List<IntelClusterEntity>
+
+    @Query("SELECT * FROM intel_clusters ORDER BY priorityScore DESC, clusterKey ASC")
+    abstract fun observeDigestClusters(): Flow<List<IntelClusterEntity>>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    abstract suspend fun insertDigestClusters(items: List<IntelClusterEntity>)
+
+    @Query("DELETE FROM intel_clusters")
+    abstract suspend fun clearDigestClusters()
+
+    @Query("SELECT * FROM digest_iocs ORDER BY confidence DESC, firstSeen DESC")
+    abstract suspend fun allDigestIocs(): List<DigestIocEntity>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    abstract suspend fun insertDigestIocs(items: List<DigestIocEntity>)
+
+    @Query("DELETE FROM digest_iocs")
+    abstract suspend fun clearDigestIocs()
+
+    @Transaction
+    open suspend fun replaceDigestSnapshot(
+        clusters: List<IntelClusterEntity>,
+        iocs: List<DigestIocEntity>,
+    ) {
+        clearDigestClusters()
+        clearDigestIocs()
+        if (clusters.isNotEmpty()) insertDigestClusters(clusters)
+        if (iocs.isNotEmpty()) insertDigestIocs(iocs)
+    }
+
+    @Query("SELECT * FROM triage_states")
+    abstract suspend fun allTriageStates(): List<TriageStateEntity>
+
+    @Query("SELECT * FROM triage_states")
+    abstract fun observeTriageStates(): Flow<List<TriageStateEntity>>
+
+    @Query("SELECT * FROM triage_states WHERE clusterKey = :clusterKey")
+    abstract suspend fun getTriageState(clusterKey: String): TriageStateEntity?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    abstract suspend fun upsertTriageState(state: TriageStateEntity)
 }
