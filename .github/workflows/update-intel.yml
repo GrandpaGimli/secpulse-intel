@@ -2,26 +2,63 @@ name: Update SecPulse Intel Digest
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    # Off-:00/:30 queue slots. Optional: trigger workflow_dispatch via cron-job.org for exact timing.
+    - cron: "7,37 * * * *"
   workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - "scripts/build_intel_digest.py"
+      - "scripts/requirements-digest.txt"
+      - "watchlist.json"
+      - ".github/workflows/update-intel.yml"
 
 permissions:
   contents: write
+
+concurrency:
+  group: "secpulse-intel-digest"
+  cancel-in-progress: false
 
 jobs:
   build-digest:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - name: Aggregate & Score Feeds
-        run: python3 scripts/build_intel_digest.py
+          cache: "pip"
+          cache-dependency-path: "scripts/requirements-digest.txt"
+
+      - name: Install digest dependencies
+        run: pip install -r scripts/requirements-digest.txt
+
+      - name: Fetch SigmaHQ emerging-threats rules (non-blocking)
+        continue-on-error: true
+        run: |
+          rm -rf .cache/sigma
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/SigmaHQ/sigma.git .cache/sigma
+          git -C .cache/sigma sparse-checkout set rules-emerging-threats/2026/Exploits rules-emerging-threats/2027/Exploits
+
+      - name: Syntax check & build signed v3 digest
+        env:
+          DIGEST_ED25519_PRIVKEY_B64: ${{ secrets.DIGEST_ED25519_PRIVKEY_B64 }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          VULNCHECK_TOKEN: ${{ secrets.VULNCHECK_TOKEN }}
+          ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}
+          WATCHLIST_PATH: "watchlist.json"
+          SIGMA_DIR: ".cache/sigma"
+        run: |
+          python3 -m py_compile scripts/build_intel_digest.py
+          python3 scripts/build_intel_digest.py
+
       - name: Commit Updated OTA Digest
         run: |
           git config user.name "secpulse-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add ota/intel_digest.json ota/kb_manifest.json ota/epss_history.json
-          git diff --cached --quiet || git commit -m "chore(ota): update intel digest [skip ci]"
+          git add ota/intel_digest.json ota/kb_manifest.json ota/epss_history.json ota/intel_state.json
+          [ -f ota/intel_digest.json.sig ] && git add ota/intel_digest.json.sig || true
+          git diff --cached --quiet || git commit -m "chore(ota): update v3 intel digest [skip ci]"
           git push
