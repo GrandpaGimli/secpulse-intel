@@ -49,6 +49,7 @@ class TriageActionReceiver : BroadcastReceiver() {
                     .edit()
                     .putString(clusterKey, "${status.name}|$fp")
                     .commit()
+                com.grandpagimli.secpulse.widget.SecPulseWidgetProvider.refreshAll(appContext)
             } finally {
                 pending.finish()
             }

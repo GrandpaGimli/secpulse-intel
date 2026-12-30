@@ -91,6 +91,7 @@ class IntelSyncWorker(appContext: Context, params: WorkerParameters) : Coroutine
             clusters = raw.clusters.map { it.toEntity() },
             iocs = raw.recentIocs.map { it.toEntity() },
         )
+        com.grandpagimli.secpulse.widget.SecPulseWidgetProvider.refreshAll(applicationContext)
 
         val triageStore = TriageStateStore(applicationContext)
         triageStore.ensureHydrated()
