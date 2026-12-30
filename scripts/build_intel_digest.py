@@ -229,12 +229,13 @@ def epss_bucket(score: float) -> str:
 
 
 def kev_entry_min(v: dict) -> dict:
+    req = (v.get("requiredAction") or "").strip()
     return {
         "dateAdded": v.get("dateAdded", ""),
         "dueDate": v.get("dueDate", ""),
         "forensicTriage": str(v.get("forensicTriage", "No")).strip().lower() == "yes",
         "knownRansomware": v.get("knownRansomwareCampaignUse", "Unknown"),
-        "requiredAction": (v.get("requiredAction") or "").strip(),
+        "reqHash": hashlib.sha256(req.encode("utf-8")).hexdigest()[:8] if req else "",
     }
 
 
@@ -555,6 +556,7 @@ def index_sigma_rules(sigma_root: str, status: dict) -> dict[str, list[dict]]:
         try:
             raw = yml_path.read_text(encoding="utf-8", errors="replace")
             matches = {f"CVE-{y}-{n}" for y, n in SIGMA_CVE_RE.findall(raw)}
+            matches |= {m.upper() for m in CVE_RE.findall(raw)}
             if not matches:
                 continue
             meta = {"title": yml_path.stem, "id": "", "source": "SigmaHQ", "path": str(yml_path.relative_to(base)), "rawYaml": raw[:4000]}
@@ -686,7 +688,11 @@ def main() -> None:
                     diffs.append("forensicTriage flipped Yes")
                 if curr_min["knownRansomware"] == "Known" and old.get("knownRansomware") != "Known":
                     diffs.append("Marked known ransomware")
-                if curr_min["requiredAction"] != old.get("requiredAction", ""):
+                old_req = old.get("reqHash")
+                if old_req is None:
+                    prev_text = (old.get("requiredAction") or "").strip()
+                    old_req = hashlib.sha256(prev_text.encode("utf-8")).hexdigest()[:8] if prev_text else ""
+                if curr_min["reqHash"] != old_req:
                     diffs.append("requiredAction updated")
                 if diffs:
                     kev_changed_ids[cid] = diffs

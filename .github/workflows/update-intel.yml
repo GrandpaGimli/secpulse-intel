@@ -40,7 +40,7 @@ jobs:
         run: |
           rm -rf .cache/sigma
           git clone --depth 1 --filter=blob:none --sparse https://github.com/SigmaHQ/sigma.git .cache/sigma
-          git -C .cache/sigma sparse-checkout set rules-emerging-threats/2026/Exploits rules-emerging-threats/2027/Exploits
+          git -C .cache/sigma sparse-checkout set rules-emerging-threats/2025 rules-emerging-threats/2026
 
       - name: Syntax check & build signed v3 digest
         env:
