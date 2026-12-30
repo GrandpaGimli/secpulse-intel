@@ -89,7 +89,7 @@
         "technicalImpact": "total"
       },
       "summary": "Did your team patch NemesIIS (CVE-2026-142748)? Attackers may still have access to your Microsoft IIS servers. Microsoft patched the critical ASP.NET flaw on December 8, 2026. But attackers who got in earlier may have left a backdoor behind. After reviewing 100 Sandbox analyses, ANY.RUN researchers identified EtherSnake, uncovered evidence of a possible connection to EtherRAT, [\u2026] The post NemesIIS Attacks: EtherSnake Backdoor Can Survive Patching on Microsoft IIS Servers appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "320e0d75d974",
@@ -179,7 +179,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose sig",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "7534ede296ac",
@@ -223,8 +223,8 @@
       "deltaFingerprint": "d8e0e7fd925018ec",
       "detectionRules": [],
       "epssBucket": "low",
-      "epssDelta": 0.0,
-      "epssScore": 0.08812,
+      "epssDelta": 0.0055,
+      "epssScore": 0.09362,
       "forensicTriage": true,
       "hasPublicPoc": false,
       "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -268,7 +268,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational D",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "c08b40b5f075",
@@ -360,7 +360,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability CVE-2024-25608 Liferay Portal and DXP Open Redirect Vulnerability CVE-2024-37152 Argo Project Argo CD Imprope",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "6a165ec14959",
@@ -447,7 +447,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "3f5af4e3571f",
@@ -535,7 +535,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Ris",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "5dd61f421c1d",
@@ -622,7 +622,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agenc",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "50a08575f4b9",
@@ -666,8 +666,8 @@
       "deltaFingerprint": "34e962199a96d692",
       "detectionRules": [],
       "epssBucket": "low",
-      "epssDelta": 0.0,
-      "epssScore": 0.02665,
+      "epssDelta": 0.0004,
+      "epssScore": 0.02702,
       "forensicTriage": true,
       "hasPublicPoc": false,
       "headline": "SonicWall SMA1000 Appliances: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
@@ -708,7 +708,7 @@
         "technicalImpact": "total"
       },
       "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "75779ec7b109",
@@ -794,7 +794,7 @@
         "technicalImpact": "total"
       },
       "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "4227dc017bfb",
@@ -839,8 +839,8 @@
       "deltaFingerprint": "23bb33257bb6fee9",
       "detectionRules": [],
       "epssBucket": "low",
-      "epssDelta": 0.0,
-      "epssScore": 0.02955,
+      "epssDelta": 0.033,
+      "epssScore": 0.06258,
       "forensicTriage": true,
       "hasPublicPoc": false,
       "headline": "Validator Nu.Validator: Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
@@ -881,7 +881,95 @@
         "technicalImpact": "total"
       },
       "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
+    },
+    {
+      "advisoryRevision": "7cca57d9ff0b",
+      "alertLane": "FLASH",
+      "bod2604Checklist": [
+        {
+          "action": "Identify vulnerable/exposed assets and verify patch version status.",
+          "phase": "Scoping",
+          "step": 1,
+          "window": "0-2h"
+        },
+        {
+          "action": "Capture logs, memory/triage artifacts, and configs BEFORE patching or rebooting.",
+          "phase": "Preserve & Collect Volatile Evidence",
+          "step": 2,
+          "window": "2-24h"
+        },
+        {
+          "action": "Apply vendor patch or mitigation and rotate any exposed keys/secrets.",
+          "phase": "Critical Patching & Stabilization",
+          "step": 3,
+          "window": "2-24h"
+        },
+        {
+          "action": "Isolate confirmed compromised hosts and restrict egress without tipping off the actor.",
+          "phase": "Contain & Control",
+          "step": 4,
+          "window": "6-24h"
+        },
+        {
+          "action": "Hunt for pre-patch compromise indicators using attached Sigma/EDR queries and IOCs.",
+          "phase": "Triage Analysis",
+          "step": 5,
+          "window": "24-48h"
+        }
+      ],
+      "clusterKey": "CVE-2026-19490",
+      "cwes": [
+        "CWE-288"
+      ],
+      "deltaFingerprint": "9e6b5ff9addfc664",
+      "detectionRules": [],
+      "epssBucket": "high_50",
+      "epssDelta": 0.0,
+      "epssScore": 0.74238,
+      "forensicTriage": true,
+      "hasPublicPoc": false,
+      "headline": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "iaLinks": [],
+      "inCisaKev": true,
+      "inEuvdKev": true,
+      "inKev": true,
+      "inVulncheckKev": false,
+      "isStackRelevant": true,
+      "kevDateAdded": "2026-09-09",
+      "kevDueDate": "2026-09-12",
+      "kevRequiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "knownRansomware": "Unknown",
+      "links": [
+        "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+      ],
+      "matchedTags": [],
+      "primaryCve": "CVE-2026-19490",
+      "priorityScore": 53,
+      "priorityTier": "FORENSIC_TRIAGE",
+      "publishedAt": "Wed, 30 Dec 2026 20:48:58 +0530",
+      "reasonBadges": [
+        "CISA KEV",
+        "Due 2026-09-12",
+        "Forensic Triage (BOD 26-04)",
+        "SSVC Auto+Total"
+      ],
+      "relatedCves": [
+        "CVE-2026-19490"
+      ],
+      "reopenReasons": [
+        "EPSS 0.74 -> 0.74"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "ssvc": {
+        "automatable": "yes",
+        "exploitation": "active",
+        "technicalImpact": "total"
+      },
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "f9c832b6ff72",
@@ -925,8 +1013,8 @@
       "deltaFingerprint": "70af8be563678e6a",
       "detectionRules": [],
       "epssBucket": "high_50",
-      "epssDelta": 0.0,
-      "epssScore": 0.69859,
+      "epssDelta": -0.0011,
+      "epssScore": 0.69753,
       "forensicTriage": true,
       "hasPublicPoc": false,
       "headline": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -972,7 +1060,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "35d161e32ced",
@@ -1057,7 +1145,7 @@
         "technicalImpact": "partial"
       },
       "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "b4decc69831a",
@@ -1148,7 +1236,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-152070 Acronis Backup Improper Authorization Vulnerability CVE-2026-152079 Acronis Ba",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "35f52c2f5ff5",
@@ -1233,7 +1321,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "66425f47f6de",
@@ -1278,8 +1366,8 @@
       "deltaFingerprint": "60020bbbdb5262b8",
       "detectionRules": [],
       "epssBucket": "low",
-      "epssDelta": 0.0,
-      "epssScore": 0.01396,
+      "epssDelta": 0.002,
+      "epssScore": 0.01601,
       "forensicTriage": true,
       "hasPublicPoc": false,
       "headline": "Rocket Software Rocket Terminal Emulator: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
@@ -1319,7 +1407,7 @@
         "technicalImpact": "partial"
       },
       "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "5618c3603a1b",
@@ -1404,7 +1492,7 @@
         "technicalImpact": "total"
       },
       "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "5e00b39ca2a9",
@@ -1449,8 +1537,8 @@
       "deltaFingerprint": "e48be7e669a0766e",
       "detectionRules": [],
       "epssBucket": "low",
-      "epssDelta": 0.0,
-      "epssScore": 0.00685,
+      "epssDelta": 0.0143,
+      "epssScore": 0.02113,
       "forensicTriage": true,
       "hasPublicPoc": false,
       "headline": "pluginsGLPI GenericObject: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
@@ -1490,58 +1578,7 @@
         "technicalImpact": "total"
       },
       "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
-    },
-    {
-      "advisoryRevision": "8170cd8e6a57",
-      "alertLane": "STACK",
-      "bod2604Checklist": [],
-      "clusterKey": "PRE-CVE:1f94f3f1140a",
-      "cwes": [],
-      "deltaFingerprint": "aa82188208350139",
-      "detectionRules": [],
-      "epssBucket": "none",
-      "epssDelta": 0.0,
-      "epssScore": 0.0,
-      "forensicTriage": false,
-      "hasPublicPoc": false,
-      "headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "iaLinks": [],
-      "inCisaKev": false,
-      "inEuvdKev": false,
-      "inKev": false,
-      "inVulncheckKev": false,
-      "isStackRelevant": true,
-      "kevDateAdded": null,
-      "kevDueDate": null,
-      "kevRequiredAction": "",
-      "knownRansomware": "Unknown",
-      "links": [
-        "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
-      ],
-      "matchedTags": [
-        "RMM / PSA"
-      ],
-      "primaryCve": null,
-      "priorityScore": 43,
-      "priorityTier": "WATCHLIST",
-      "publishedAt": "Mon, 28 Dec 2026 14:59:35 -0500",
-      "reasonBadges": [
-        "RMM / PSA",
-        "OOB / Active"
-      ],
-      "relatedCves": [],
-      "reopenReasons": [],
-      "sources": [
-        "BleepingComputer"
-      ],
-      "ssvc": {
-        "automatable": "unknown",
-        "exploitation": "unknown",
-        "technicalImpact": "unknown"
-      },
-      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "783da419fc54",
@@ -1592,7 +1629,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "47ce4c0b2b51",
@@ -1643,60 +1680,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
-    },
-    {
-      "advisoryRevision": "94ed568f0bef",
-      "alertLane": "STACK",
-      "bod2604Checklist": [],
-      "clusterKey": "CVE-2018-8256",
-      "cwes": [],
-      "deltaFingerprint": "1eac416fa4f84f7d",
-      "detectionRules": [],
-      "epssBucket": "elevated_10",
-      "epssDelta": 0.0,
-      "epssScore": 0.2264,
-      "forensicTriage": false,
-      "hasPublicPoc": false,
-      "headline": "CVE-2018-8256 Microsoft PowerShell Remote Code Execution Vulnerability",
-      "iaLinks": [],
-      "inCisaKev": false,
-      "inEuvdKev": false,
-      "inKev": false,
-      "inVulncheckKev": false,
-      "isStackRelevant": true,
-      "kevDateAdded": null,
-      "kevDueDate": null,
-      "kevRequiredAction": "",
-      "knownRansomware": "Unknown",
-      "links": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256"
-      ],
-      "matchedTags": [
-        "Infra / Remote"
-      ],
-      "primaryCve": "CVE-2018-8256",
-      "priorityScore": 30,
-      "priorityTier": "WATCHLIST",
-      "publishedAt": "Tue, 29 Dec 2026 08:00:00 -0800",
-      "reasonBadges": [
-        "Infra / Remote",
-        "EPSS 22%"
-      ],
-      "relatedCves": [
-        "CVE-2018-8256"
-      ],
-      "reopenReasons": [],
-      "sources": [
-        "MSRC"
-      ],
-      "ssvc": {
-        "automatable": "unknown",
-        "exploitation": "unknown",
-        "technicalImpact": "unknown"
-      },
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "b4dbadf35713",
@@ -1746,7 +1730,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "As ANY.RUN analysis shows, a campaign that initially appears to target Canadians with fake Canada Revenue Agency (CRA) T4 tax documents is actually part of a much broader remote-access campaign spanning 46 countries, with 45% of observed activity associated with the United States. The attackers impersonate trusted organizations and document types to trick victims into [\u2026] The post A Single Canadian Tax Lure Spread into a 46-Country, US-First RMM Campaign appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "790598e2d484",
@@ -1796,7 +1780,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Mirage2FA is an active phishing-as-a-service toolkit built to steal Microsoft 365 credentials and authenticated sessions through Adversary-in-the-Middle (AiTM) attacks. ANY.RUN research shows that 63.7% of identified victims are in the US, with Technologies, Manufacturing, and Education among the most targeted industries. The operation has generated thousands of compromise events between 2024 and 2026, including stolen [\u2026] The post Mirage2FA Hijacks Companies\u2019 Microsoft 365 Sessions, with Over 4K Victims in the US appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "a595161d008d",
@@ -1846,7 +1830,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "8a4dda9b0c46",
@@ -1896,7 +1880,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Kali365 is targeting US organizations with device code phishing attacks that abuse legitimate Microsoft authentication. Instead of directing victims to a fake login form, the phishkit sends them to a real Microsoft page, where they authorize access using an attacker-controlled device code. This makes the attack harder for analysts to spot and more dangerous for the business. By obtaining OAuth access and refresh tokens, attackers may gain continued access to Microsoft 365 [\u2026] The post Kali365 Targets US Organizations with Data Theft via Device Code Phishing appeared first on ANY.RUN's Cybersec",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "747723dc2825",
@@ -1946,7 +1930,59 @@
         "technicalImpact": "unknown"
       },
       "summary": "ANY.RUN researchers investigated CSuite, a phishing and remote-access operation that combines credential theft, Microsoft 365 session hijacking, and the abuse of legitimate management tools. The campaign showed a strong US focus, with 51% of sessions from the United States. By blending trusted business services with legitimate remote-access software, CSuite can give attackers both account and [\u2026] The post CSuite Targets US and EU Organizations with Device-Code Phishing and Remote Access appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
+    },
+    {
+      "advisoryRevision": "94ed568f0bef",
+      "alertLane": "STACK",
+      "bod2604Checklist": [],
+      "clusterKey": "CVE-2018-8256",
+      "cwes": [],
+      "deltaFingerprint": "38be54e8aef48eb4",
+      "detectionRules": [],
+      "epssBucket": "low",
+      "epssDelta": -0.1737,
+      "epssScore": 0.0527,
+      "forensicTriage": false,
+      "hasPublicPoc": false,
+      "headline": "CVE-2018-8256 Microsoft PowerShell Remote Code Execution Vulnerability",
+      "iaLinks": [],
+      "inCisaKev": false,
+      "inEuvdKev": false,
+      "inKev": false,
+      "inVulncheckKev": false,
+      "isStackRelevant": true,
+      "kevDateAdded": null,
+      "kevDueDate": null,
+      "kevRequiredAction": "",
+      "knownRansomware": "Unknown",
+      "links": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256"
+      ],
+      "matchedTags": [
+        "Infra / Remote"
+      ],
+      "primaryCve": "CVE-2018-8256",
+      "priorityScore": 22,
+      "priorityTier": "WATCHLIST",
+      "publishedAt": "Tue, 29 Dec 2026 08:00:00 -0800",
+      "reasonBadges": [
+        "Infra / Remote"
+      ],
+      "relatedCves": [
+        "CVE-2018-8256"
+      ],
+      "reopenReasons": [],
+      "sources": [
+        "MSRC"
+      ],
+      "ssvc": {
+        "automatable": "unknown",
+        "exploitation": "unknown",
+        "technicalImpact": "unknown"
+      },
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "80a3c37bdaa9",
@@ -1996,7 +2032,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "b39293f25ba4",
@@ -2046,7 +2082,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "6ff00e829d06",
@@ -2096,7 +2132,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "c5ffcee66514",
@@ -2146,7 +2182,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 3.7.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "da80dc0d8195",
@@ -2194,7 +2230,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "6c2b984f4d96",
@@ -2242,7 +2278,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "6a0ff38f112e",
@@ -2292,7 +2328,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-127507.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "f1845d702b21",
@@ -2340,7 +2376,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "20466e5a67ca",
@@ -2388,7 +2424,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "f76b2a3ee5d0",
@@ -2436,7 +2472,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "1dde929c5383",
@@ -2486,7 +2522,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/* (CVE-2026-121879) CVSS Vendor Equipment v3 9.8 Siemens SICAM FCM Configurator 1 Vulnerability Relative Path Traversal Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countrie",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "123da3c56b94",
@@ -2497,8 +2533,8 @@
       "deltaFingerprint": "ff52bce32052f453",
       "detectionRules": [],
       "epssBucket": "low",
-      "epssDelta": 0.0,
-      "epssScore": 0.00547,
+      "epssDelta": 0.0001,
+      "epssScore": 0.00558,
       "forensicTriage": false,
       "hasPublicPoc": false,
       "headline": "Hackers exploit critical RCE flaw in ByteDance AI agent",
@@ -2536,7 +2572,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "a611df88756c",
@@ -2584,7 +2620,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "b564c6e1fc69",
@@ -2632,7 +2668,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "9f0725e3dd4b",
@@ -2680,7 +2716,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-121878.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "629e323989ff",
@@ -2728,7 +2764,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "5b88ac7342ed",
@@ -2776,7 +2812,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "983bf143cde5",
@@ -2824,7 +2860,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "a1b3c36fa11c",
@@ -2872,7 +2908,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function Background Critical Infrastructure Sectors: Critical Manufacturing, Chemical Countries/Areas Deployed: Worldwide Company Headquarters Location: Australia Vulnerabilities CVE-2026-123793 An unauthenticated attacker can fully view and modify",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "fb0fbfc6302a",
@@ -2920,7 +2956,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without Limits or Throttling Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125131 Affected versions of DCMTK do not release previousl",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "bcba317b4b1a",
@@ -2968,7 +3004,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of KeePassXC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-126960.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "664f5e5ddd6b",
@@ -3016,7 +3052,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132551.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "b7a378c28749",
@@ -3064,7 +3100,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132552.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "a2d9f89949a5",
@@ -3112,7 +3148,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132553.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "c28a57cfcab9",
@@ -3160,7 +3196,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135195.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "0154f79477f8",
@@ -3208,7 +3244,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135196.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "92de2c2e0231",
@@ -3256,7 +3292,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135197.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "ff8284098fc5",
@@ -3304,7 +3340,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135198.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "7339f635e257",
@@ -3352,7 +3388,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following CVEs are assigned: CVE-2026-138348.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "183b86c26eb6",
@@ -3400,7 +3436,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden Functionality Background Critical Infrastructure Sectors: Commercial Facilities, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-144285 The affected product contains ",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "8c8183173031",
@@ -3448,7 +3484,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3 5.3 Advance Care IP Nurse Call System (web management interface) 1 Vulnerability Missing Authorization Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Australia, New Zealand, Singapore, and Canada Company Headquarters Location: Aus",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "cfdddb746724",
@@ -3496,7 +3532,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0| CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-146833 Ignition does not correctly enfor",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "c6d6be654438",
@@ -3544,7 +3580,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: India Vulnerabilities CVE-2026-147536 In all versions of Crebri ERP, an unauthenticated attacker can access the ",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "e6aa994495d9",
@@ -3592,7 +3628,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target guest system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149559.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "65d151c2602e",
@@ -3640,7 +3676,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation Pro. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149560.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "241910aa7436",
@@ -3688,7 +3724,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149561.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "0a793f932113",
@@ -3736,7 +3772,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI has assigned a CVSS rating of 3.9. The following CVEs are assigned: CVE-2026-149729.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "1bdfbeb1f068",
@@ -3784,7 +3820,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows local attackers to delete arbitrary files on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.3. The following CVEs are assigned: CVE-2026-149730.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "9e026c5535f4",
@@ -3832,7 +3868,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149731.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "acbb7e0c0b6f",
@@ -3880,7 +3916,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI has assigned a CVSS rating of 3.5. The following CVEs are assigned: CVE-2026-149733.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "f04935e0aa30",
@@ -3928,7 +3964,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149734.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "2ce9f3d0bb04",
@@ -3976,7 +4012,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MariaDB. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5. The following CVEs are assigned: CVE-2026-149741.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "bf3f68d116ff",
@@ -4024,7 +4060,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.0. The following CVEs are assigned: CVE-2026-149744.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "8d481e13f896",
@@ -4072,7 +4108,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All + CVE-2026-155310 A security issue exists within Oxfor",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "538b66e41097",
@@ -4083,8 +4119,8 @@
       "deltaFingerprint": "3cb57510e6b0bd54",
       "detectionRules": [],
       "epssBucket": "low",
-      "epssDelta": 0.0,
-      "epssScore": 0.00295,
+      "epssDelta": 0.0054,
+      "epssScore": 0.00835,
       "forensicTriage": false,
       "hasPublicPoc": false,
       "headline": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
@@ -4120,7 +4156,55 @@
         "technicalImpact": "unknown"
       },
       "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
+    },
+    {
+      "advisoryRevision": "181986c56db5",
+      "alertLane": "READING",
+      "bod2604Checklist": [],
+      "clusterKey": "CVE-2026-162355",
+      "cwes": [],
+      "deltaFingerprint": "1fa39f7174f4b61b",
+      "detectionRules": [],
+      "epssBucket": "low",
+      "epssDelta": 0.0,
+      "epssScore": 0.00524,
+      "forensicTriage": false,
+      "hasPublicPoc": false,
+      "headline": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "iaLinks": [],
+      "inCisaKev": false,
+      "inEuvdKev": false,
+      "inKev": false,
+      "inVulncheckKev": false,
+      "isStackRelevant": false,
+      "kevDateAdded": null,
+      "kevDueDate": null,
+      "kevRequiredAction": "",
+      "knownRansomware": "Unknown",
+      "links": [
+        "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+      ],
+      "matchedTags": [],
+      "primaryCve": "CVE-2026-162355",
+      "priorityScore": 0,
+      "priorityTier": "READING_BRIEF",
+      "publishedAt": "Wed, 30 Dec 2026 20:37:26 +0530",
+      "reasonBadges": [],
+      "relatedCves": [
+        "CVE-2026-162355"
+      ],
+      "reopenReasons": [],
+      "sources": [
+        "The Hacker News"
+      ],
+      "ssvc": {
+        "automatable": "unknown",
+        "exploitation": "unknown",
+        "technicalImpact": "unknown"
+      },
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "4f46e6d67593",
@@ -4168,7 +4252,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "ca74db66cbde",
@@ -4216,7 +4300,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "77017e806651",
@@ -4264,7 +4348,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "58f77fab982e",
@@ -4312,7 +4396,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "49e2e900648d",
@@ -4360,7 +4444,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "bd369b859877",
@@ -4408,7 +4492,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "a831cf9e9db8",
@@ -4456,7 +4540,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "77d3997788cf",
@@ -4504,7 +4588,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "902c95ec9c0b",
@@ -4552,7 +4636,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "853a44d9e169",
@@ -4600,7 +4684,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "fbd2141c293c",
@@ -4648,7 +4732,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-76430.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "12752b307341",
@@ -4700,7 +4784,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V6.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "ae90abc62a7b",
@@ -4748,7 +4832,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "411d42cc837c",
@@ -4796,7 +4880,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "9a6a532cdffe",
@@ -4844,7 +4928,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "5a417dc33f24",
@@ -4892,7 +4976,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "ef6c2f142a3e",
@@ -4940,7 +5024,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "a79b8c4b9494",
@@ -4988,7 +5072,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "9419a68356f5",
@@ -5036,7 +5120,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "760673253008",
@@ -5084,7 +5168,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "bc7bb09a4edd",
@@ -5132,7 +5216,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "4b76c682ecde",
@@ -5178,7 +5262,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "9c17e91923d4",
@@ -5224,53 +5308,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions| CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication for Critical Function, Improper Verification of Cryptographic Signature, Use of Hard-coded Credentials, Cross-",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
-    },
-    {
-      "advisoryRevision": "72af00460c59",
-      "alertLane": "READING",
-      "bod2604Checklist": [],
-      "clusterKey": "PRE-CVE:1069f67fa951",
-      "cwes": [],
-      "deltaFingerprint": "9082399b82c0d9bc",
-      "detectionRules": [],
-      "epssBucket": "none",
-      "epssDelta": 0.0,
-      "epssScore": 0.0,
-      "forensicTriage": false,
-      "hasPublicPoc": false,
-      "headline": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "iaLinks": [],
-      "inCisaKev": false,
-      "inEuvdKev": false,
-      "inKev": false,
-      "inVulncheckKev": false,
-      "isStackRelevant": false,
-      "kevDateAdded": null,
-      "kevDueDate": null,
-      "kevRequiredAction": "",
-      "knownRansomware": "Unknown",
-      "links": [
-        "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
-      ],
-      "matchedTags": [],
-      "primaryCve": null,
-      "priorityScore": 0,
-      "priorityTier": "READING_BRIEF",
-      "publishedAt": "Mon, 28 Dec 2026 10:04:56 +0530",
-      "reasonBadges": [],
-      "relatedCves": [],
-      "reopenReasons": [],
-      "sources": [
-        "The Hacker News"
-      ],
-      "ssvc": {
-        "automatable": "unknown",
-        "exploitation": "unknown",
-        "technicalImpact": "unknown"
-      },
-      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "c0cf423de654",
@@ -5316,7 +5354,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "806e800ae9d9",
@@ -5362,22 +5400,22 @@
         "technicalImpact": "unknown"
       },
       "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
-      "advisoryRevision": "2a053064c55d",
+      "advisoryRevision": "e1504441e644",
       "alertLane": "READING",
       "bod2604Checklist": [],
-      "clusterKey": "PRE-CVE:1fbd1d5f3668",
+      "clusterKey": "PRE-CVE:22b1253f8aa5",
       "cwes": [],
-      "deltaFingerprint": "a7f54b28c9d04d52",
+      "deltaFingerprint": "2eac79e3f4c72a3b",
       "detectionRules": [],
       "epssBucket": "none",
       "epssDelta": 0.0,
       "epssScore": 0.0,
       "forensicTriage": false,
       "hasPublicPoc": false,
-      "headline": "Blackboard confirms security breach behind global LMS outage",
+      "headline": "People Remember how you Make them Feel, (Wed, Dec 30th)",
       "iaLinks": [],
       "inCisaKev": false,
       "inEuvdKev": false,
@@ -5389,26 +5427,26 @@
       "kevRequiredAction": "",
       "knownRansomware": "Unknown",
       "links": [
-        "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+        "https://isc.sans.edu/diary/rss/33662"
       ],
       "matchedTags": [],
       "primaryCve": null,
       "priorityScore": 0,
       "priorityTier": "READING_BRIEF",
-      "publishedAt": "Mon, 28 Dec 2026 16:37:41 -0500",
+      "publishedAt": "Wed, 30 Dec 2026 15:45:03 GMT",
       "reasonBadges": [],
       "relatedCves": [],
       "reopenReasons": [],
       "sources": [
-        "BleepingComputer"
+        "SANS ISC"
       ],
       "ssvc": {
         "automatable": "unknown",
         "exploitation": "unknown",
         "technicalImpact": "unknown"
       },
-      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! At first, when I sat down to write this, it was going to be a harsh rant on physical security and human behavior, staring at the copious volumes of books I overpaid for, on my shelves and seeing how long I can make this run on sentence go, to break grammar and cause any AI to have a fit and scream to correct it.... Done...",
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "ff0705513e16",
@@ -5454,7 +5492,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "cb39916c02a6",
@@ -5500,7 +5538,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is accessed directly without an intermediate HTTP proxy are not affected. Siemens has released new versions for several affected products and recommends to update to the latest versions. Sie",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "60657ff6d776",
@@ -5546,7 +5584,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "a719a50eb261",
@@ -5592,22 +5630,22 @@
         "technicalImpact": "unknown"
       },
       "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
-      "advisoryRevision": "1fc028488037",
+      "advisoryRevision": "7c034d36fd65",
       "alertLane": "READING",
       "bod2604Checklist": [],
-      "clusterKey": "PRE-CVE:38df64e46b98",
+      "clusterKey": "PRE-CVE:38a0ddd0564b",
       "cwes": [],
-      "deltaFingerprint": "deb1220cb0f00824",
+      "deltaFingerprint": "7a311db2cde9316b",
       "detectionRules": [],
       "epssBucket": "none",
       "epssDelta": 0.0,
       "epssScore": 0.0,
       "forensicTriage": false,
       "hasPublicPoc": false,
-      "headline": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+      "headline": "Coinbase says Christmas Day hack didn't affect customer funds",
       "iaLinks": [],
       "inCisaKev": false,
       "inEuvdKev": false,
@@ -5619,72 +5657,26 @@
       "kevRequiredAction": "",
       "knownRansomware": "Unknown",
       "links": [
-        "https://isc.sans.edu/diary/rss/33642"
+        "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
       ],
       "matchedTags": [],
       "primaryCve": null,
       "priorityScore": 0,
       "priorityTier": "READING_BRIEF",
-      "publishedAt": "Mon, 21 Dec 2026 02:05:17 GMT",
+      "publishedAt": "Wed, 30 Dec 2026 04:16:32 -0500",
       "reasonBadges": [],
       "relatedCves": [],
       "reopenReasons": [],
       "sources": [
-        "SANS ISC"
+        "BleepingComputer"
       ],
       "ssvc": {
         "automatable": "unknown",
         "exploitation": "unknown",
         "technicalImpact": "unknown"
       },
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
-    },
-    {
-      "advisoryRevision": "896974eb064b",
-      "alertLane": "READING",
-      "bod2604Checklist": [],
-      "clusterKey": "PRE-CVE:42c8eb81e2b6",
-      "cwes": [],
-      "deltaFingerprint": "af5bdcbfd77087c5",
-      "detectionRules": [],
-      "epssBucket": "none",
-      "epssDelta": 0.0,
-      "epssScore": 0.0,
-      "forensicTriage": false,
-      "hasPublicPoc": false,
-      "headline": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "iaLinks": [],
-      "inCisaKev": false,
-      "inEuvdKev": false,
-      "inKev": false,
-      "inVulncheckKev": false,
-      "isStackRelevant": false,
-      "kevDateAdded": null,
-      "kevDueDate": null,
-      "kevRequiredAction": "",
-      "knownRansomware": "Unknown",
-      "links": [
-        "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
-      ],
-      "matchedTags": [],
-      "primaryCve": null,
-      "priorityScore": 0,
-      "priorityTier": "READING_BRIEF",
-      "publishedAt": "Mon, 28 Dec 2026 11:16:55 +0530",
-      "reasonBadges": [],
-      "relatedCves": [],
-      "reopenReasons": [],
-      "sources": [
-        "The Hacker News"
-      ],
-      "ssvc": {
-        "automatable": "unknown",
-        "exploitation": "unknown",
-        "technicalImpact": "unknown"
-      },
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "4e51a59aecd4",
@@ -5730,7 +5722,53 @@
         "technicalImpact": "unknown"
       },
       "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[ 1 ]. The cutoff was first announced for January 2, then postponed by one week to give users (and sysadmins) more time to prepare, due to the Christmas break that started in Belgium. Many articles still mention the old date. On a laptop, changing the DNS server takes ten seconds. On a thermostat, it may be impossible. I live in Belgium, so I had a l",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
+    },
+    {
+      "advisoryRevision": "0e37653246ef",
+      "alertLane": "READING",
+      "bod2604Checklist": [],
+      "clusterKey": "PRE-CVE:4c8986d71af2",
+      "cwes": [],
+      "deltaFingerprint": "164296099cddeebe",
+      "detectionRules": [],
+      "epssBucket": "none",
+      "epssDelta": 0.0,
+      "epssScore": 0.0,
+      "forensicTriage": false,
+      "hasPublicPoc": false,
+      "headline": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "iaLinks": [],
+      "inCisaKev": false,
+      "inEuvdKev": false,
+      "inKev": false,
+      "inVulncheckKev": false,
+      "isStackRelevant": false,
+      "kevDateAdded": null,
+      "kevDueDate": null,
+      "kevRequiredAction": "",
+      "knownRansomware": "Unknown",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+      ],
+      "matchedTags": [],
+      "primaryCve": null,
+      "priorityScore": 0,
+      "priorityTier": "READING_BRIEF",
+      "publishedAt": "Wed, 30 Dec 2026 10:26:18 -0500",
+      "reasonBadges": [],
+      "relatedCves": [],
+      "reopenReasons": [],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "ssvc": {
+        "automatable": "unknown",
+        "exploitation": "unknown",
+        "technicalImpact": "unknown"
+      },
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "efaa3b007bcd",
@@ -5776,7 +5814,53 @@
         "technicalImpact": "unknown"
       },
       "summary": "Wireshark has a new, nifty feature: distribution statistics.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
+    },
+    {
+      "advisoryRevision": "ef3cd8bdbfe1",
+      "alertLane": "READING",
+      "bod2604Checklist": [],
+      "clusterKey": "PRE-CVE:52da0a054564",
+      "cwes": [],
+      "deltaFingerprint": "79c05da121a4840e",
+      "detectionRules": [],
+      "epssBucket": "none",
+      "epssDelta": 0.0,
+      "epssScore": 0.0,
+      "forensicTriage": false,
+      "hasPublicPoc": false,
+      "headline": "Webinar: Why protecting passwords is no longer enough",
+      "iaLinks": [],
+      "inCisaKev": false,
+      "inEuvdKev": false,
+      "inKev": false,
+      "inVulncheckKev": false,
+      "isStackRelevant": false,
+      "kevDateAdded": null,
+      "kevDueDate": null,
+      "kevRequiredAction": "",
+      "knownRansomware": "Unknown",
+      "links": [
+        "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
+      ],
+      "matchedTags": [],
+      "primaryCve": null,
+      "priorityScore": 0,
+      "priorityTier": "READING_BRIEF",
+      "publishedAt": "Wed, 30 Dec 2026 08:10:18 -0500",
+      "reasonBadges": [],
+      "relatedCves": [],
+      "reopenReasons": [],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "ssvc": {
+        "automatable": "unknown",
+        "exploitation": "unknown",
+        "technicalImpact": "unknown"
+      },
+      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "b7ed6a68b001",
@@ -5822,7 +5906,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Building X Access for Android/iOS are affected: Building X Access for Android vers:intdot/ Building X Access for iOS vers:intdot/ CVSS Vendor Equipment v3 6.5 Siemens Building X Acce",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "faa224dbd9da",
@@ -5868,7 +5952,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "d6ad4dc5b204",
@@ -5914,7 +5998,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Editor\u2019s note: The analysis is authored by Moises Cerqueira, malware researcher & threat hunter. You can find Moises on LinkedIn and X. Fake tax documents are being used to target organizations across LATAM, delivering a custom HVNC backdoor built for stealthy, persistent access. Once installed, the malware can give attackers hidden remote control, steal browser [\u2026] The post HVNC Backdoor Targets LATAM Organizations with Fake Tax and DocuSign Lures appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "c878e7a2d082",
@@ -5960,7 +6044,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Editor\u2019s note: This work is a collaboration between Mauro Eldritch from BCA LTD (follow Mauro on X), a company dedicated to threat intelligence and hunting, Heiner Garc\u00eda from NorthScan (follow Heiner on X), a threat intelligence initiative uncovering North Korean IT worker infiltration, and ANY.RUN, the leading company in malware analysis and threat intelligence. The [\u2026] The post Smile, You\u2019re on Camera. Part 2: Hiring Lazarus APT\u2019s IT Workers in a Fake DeFi Startup appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "ac1d407f5a56",
@@ -6006,7 +6090,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Wireshark has a new feature: process metadata capture.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "32b78b4fc68d",
@@ -6052,7 +6136,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "a01461003876",
@@ -6098,53 +6182,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
-    },
-    {
-      "advisoryRevision": "d44cc1247db5",
-      "alertLane": "READING",
-      "bod2604Checklist": [],
-      "clusterKey": "PRE-CVE:7aaf61a3ca33",
-      "cwes": [],
-      "deltaFingerprint": "80e40e6ab1253c24",
-      "detectionRules": [],
-      "epssBucket": "none",
-      "epssDelta": 0.0,
-      "epssScore": 0.0,
-      "forensicTriage": false,
-      "hasPublicPoc": false,
-      "headline": "Japan suspends some online services after My Number Portal breach",
-      "iaLinks": [],
-      "inCisaKev": false,
-      "inEuvdKev": false,
-      "inKev": false,
-      "inVulncheckKev": false,
-      "isStackRelevant": false,
-      "kevDateAdded": null,
-      "kevDueDate": null,
-      "kevRequiredAction": "",
-      "knownRansomware": "Unknown",
-      "links": [
-        "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
-      ],
-      "matchedTags": [],
-      "primaryCve": null,
-      "priorityScore": 0,
-      "priorityTier": "READING_BRIEF",
-      "publishedAt": "Mon, 28 Dec 2026 17:51:08 -0500",
-      "reasonBadges": [],
-      "relatedCves": [],
-      "reopenReasons": [],
-      "sources": [
-        "BleepingComputer"
-      ],
-      "ssvc": {
-        "automatable": "unknown",
-        "exploitation": "unknown",
-        "technicalImpact": "unknown"
-      },
-      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "7d641d80a110",
@@ -6190,7 +6228,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "9ada446074e6",
@@ -6236,7 +6274,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "15f0713e33e8",
@@ -6282,7 +6320,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 2.7.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "ef6ae0f9087e",
@@ -6328,7 +6366,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "517c4fbc7fec",
@@ -6374,53 +6412,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "European businesses, particularly in the UK and Italy, face malware campaigns that exploit routine business correspondence. A recent Formbook (now also known as XLoader) campaign uses localized order and procurement lures to deliver an information stealer. Manufacturing and technology companies are especially exposed because employees regularly handle purchase orders, supplier documents, and payment requests. A [\u2026] The post Formbook Targets European Manufacturing and Technology Businesses with Localized Order Lures appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
-    },
-    {
-      "advisoryRevision": "a6f714cca66d",
-      "alertLane": "READING",
-      "bod2604Checklist": [],
-      "clusterKey": "PRE-CVE:8d46247143f1",
-      "cwes": [],
-      "deltaFingerprint": "8b149ab71b99317b",
-      "detectionRules": [],
-      "epssBucket": "none",
-      "epssDelta": 0.0,
-      "epssScore": 0.0,
-      "forensicTriage": false,
-      "hasPublicPoc": false,
-      "headline": "Mistral AI discloses breach, asks users to rotate credentials",
-      "iaLinks": [],
-      "inCisaKev": false,
-      "inEuvdKev": false,
-      "inKev": false,
-      "inVulncheckKev": false,
-      "isStackRelevant": false,
-      "kevDateAdded": null,
-      "kevDueDate": null,
-      "kevRequiredAction": "",
-      "knownRansomware": "Unknown",
-      "links": [
-        "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
-      ],
-      "matchedTags": [],
-      "primaryCve": null,
-      "priorityScore": 0,
-      "priorityTier": "READING_BRIEF",
-      "publishedAt": "Mon, 28 Dec 2026 10:45:22 -0500",
-      "reasonBadges": [],
-      "relatedCves": [],
-      "reopenReasons": [],
-      "sources": [
-        "BleepingComputer"
-      ],
-      "ssvc": {
-        "automatable": "unknown",
-        "exploitation": "unknown",
-        "technicalImpact": "unknown"
-      },
-      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "03d1f2d0bddd",
@@ -6466,7 +6458,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "06ed6d4d05cb",
@@ -6512,7 +6504,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "b347b5db69fa",
@@ -6558,7 +6550,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "090126af03bb",
@@ -6604,7 +6596,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "b12915571cac",
@@ -6650,7 +6642,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "f235a61e7ca0",
@@ -6696,22 +6688,22 @@
         "technicalImpact": "unknown"
       },
       "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
-      "advisoryRevision": "68732a3d7934",
+      "advisoryRevision": "3cf0bfa9e7f8",
       "alertLane": "READING",
       "bod2604Checklist": [],
-      "clusterKey": "PRE-CVE:98fd021da64c",
+      "clusterKey": "PRE-CVE:9f40a321ca3c",
       "cwes": [],
-      "deltaFingerprint": "5c0c89bbfca7b9c9",
+      "deltaFingerprint": "9efdd275b7287deb",
       "detectionRules": [],
       "epssBucket": "none",
       "epssDelta": 0.0,
       "epssScore": 0.0,
       "forensicTriage": false,
       "hasPublicPoc": false,
-      "headline": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "headline": "Apache Software Foundation discloses breach, resets credentials",
       "iaLinks": [],
       "inCisaKev": false,
       "inEuvdKev": false,
@@ -6723,59 +6715,13 @@
       "kevRequiredAction": "",
       "knownRansomware": "Unknown",
       "links": [
-        "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+        "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
       ],
       "matchedTags": [],
       "primaryCve": null,
       "priorityScore": 0,
       "priorityTier": "READING_BRIEF",
-      "publishedAt": "Mon, 28 Dec 2026 21:17:05 +0530",
-      "reasonBadges": [],
-      "relatedCves": [],
-      "reopenReasons": [],
-      "sources": [
-        "The Hacker News"
-      ],
-      "ssvc": {
-        "automatable": "unknown",
-        "exploitation": "unknown",
-        "technicalImpact": "unknown"
-      },
-      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
-    },
-    {
-      "advisoryRevision": "38c2c0cc41ba",
-      "alertLane": "READING",
-      "bod2604Checklist": [],
-      "clusterKey": "PRE-CVE:9f0531ebe346",
-      "cwes": [],
-      "deltaFingerprint": "308b61a0b32ed90c",
-      "detectionRules": [],
-      "epssBucket": "none",
-      "epssDelta": 0.0,
-      "epssScore": 0.0,
-      "forensicTriage": false,
-      "hasPublicPoc": false,
-      "headline": "Anthropic removes Claude app system scanner after privacy backlash",
-      "iaLinks": [],
-      "inCisaKev": false,
-      "inEuvdKev": false,
-      "inKev": false,
-      "inVulncheckKev": false,
-      "isStackRelevant": false,
-      "kevDateAdded": null,
-      "kevDueDate": null,
-      "kevRequiredAction": "",
-      "knownRansomware": "Unknown",
-      "links": [
-        "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
-      ],
-      "matchedTags": [],
-      "primaryCve": null,
-      "priorityScore": 0,
-      "priorityTier": "READING_BRIEF",
-      "publishedAt": "Mon, 28 Dec 2026 10:23:54 -0500",
+      "publishedAt": "Wed, 30 Dec 2026 08:58:29 -0500",
       "reasonBadges": [],
       "relatedCves": [],
       "reopenReasons": [],
@@ -6787,8 +6733,8 @@
         "exploitation": "unknown",
         "technicalImpact": "unknown"
       },
-      "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "925eddd9da44",
@@ -6834,7 +6780,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "9f0fa3ff1999",
@@ -6880,7 +6826,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: China",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "468fae3d1ad2",
@@ -6926,7 +6872,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "c67085795411",
@@ -6972,7 +6918,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "1ad962847122",
@@ -7018,7 +6964,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "afabcc9895ab",
@@ -7064,7 +7010,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7-1500 are",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "a3efcea303e0",
@@ -7110,7 +7056,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "6f805b0b0dcc",
@@ -7156,7 +7102,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "beeb6ba1eca7",
@@ -7202,7 +7148,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B| CVSS Vendor Equipment v3 9.8 DPS Telecom NetGuardian832-G5 12 Vulnerabilities Stack-based Buffer Overflow, Plaintext Storage of a Password, Authentication Bypass by Spoofing, Out-of-bounds Write, Missing Authentication for Critical Function, Integer Overflow or Wraparound, Cleartext Transmission of Sensitive Information, Out-of-bounds Read, Use of a Broken or Risky Cryptogr",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "09b264a9c74f",
@@ -7248,7 +7194,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "9ab9a3d8344b",
@@ -7294,7 +7240,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 Vulnerabilities Use of Hard-coded Credentials, Hidden Functionality Background Critical Infrastructure Sectors: Communications, Information Technology Countries/Areas Deployed: Worldwide Company Headquar",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "77b3b90df3b5",
@@ -7340,7 +7286,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Editor\u2019s note: This research was conducted by Himanshu Anand, an independent cybersecurity researcher (follow Himanshu on X). During Cybersecurity Awareness Month, ransomware remains one of the clearest examples of how a cyber incident can become a business continuity issue. IronChain shows why. It puts business-critical data at risk of permanent loss and can bring operations [\u2026] The post IronChain Ransomware Threatens Businesses with Permanent Data Loss and Costly Downtime appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "e11a14d12121",
@@ -7386,7 +7332,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "ANY.RUN researchers tracked fake AI tool campaigns that impersonate Claude, ChatGPT, GitHub Copilot, Gemini, and other AI brands to plant infostealers, take over browser sessions, and phish business accounts. Between April 15 and October 5, 2026, 1,258 public sandbox analyses were tied to these campaigns, and the USA was the second-largest source of submissions after [\u2026] The post Fake AI Tools Put US Companies at Risk: Inside Counterfeit Claude, ChatGPT, and Copilot appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "9a2406b5c624",
@@ -7432,7 +7378,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "53fb8077a9aa",
@@ -7478,7 +7424,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "4dad39a7f159",
@@ -7524,7 +7470,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "b9fcc81c4f00",
@@ -7570,7 +7516,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "ebed26565cfa",
@@ -7616,7 +7562,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "9e8738d3ae00",
@@ -7662,7 +7608,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "34f1b74b4b45",
@@ -7708,7 +7654,53 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1 Vulnerability Improper Link Resolution Before File Access ('Link Following') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing, Information Technology Countries/Areas Deployed: Worldwid",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
+    },
+    {
+      "advisoryRevision": "c27be58a597d",
+      "alertLane": "READING",
+      "bod2604Checklist": [],
+      "clusterKey": "PRE-CVE:e0a5560b8860",
+      "cwes": [],
+      "deltaFingerprint": "a3879af04dd7ed17",
+      "detectionRules": [],
+      "epssBucket": "none",
+      "epssDelta": 0.0,
+      "epssScore": 0.0,
+      "forensicTriage": false,
+      "hasPublicPoc": false,
+      "headline": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "iaLinks": [],
+      "inCisaKev": false,
+      "inEuvdKev": false,
+      "inKev": false,
+      "inVulncheckKev": false,
+      "isStackRelevant": false,
+      "kevDateAdded": null,
+      "kevDueDate": null,
+      "kevRequiredAction": "",
+      "knownRansomware": "Unknown",
+      "links": [
+        "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+      ],
+      "matchedTags": [],
+      "primaryCve": null,
+      "priorityScore": 0,
+      "priorityTier": "READING_BRIEF",
+      "publishedAt": "Wed, 30 Dec 2026 07:51:52 -0500",
+      "reasonBadges": [],
+      "relatedCves": [],
+      "reopenReasons": [],
+      "sources": [
+        "BleepingComputer"
+      ],
+      "ssvc": {
+        "automatable": "unknown",
+        "exploitation": "unknown",
+        "technicalImpact": "unknown"
+      },
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "4e6a7bfa7963",
@@ -7754,7 +7746,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     },
     {
       "advisoryRevision": "a7518e56036b",
@@ -7800,11 +7792,57 @@
         "technicalImpact": "unknown"
       },
       "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-      "updatedAt": "2026-12-30T08:26:23.309915+00:00"
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
+    },
+    {
+      "advisoryRevision": "c346e8c863a6",
+      "alertLane": "READING",
+      "bod2604Checklist": [],
+      "clusterKey": "PRE-CVE:f6081b137b98",
+      "cwes": [],
+      "deltaFingerprint": "fba05e17943d82a3",
+      "detectionRules": [],
+      "epssBucket": "none",
+      "epssDelta": 0.0,
+      "epssScore": 0.0,
+      "forensicTriage": false,
+      "hasPublicPoc": false,
+      "headline": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "iaLinks": [],
+      "inCisaKev": false,
+      "inEuvdKev": false,
+      "inKev": false,
+      "inVulncheckKev": false,
+      "isStackRelevant": false,
+      "kevDateAdded": null,
+      "kevDueDate": null,
+      "kevRequiredAction": "",
+      "knownRansomware": "Unknown",
+      "links": [
+        "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+      ],
+      "matchedTags": [],
+      "primaryCve": null,
+      "priorityScore": 0,
+      "priorityTier": "READING_BRIEF",
+      "publishedAt": "Wed, 30 Dec 2026 17:12:48 +0530",
+      "reasonBadges": [],
+      "relatedCves": [],
+      "reopenReasons": [],
+      "sources": [
+        "The Hacker News"
+      ],
+      "ssvc": {
+        "automatable": "unknown",
+        "exploitation": "unknown",
+        "technicalImpact": "unknown"
+      },
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+      "updatedAt": "2026-12-30T16:26:40.516910+00:00"
     }
   ],
   "digestFormat": "v3",
-  "generatedAt": "2026-12-30T08:26:23.309915+00:00",
+  "generatedAt": "2026-12-30T16:26:40.516910+00:00",
   "recentIocs": [],
   "schemaVersion": 2,
   "sourcesStatus": {
@@ -7814,18 +7852,18 @@
       "status": "ok"
     },
     "cisa_ssvc": {
-      "cachedCount": 33,
+      "cachedCount": 34,
       "errors": 0,
-      "fetchedThisRun": 0,
+      "fetchedThisRun": 1,
       "status": "ok"
     },
     "epss": {
-      "count": 86,
+      "count": 88,
       "failedChunks": 0,
       "status": "ok"
     },
     "euvd_kev": {
-      "count": 1911,
+      "count": 1912,
       "status": "ok"
     },
     "feeds": {
@@ -7889,9 +7927,9 @@
   },
   "stats": {
     "filteredNoiseCount": 120,
-    "flashAlertCount": 17,
-    "forensicTriageCount": 17,
-    "kevCount": 17,
+    "flashAlertCount": 18,
+    "forensicTriageCount": 18,
+    "kevCount": 18,
     "sigmaMatchedCount": 0,
     "stackRelevantCount": 30,
     "totalClusters": 150

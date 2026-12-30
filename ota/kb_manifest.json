@@ -5,8 +5,8 @@
   "intelDigest": {
     "path": "ota/intel_digest.json",
     "sigPath": "ota/intel_digest.json.sig",
-    "sha256": "370207db577fb515dfe2a3af11e624b494ffb4b1ca088fd130690adb33f2566b",
-    "generatedAt": "2026-12-30T08:26:23.309915+00:00",
+    "sha256": "1cb40526dc211060a35a4804273dc074cab29cc5372b6e92a67983436f249cd9",
+    "generatedAt": "2026-12-30T16:26:40.516910+00:00",
     "clusterCount": 150,
     "digestFormat": "v3"
   }
