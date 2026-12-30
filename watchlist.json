@@ -1,0 +1,28 @@
+{
+  "stackRules": [
+    { "tag": "Windows / IIS", "weight": 25, "pattern": "\\b(windows server|windows 1[01]|\\biis\\b|http\\.sys|w3wp|msrc|kb5\\d{6})\\b" },
+    { "tag": ".NET / ASP.NET", "weight": 25, "pattern": "\\b(\\.net framework|asp\\.net|machinekey|viewstate)\\b" },
+    { "tag": "M365 / Entra", "weight": 25, "pattern": "\\b(microsoft 365|entra id|active directory|intune|purview|exchange|sharepoint|azure|api management)\\b" },
+    { "tag": "Infra / Remote", "weight": 22, "pattern": "\\b(hyper-v|\\brdp\\b|\\bvpn\\b|powershell)\\b" },
+    { "tag": "RMM / PSA", "weight": 25, "pattern": "\\b(n-able|screenconnect|connectwise|halopsa|\\brmm\\b)\\b" },
+    { "tag": "EDR / Endpoint", "weight": 22, "pattern": "\\b(sentinelone|crowdstrike|falcon|defender for endpoint|bitdefender)\\b" },
+    { "tag": "Perimeter", "weight": 18, "pattern": "\\b(fortinet|fortigate|fortios|fortimanager|fortianalyzer|palo alto|pan-os|cisco|secure email)\\b" }
+  ],
+  "feeds": [
+    { "name": "MSRC", "url": "https://api.msrc.microsoft.com/update-guide/rss" },
+    { "name": "CISA Alerts", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml" },
+    { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/" },
+    { "name": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews" },
+    { "name": "SANS ISC", "url": "https://isc.sans.edu/rssfeed_full.xml" },
+    { "name": "Krebs on Security", "url": "https://krebsonsecurity.com/feed/" },
+    { "name": "Zero Day Initiative", "url": "https://www.zerodayinitiative.com/rss/published/" },
+    { "name": "ANY.RUN Malware", "url": "https://any.run/cybersecurity-blog/category/malware-analysis/feed/" }
+  ],
+  "flashAlertRules": {
+    "onNewCisaKev": true,
+    "onForensicTriage": true,
+    "onSsvcActive": true,
+    "onSsvcAutoTotal": true,
+    "onEpssUpwardCrossing": [0.10, 0.50]
+  }
+}
