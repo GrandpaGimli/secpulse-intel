@@ -1,6 +1,6 @@
 PyNaCl==1.6.2
 PyYAML>=6.0
 pysigma>=1.0.0
-pysigma-backend-crowdstrike==4.0.0
-pysigma-backend-kusto>=0.3
-pysigma-backend-sentinelone-pq==0.1.6
+pysigma-backend-crowdstrike
+pysigma-backend-kusto
+pysigma-backend-sentinelone-pq
