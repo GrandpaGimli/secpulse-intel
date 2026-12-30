@@ -710,7 +710,7 @@ private fun List<BodChecklistStep>.stepsToJsonString(): String {
     return arr.toString()
 }
 
-private fun IntelCluster.toEntity() = IntelClusterEntity(
+internal fun IntelCluster.toEntity() = IntelClusterEntity(
     clusterKey = clusterKey,
     primaryCve = primaryCve,
     relatedCvesJson = relatedCves.toJsonString(),
@@ -789,7 +789,7 @@ private fun IntelClusterEntity.toDomain() = IntelCluster(
     publishedAt = publishedAt,
 )
 
-private fun ThreatIoc.toEntity(): DigestIocEntity {
+internal fun ThreatIoc.toEntity(): DigestIocEntity {
     val key = MessageDigest.getInstance("SHA-256")
         .digest("$source|$ioc".toByteArray(Charsets.UTF_8))
         .joinToString("") { "%02x".format(it) }

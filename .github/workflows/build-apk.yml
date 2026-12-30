@@ -5,6 +5,12 @@ on:
     branches: [ main ]
     tags:
       - 'v*'
+    paths-ignore:
+      - 'ota/**'
+      - 'scripts/**'
+      - 'watchlist.json'
+      - '.github/workflows/update-intel.yml'
+      - '**/*.md'
   pull_request:
     branches: [ main ]
   workflow_dispatch:

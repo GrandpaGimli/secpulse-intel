@@ -133,7 +133,8 @@ private fun SecPulseRoot(
     val coordinator = remember {
         CriticalWatchCoordinator(
             poller = GitIntelPoller(),
-            triageStore = TriageStateStore(context.applicationContext)
+            triageStore = TriageStateStore(context.applicationContext),
+            database = com.grandpagimli.secpulse.data.db.SecPulseDatabase.get(context.applicationContext)
         )
     }
 
@@ -272,17 +273,22 @@ private fun SecPulseRoot(
     }
 
     if (showLookupSheet) {
-        ArtifactLookupSheet(
+        com.grandpagimli.secpulse.ui.digest.ArtifactLookupSheetV3(
             coordinator = coordinator,
             digest = digest,
+            onUpdateNotes = { cluster, notes -> coordinator.updateNotes(cluster, notes) },
             onDismiss = { showLookupSheet = false }
         )
     }
 
     if (showGitDigestSheet && digest != null) {
-        GitDigestTriageSheet(
+        com.grandpagimli.secpulse.ui.digest.GitDigestTriageSheetV3(
             digest = digest!!,
+            isSyncing = isSyncing,
+            lastError = gitError,
+            onPollNow = { coordinator.pollNow() },
             onUpdateStatus = { cluster, newStatus -> coordinator.updateTriage(cluster, newStatus) },
+            onUpdateNotes = { cluster, notes -> coordinator.updateNotes(cluster, notes) },
             onDismiss = { showGitDigestSheet = false }
         )
     }

@@ -20,8 +20,14 @@ import androidx.work.WorkerParameters
 import com.grandpagimli.secpulse.MainActivity
 import com.grandpagimli.secpulse.R
 import com.grandpagimli.secpulse.data.db.ArticleEntity
+import com.grandpagimli.secpulse.data.db.SecPulseDatabase
 import com.grandpagimli.secpulse.data.repository.ThreatIntelRepository
 import com.grandpagimli.secpulse.domain.ExploitMaturity
+import com.grandpagimli.secpulse.intel.GitIntelPoller
+import com.grandpagimli.secpulse.intel.IntelCluster
+import com.grandpagimli.secpulse.intel.TriageStateStore
+import com.grandpagimli.secpulse.intel.TriageStatus
+import com.grandpagimli.secpulse.intel.toEntity
 import java.util.concurrent.TimeUnit
 
 object Notifications {
@@ -32,7 +38,7 @@ object Notifications {
         val nm = context.getSystemService(NotificationManager::class.java)
         nm.createNotificationChannel(
             NotificationChannel(CHANNEL_CRITICAL, "Critical intel", NotificationManager.IMPORTANCE_HIGH).apply {
-                description = "Actively exploited or public-PoC items matching your watchlist"
+                description = "Actively exploited, BOD 26-04 forensic triage, or Flash-tier items"
                 enableVibration(true)
             },
         )
@@ -63,14 +69,83 @@ class IntelSyncWorker(appContext: Context, params: WorkerParameters) : Coroutine
 
     override suspend fun doWork(): Result {
         val repo = ThreatIntelRepository(applicationContext)
-        return try {
+        val rssResult = runCatching {
             repo.seedKbIfNeeded()
             val result = repo.sync()
             notifyNew(repo, result.newArticles)
-            Result.success()
-        } catch (e: Exception) {
-            if (runAttemptCount < 3) Result.retry() else Result.failure()
         }
+        val digestResult = syncV3Digest()
+        return if (rssResult.isSuccess || digestResult.isSuccess) {
+            Result.success()
+        } else if (runAttemptCount < 3) {
+            Result.retry()
+        } else {
+            Result.failure()
+        }
+    }
+
+    private suspend fun syncV3Digest(): kotlin.Result<Unit> = runCatching {
+        val raw = GitIntelPoller().pollGitNow().getOrThrow()
+        val db = SecPulseDatabase.get(applicationContext)
+        db.dao().replaceDigestSnapshot(
+            clusters = raw.clusters.map { it.toEntity() },
+            iocs = raw.recentIocs.map { it.toEntity() },
+        )
+
+        val triageStore = TriageStateStore(applicationContext)
+        triageStore.ensureHydrated()
+        val hydrated = raw.clusters.map { triageStore.applyState(it) }
+
+        val sp = applicationContext.getSharedPreferences(NOTIF_PREFS, Context.MODE_PRIVATE)
+        val flashItems = hydrated.filter { it.alertLane == "FLASH" && it.triageStatus.isActive() }
+        if (!sp.getBoolean(KEY_SEEDED, false)) {
+            val ed = sp.edit().putBoolean(KEY_SEEDED, true)
+            flashItems.forEach { ed.putString(it.clusterKey, it.deltaFingerprint) }
+            ed.apply()
+            return@runCatching
+        }
+
+        if (!Notifications.canPost(applicationContext)) return@runCatching
+        val nm = NotificationManagerCompat.from(applicationContext)
+        val pending = flashItems.filter { sp.getString(it.clusterKey, null) != it.deltaFingerprint }
+        val ed = sp.edit()
+        pending.take(5).forEach { c ->
+            val notifId = (c.clusterKey.hashCode() and 0x7fffffff) % 100_000 + 2000
+            val titlePrefix = if (c.forensicTriage) "BOD 26-04" else c.priorityTier.replace('_', ' ')
+            val n = NotificationCompat.Builder(applicationContext, Notifications.CHANNEL_CRITICAL)
+                .setSmallIcon(R.drawable.ic_stat_shield)
+                .setContentTitle("$titlePrefix · ${c.clusterKey}")
+                .setContentText(c.headline)
+                .setStyle(NotificationCompat.BigTextStyle().bigText(c.headline))
+                .setPriority(NotificationCompat.PRIORITY_HIGH)
+                .setAutoCancel(true)
+                .setContentIntent(openApp(notifId))
+                .addAction(0, "Investigating", triageActionIntent(c, TriageStatus.INVESTIGATING, notifId))
+                .addAction(0, "Mitigated", triageActionIntent(c, TriageStatus.MITIGATED, notifId))
+                .addAction(0, "Patched", triageActionIntent(c, TriageStatus.PATCHED, notifId))
+                .build()
+            runCatching { nm.notify(notifId, n) }
+            ed.putString(c.clusterKey, c.deltaFingerprint)
+        }
+        pending.drop(5).forEach { c -> ed.putString(c.clusterKey, c.deltaFingerprint) }
+        ed.apply()
+    }
+
+    private fun triageActionIntent(cluster: IntelCluster, status: TriageStatus, notifId: Int): PendingIntent {
+        val intent = Intent(applicationContext, TriageActionReceiver::class.java).apply {
+            action = TriageActionReceiver.ACTION_SET_TRIAGE
+            putExtra(TriageActionReceiver.EXTRA_CLUSTER_KEY, cluster.clusterKey)
+            putExtra(TriageActionReceiver.EXTRA_STATUS, status.name)
+            putExtra(TriageActionReceiver.EXTRA_DELTA_FP, cluster.deltaFingerprint)
+            putExtra(TriageActionReceiver.EXTRA_ADVISORY_REV, cluster.advisoryRevision)
+            putExtra(TriageActionReceiver.EXTRA_NOTIFICATION_ID, notifId)
+        }
+        return PendingIntent.getBroadcast(
+            applicationContext,
+            notifId * 10 + status.ordinal,
+            intent,
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+        )
     }
 
     private suspend fun notifyNew(repo: ThreatIntelRepository, fresh: List<ArticleEntity>) {
@@ -122,5 +197,7 @@ class IntelSyncWorker(appContext: Context, params: WorkerParameters) : Coroutine
 
     companion object {
         private const val GENERAL_ID = 1001
+        private const val NOTIF_PREFS = "secpulse_v3_notif_state"
+        private const val KEY_SEEDED = "__v3_seeded__"
     }
 }
