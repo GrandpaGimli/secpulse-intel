@@ -89,7 +89,7 @@
         "technicalImpact": "total"
       },
       "summary": "Did your team patch NemesIIS (CVE-2026-142748)? Attackers may still have access to your Microsoft IIS servers. Microsoft patched the critical ASP.NET flaw on December 8, 2026. But attackers who got in earlier may have left a backdoor behind. After reviewing 100 Sandbox analyses, ANY.RUN researchers identified EtherSnake, uncovered evidence of a possible connection to EtherRAT, [\u2026] The post NemesIIS Attacks: EtherSnake Backdoor Can Survive Patching on Microsoft IIS Servers appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "c41a14e98803",
@@ -181,7 +181,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforce",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "659e005a4616",
@@ -275,7 +275,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vCenter OS Command Injection Vulnerability CVE-2026-160616 PaperCut NG/MF Insufficient Granularity of",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "7534ede296ac",
@@ -319,7 +319,7 @@
       "deltaFingerprint": "bfd2ef1f2ffd16e0",
       "detectionRules": [],
       "epssBucket": "elevated_10",
-      "epssDelta": 0.0154,
+      "epssDelta": 0.0,
       "epssScore": 0.10898,
       "forensicTriage": true,
       "hasPublicPoc": false,
@@ -364,7 +364,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational D",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "c08b40b5f075",
@@ -456,7 +456,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability CVE-2024-25608 Liferay Portal and DXP Open Redirect Vulnerability CVE-2024-37152 Argo Project Argo CD Imprope",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "320e0d75d974",
@@ -545,7 +545,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose sig",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "3f5af4e3571f",
@@ -633,7 +633,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Ris",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "fc869e1e5c3e",
@@ -719,7 +719,7 @@
         "technicalImpact": "total"
       },
       "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "5dd61f421c1d",
@@ -806,7 +806,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agenc",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "50a08575f4b9",
@@ -892,7 +892,7 @@
         "technicalImpact": "total"
       },
       "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "1cc484b40c9d",
@@ -978,7 +978,7 @@
         "technicalImpact": "total"
       },
       "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "4227dc017bfb",
@@ -1065,7 +1065,7 @@
         "technicalImpact": "total"
       },
       "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "7cca57d9ff0b",
@@ -1151,7 +1151,7 @@
         "technicalImpact": "total"
       },
       "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "b60fbc90c375",
@@ -1237,7 +1237,7 @@
         "technicalImpact": "total"
       },
       "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "f9c832b6ff72",
@@ -1328,7 +1328,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "4667d2dfdfe6",
@@ -1413,7 +1413,7 @@
         "technicalImpact": "partial"
       },
       "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "b4decc69831a",
@@ -1504,7 +1504,7 @@
         "technicalImpact": "total"
       },
       "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-152070 Acronis Backup Improper Authorization Vulnerability CVE-2026-152079 Acronis Ba",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "35f52c2f5ff5",
@@ -1589,7 +1589,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "165bf8c5d27e",
@@ -1674,7 +1674,7 @@
         "technicalImpact": "total"
       },
       "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "66425f47f6de",
@@ -1760,7 +1760,7 @@
         "technicalImpact": "partial"
       },
       "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "5e00b39ca2a9",
@@ -1846,7 +1846,7 @@
         "technicalImpact": "total"
       },
       "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "783da419fc54",
@@ -1897,7 +1897,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "aba8600540bb",
@@ -1981,7 +1981,7 @@
         "technicalImpact": "partial"
       },
       "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "138f74b18c90",
@@ -2065,7 +2065,7 @@
         "technicalImpact": "partial"
       },
       "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "7bb0848ae5b4",
@@ -2115,7 +2115,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "b4dbadf35713",
@@ -2165,7 +2165,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "As ANY.RUN analysis shows, a campaign that initially appears to target Canadians with fake Canada Revenue Agency (CRA) T4 tax documents is actually part of a much broader remote-access campaign spanning 46 countries, with 45% of observed activity associated with the United States. The attackers impersonate trusted organizations and document types to trick victims into [\u2026] The post A Single Canadian Tax Lure Spread into a 46-Country, US-First RMM Campaign appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "790598e2d484",
@@ -2215,7 +2215,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Mirage2FA is an active phishing-as-a-service toolkit built to steal Microsoft 365 credentials and authenticated sessions through Adversary-in-the-Middle (AiTM) attacks. ANY.RUN research shows that 63.7% of identified victims are in the US, with Technologies, Manufacturing, and Education among the most targeted industries. The operation has generated thousands of compromise events between 2024 and 2026, including stolen [\u2026] The post Mirage2FA Hijacks Companies\u2019 Microsoft 365 Sessions, with Over 4K Victims in the US appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "a595161d008d",
@@ -2265,7 +2265,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "8a4dda9b0c46",
@@ -2315,7 +2315,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Kali365 is targeting US organizations with device code phishing attacks that abuse legitimate Microsoft authentication. Instead of directing victims to a fake login form, the phishkit sends them to a real Microsoft page, where they authorize access using an attacker-controlled device code. This makes the attack harder for analysts to spot and more dangerous for the business. By obtaining OAuth access and refresh tokens, attackers may gain continued access to Microsoft 365 [\u2026] The post Kali365 Targets US Organizations with Data Theft via Device Code Phishing appeared first on ANY.RUN's Cybersec",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "afa29e695e49",
@@ -2365,7 +2365,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "747723dc2825",
@@ -2415,7 +2415,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "ANY.RUN researchers investigated CSuite, a phishing and remote-access operation that combines credential theft, Microsoft 365 session hijacking, and the abuse of legitimate management tools. The campaign showed a strong US focus, with 51% of sessions from the United States. By blending trusted business services with legitimate remote-access software, CSuite can give attackers both account and [\u2026] The post CSuite Targets US and EU Organizations with Device-Code Phishing and Remote Access appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "7bafc9b73cb1",
@@ -2465,7 +2465,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "94ed568f0bef",
@@ -2517,7 +2517,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "18e2af823564",
@@ -2565,7 +2565,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "1c2e5a608e46",
@@ -2613,7 +2613,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "6c2b984f4d96",
@@ -2661,7 +2661,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "f1845d702b21",
@@ -2709,7 +2709,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "f76b2a3ee5d0",
@@ -2757,7 +2757,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "a611df88756c",
@@ -2805,7 +2805,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "b564c6e1fc69",
@@ -2853,7 +2853,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "629e323989ff",
@@ -2901,7 +2901,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "5b88ac7342ed",
@@ -2949,7 +2949,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "983bf143cde5",
@@ -2997,7 +2997,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "a1b3c36fa11c",
@@ -3045,7 +3045,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function Background Critical Infrastructure Sectors: Critical Manufacturing, Chemical Countries/Areas Deployed: Worldwide Company Headquarters Location: Australia Vulnerabilities CVE-2026-123793 An unauthenticated attacker can fully view and modify",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "fb0fbfc6302a",
@@ -3093,7 +3093,55 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without Limits or Throttling Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125131 Affected versions of DCMTK do not release previousl",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
+    },
+    {
+      "advisoryRevision": "61b91306f34e",
+      "alertLane": "READING",
+      "bod2604Checklist": [],
+      "clusterKey": "CVE-2026-132519",
+      "cwes": [],
+      "deltaFingerprint": "7f4ed54fb705d919",
+      "detectionRules": [],
+      "epssBucket": "low",
+      "epssDelta": 0.0,
+      "epssScore": 0.00834,
+      "forensicTriage": false,
+      "hasPublicPoc": false,
+      "headline": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "iaLinks": [],
+      "inCisaKev": false,
+      "inEuvdKev": false,
+      "inKev": false,
+      "inVulncheckKev": false,
+      "isStackRelevant": false,
+      "kevDateAdded": null,
+      "kevDueDate": null,
+      "kevRequiredAction": "",
+      "knownRansomware": "Unknown",
+      "links": [
+        "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+      ],
+      "matchedTags": [],
+      "primaryCve": "CVE-2026-132519",
+      "priorityScore": 0,
+      "priorityTier": "READING_BRIEF",
+      "publishedAt": "Sat, 02 Jan 2027 07:22:58 +0530",
+      "reasonBadges": [],
+      "relatedCves": [
+        "CVE-2026-132519"
+      ],
+      "reopenReasons": [],
+      "sources": [
+        "The Hacker News"
+      ],
+      "ssvc": {
+        "automatable": "unknown",
+        "exploitation": "unknown",
+        "technicalImpact": "unknown"
+      },
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "e944e9e1ac96",
@@ -3141,7 +3189,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "183b86c26eb6",
@@ -3189,7 +3237,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden Functionality Background Critical Infrastructure Sectors: Commercial Facilities, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-144285 The affected product contains ",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "b3cf4aac61e2",
@@ -3237,7 +3285,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Added FAQ information. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "cfdddb746724",
@@ -3285,7 +3333,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0| CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-146833 Ignition does not correctly enfor",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "c6d6be654438",
@@ -3333,7 +3381,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: India Vulnerabilities CVE-2026-147536 In all versions of Crebri ERP, an unauthenticated attacker can access the ",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "8d481e13f896",
@@ -3381,55 +3429,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All + CVE-2026-155310 A security issue exists within Oxfor",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
-    },
-    {
-      "advisoryRevision": "538b66e41097",
-      "alertLane": "READING",
-      "bod2604Checklist": [],
-      "clusterKey": "CVE-2026-157642",
-      "cwes": [],
-      "deltaFingerprint": "3cb57510e6b0bd54",
-      "detectionRules": [],
-      "epssBucket": "low",
-      "epssDelta": 0.0,
-      "epssScore": 0.00835,
-      "forensicTriage": false,
-      "hasPublicPoc": false,
-      "headline": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "iaLinks": [],
-      "inCisaKev": false,
-      "inEuvdKev": false,
-      "inKev": false,
-      "inVulncheckKev": false,
-      "isStackRelevant": false,
-      "kevDateAdded": null,
-      "kevDueDate": null,
-      "kevRequiredAction": "",
-      "knownRansomware": "Unknown",
-      "links": [
-        "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
-      ],
-      "matchedTags": [],
-      "primaryCve": "CVE-2026-157642",
-      "priorityScore": 0,
-      "priorityTier": "READING_BRIEF",
-      "publishedAt": "Tue, 29 Dec 2026 18:16:39 +0530",
-      "reasonBadges": [],
-      "relatedCves": [
-        "CVE-2026-157642"
-      ],
-      "reopenReasons": [],
-      "sources": [
-        "The Hacker News"
-      ],
-      "ssvc": {
-        "automatable": "unknown",
-        "exploitation": "unknown",
-        "technicalImpact": "unknown"
-      },
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "181986c56db5",
@@ -3477,7 +3477,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "4f46e6d67593",
@@ -3525,7 +3525,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "ca74db66cbde",
@@ -3573,7 +3573,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "77017e806651",
@@ -3621,7 +3621,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "58f77fab982e",
@@ -3669,7 +3669,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "49e2e900648d",
@@ -3717,7 +3717,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "bd369b859877",
@@ -3765,7 +3765,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "a831cf9e9db8",
@@ -3813,7 +3813,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "77d3997788cf",
@@ -3861,7 +3861,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "902c95ec9c0b",
@@ -3909,7 +3909,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "853a44d9e169",
@@ -3957,7 +3957,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "12752b307341",
@@ -4009,7 +4009,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V6.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "ae90abc62a7b",
@@ -4057,7 +4057,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "411d42cc837c",
@@ -4105,7 +4105,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "9a6a532cdffe",
@@ -4153,7 +4153,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "5a417dc33f24",
@@ -4201,7 +4201,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "ef6c2f142a3e",
@@ -4249,7 +4249,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "a79b8c4b9494",
@@ -4297,7 +4297,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "bc7bb09a4edd",
@@ -4345,7 +4345,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Updated an acknowledgement. This is an informational change only.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "1164de917f5d",
@@ -4391,7 +4391,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "4b76c682ecde",
@@ -4437,7 +4437,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "6a560e8ec9e4",
@@ -4483,7 +4483,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "9c17e91923d4",
@@ -4529,7 +4529,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions| CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication for Critical Function, Improper Verification of Cryptographic Signature, Use of Hard-coded Credentials, Cross-",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "c0cf423de654",
@@ -4575,7 +4575,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "6eb2571e2b03",
@@ -4621,7 +4621,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "e1504441e644",
@@ -4667,7 +4667,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! At first, when I sat down to write this, it was going to be a harsh rant on physical security and human behavior, staring at the copious volumes of books I overpaid for, on my shelves and seeing how long I can make this run on sentence go, to break grammar and cause any AI to have a fit and scream to correct it.... Done...",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "b237cdd3fcda",
@@ -4713,7 +4713,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "60657ff6d776",
@@ -4759,7 +4759,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "a719a50eb261",
@@ -4805,7 +4805,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "7c034d36fd65",
@@ -4851,7 +4851,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "3e621c46358a",
@@ -4897,7 +4897,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "4e51a59aecd4",
@@ -4943,7 +4943,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[ 1 ]. The cutoff was first announced for January 2, then postponed by one week to give users (and sysadmins) more time to prepare, due to the Christmas break that started in Belgium. Many articles still mention the old date. On a laptop, changing the DNS server takes ten seconds. On a thermostat, it may be impossible. I live in Belgium, so I had a l",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "e777921383b1",
@@ -4989,7 +4989,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "0e37653246ef",
@@ -5035,7 +5035,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "efaa3b007bcd",
@@ -5081,7 +5081,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Wireshark has a new, nifty feature: distribution statistics.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "fb1519505d2b",
@@ -5127,7 +5127,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Tecnomatix Plant Simulation are affected: Tecnomatix Plant Simulation V2504 vers:intdot/ Tecnomatix Plant Simulation V2606 vers:intdot/ CVSS Vendor Equipm",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "7b0d91101fa8",
@@ -5173,7 +5173,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "ef3cd8bdbfe1",
@@ -5219,7 +5219,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "a0927663b58f",
@@ -5265,7 +5265,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "a7b5850a979e",
@@ -5311,7 +5311,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "d6ad4dc5b204",
@@ -5357,7 +5357,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Editor\u2019s note: The analysis is authored by Moises Cerqueira, malware researcher & threat hunter. You can find Moises on LinkedIn and X. Fake tax documents are being used to target organizations across LATAM, delivering a custom HVNC backdoor built for stealthy, persistent access. Once installed, the malware can give attackers hidden remote control, steal browser [\u2026] The post HVNC Backdoor Targets LATAM Organizations with Fake Tax and DocuSign Lures appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "e642570c4063",
@@ -5403,7 +5403,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "0f20857d01c6",
@@ -5449,7 +5449,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application data. The following versions of Schneider Electric PowerLogic Engineering Suite are affected: PowerLogic",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "89d799bfbc69",
@@ -5495,7 +5495,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "c878e7a2d082",
@@ -5541,7 +5541,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Editor\u2019s note: This work is a collaboration between Mauro Eldritch from BCA LTD (follow Mauro on X), a company dedicated to threat intelligence and hunting, Heiner Garc\u00eda from NorthScan (follow Heiner on X), a threat intelligence initiative uncovering North Korean IT worker infiltration, and ANY.RUN, the leading company in malware analysis and threat intelligence. The [\u2026] The post Smile, You\u2019re on Camera. Part 2: Hiring Lazarus APT\u2019s IT Workers in a Fake DeFi Startup appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "ac1d407f5a56",
@@ -5587,7 +5587,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Wireshark has a new feature: process metadata capture.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "32b78b4fc68d",
@@ -5633,7 +5633,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "7d641d80a110",
@@ -5679,7 +5679,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "9ada446074e6",
@@ -5725,7 +5725,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "ef6ae0f9087e",
@@ -5771,7 +5771,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "517c4fbc7fec",
@@ -5817,7 +5817,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "European businesses, particularly in the UK and Italy, face malware campaigns that exploit routine business correspondence. A recent Formbook (now also known as XLoader) campaign uses localized order and procurement lures to deliver an information stealer. Manufacturing and technology companies are especially exposed because employees regularly handle purchase orders, supplier documents, and payment requests. A [\u2026] The post Formbook Targets European Manufacturing and Technology Businesses with Localized Order Lures appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "b170b840fc60",
@@ -5863,7 +5863,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "03d1f2d0bddd",
@@ -5909,7 +5909,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "06ed6d4d05cb",
@@ -5955,7 +5955,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "090126af03bb",
@@ -6001,7 +6001,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "f235a61e7ca0",
@@ -6047,7 +6047,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "3cf0bfa9e7f8",
@@ -6093,7 +6093,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "925eddd9da44",
@@ -6139,7 +6139,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "381e3ca474c5",
@@ -6185,7 +6185,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "a7edd91f44ec",
@@ -6231,7 +6231,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Introduction",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "9f0fa3ff1999",
@@ -6277,7 +6277,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: China",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "69ffbcfe22ff",
@@ -6323,7 +6323,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions of Siemens debsbom are affected: debsbom vers:intdot/ CVSS Vendor Equipment v3 3.1 Siemens debsbom 1 Vulnerability Improper Validation of Integrity Check Value Background Critical Infrastructure Secto",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "468fae3d1ad2",
@@ -6369,7 +6369,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "c67085795411",
@@ -6415,7 +6415,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "41f5c222efa1",
@@ -6461,7 +6461,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "a881403d60e6",
@@ -6507,7 +6507,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "a684a5069e70",
@@ -6553,7 +6553,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "beeb6ba1eca7",
@@ -6599,7 +6599,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B| CVSS Vendor Equipment v3 9.8 DPS Telecom NetGuardian832-G5 12 Vulnerabilities Stack-based Buffer Overflow, Plaintext Storage of a Password, Authentication Bypass by Spoofing, Out-of-bounds Write, Missing Authentication for Critical Function, Integer Overflow or Wraparound, Cleartext Transmission of Sensitive Information, Out-of-bounds Read, Use of a Broken or Risky Cryptogr",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "9ab9a3d8344b",
@@ -6645,7 +6645,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 Vulnerabilities Use of Hard-coded Credentials, Hidden Functionality Background Critical Infrastructure Sectors: Communications, Information Technology Countries/Areas Deployed: Worldwide Company Headquar",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "77b3b90df3b5",
@@ -6691,7 +6691,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Editor\u2019s note: This research was conducted by Himanshu Anand, an independent cybersecurity researcher (follow Himanshu on X). During Cybersecurity Awareness Month, ransomware remains one of the clearest examples of how a cyber incident can become a business continuity issue. IronChain shows why. It puts business-critical data at risk of permanent loss and can bring operations [\u2026] The post IronChain Ransomware Threatens Businesses with Permanent Data Loss and Costly Downtime appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "e11a14d12121",
@@ -6737,7 +6737,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "ANY.RUN researchers tracked fake AI tool campaigns that impersonate Claude, ChatGPT, GitHub Copilot, Gemini, and other AI brands to plant infostealers, take over browser sessions, and phish business accounts. Between April 15 and October 5, 2026, 1,258 public sandbox analyses were tied to these campaigns, and the USA was the second-largest source of submissions after [\u2026] The post Fake AI Tools Put US Companies at Risk: Inside Counterfeit Claude, ChatGPT, and Copilot appeared first on ANY.RUN's Cybersecurity Blog .",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "b9fcc81c4f00",
@@ -6783,7 +6783,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "34f1b74b4b45",
@@ -6829,7 +6829,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1 Vulnerability Improper Link Resolution Before File Access ('Link Following') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing, Information Technology Countries/Areas Deployed: Worldwid",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "c27be58a597d",
@@ -6875,7 +6875,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "f2f0f1f474bf",
@@ -6921,7 +6921,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "c346e8c863a6",
@@ -6967,7 +6967,7 @@
         "technicalImpact": "unknown"
       },
       "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     },
     {
       "advisoryRevision": "8e61f3a96679",
@@ -7013,11 +7013,11 @@
         "technicalImpact": "unknown"
       },
       "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
-      "updatedAt": "2027-01-02T01:29:42.952202+00:00"
+      "updatedAt": "2027-01-02T08:16:48.046634+00:00"
     }
   ],
   "digestFormat": "v3",
-  "generatedAt": "2027-01-02T01:29:42.952202+00:00",
+  "generatedAt": "2027-01-02T08:16:48.046634+00:00",
   "recentIocs": [],
   "schemaVersion": 2,
   "sourcesStatus": {
@@ -7029,7 +7029,7 @@
     "cisa_ssvc": {
       "cachedCount": 43,
       "errors": 0,
-      "fetchedThisRun": 0,
+      "fetchedThisRun": 1,
       "status": "ok"
     },
     "epss": {
